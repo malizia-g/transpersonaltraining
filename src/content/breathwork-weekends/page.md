@@ -2,7 +2,7 @@
 title: "Holotropic Breathwork Weekends"
 kicker: "Weekends in the Black Forest, Tuscany and beyond"
 subtitle: "A collective ritual, outside ordinary time. Open to everyone."
-description: "What a Holotropic Breathwork weekend with the Transpersonal Training is like: breathing in pairs with music, mandala and sharing, in a protected house. Open to everyone; who leads it, who it is not for, what to bring."
+description: "A Holotropic Breathwork weekend: breathing in pairs with music, mandala and sharing, in a protected house. Open to all, no experience needed. What to bring."
 ---
 
 ## Seen from the inside
