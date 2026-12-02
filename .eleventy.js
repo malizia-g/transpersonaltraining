@@ -238,6 +238,9 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter('seminarFor', (event, events) => model.seminars(events).find((s) => s.raw === event) || null);
   eleventyConfig.addFilter('lectureRows', (lectures) => model.lectureRows(lectures));
   eleventyConfig.addFilter('lectureFilterPeople', (lectures) => model.lectureFilterPeople(lectures));
+  // The training paths present in a list of lectures or seminars, for the
+  // Path filter on the two schedule pages.
+  eleventyConfig.addFilter('trainingPaths', (list) => model.pathsIn(list));
   eleventyConfig.addFilter('lectureTopics', (lectures) => model.lectureTopics(lectures));
   eleventyConfig.addFilter('lectureTopicUrl', (lecture) => model.lectureTopicUrl(lecture));
   eleventyConfig.addFilter('teacherSeminars', (id, events) => model.seminarsFor(id, events));
@@ -251,7 +254,10 @@ module.exports = function(eleventyConfig) {
   // a new person or a spelling the matcher doesn't recognise — add an alias
   // in src/_data/teachers/<id>.md, a teacher page, or a name to this list.
   const KNOWN_WITHOUT_PAGE = ['Agnese', 'Anna Milaeva', 'Fabio Malizia', 'Gisela Möhle', 'Jasmine',
-    'Mireia Berdun', 'Sigits Duduris', 'Ursula Boger'];
+    'Mireia Berdun', 'Sigits Duduris', 'Ursula Boger',
+    // Guests of the East and PAT paths (2021–2026), from the old website.
+    'Antoni Aguilar', 'Elke Voigt', 'Joe Tafur', 'Julia Javkin Escañuela', 'Julia Siska',
+    'Karina Bertolotto', 'Marija Sorokina', 'Regina Hess', 'Victor Osipov', 'Xhochi Bucuru'];
   eleventyConfig.on('eleventy.after', () => {
     const names = model.unmatchedNames();
     const unknown = names.filter((n) => !KNOWN_WITHOUT_PAGE.includes(n));
@@ -273,6 +279,30 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter('listJoin', (arr) => { const a = (arr || []).slice(); if (a.length < 2) return a.join(''); const last = a.pop(); return `${a.join(', ')} and ${last}`; });
   eleventyConfig.addFilter('names', (list) => (list || []).map((p) => p.name).join(', '));
   eleventyConfig.addFilter('seminarYears', (list) => [...new Set((list || []).map((s) => (s.range ? s.range.start.slice(0, 4) : 'Date to be defined')))]);
+
+  // The host sends assets with a week-long max-age, so a returning visitor keeps
+  // an old /css/main.css or page script for days after a deploy. Appending a
+  // hash of the file changes the URL exactly when the content does.
+  // The CSS is hashed as built (build:css runs before Eleventy, so
+  // _site/css/main.css is already there); scripts are copied as they are, and
+  // the copy in _site may still be last build's, so they are hashed from src.
+  const assetHashes = new Map();
+  eleventyConfig.on('eleventy.before', () => assetHashes.clear());
+  eleventyConfig.addFilter('bust', (assetPath) => {
+    if (!assetHashes.has(assetPath)) {
+      const fs = require('fs');
+      const crypto = require('crypto');
+      const built = path.join(__dirname, '_site', assetPath);
+      const source = path.join(__dirname, 'src', assetPath);
+      const candidates = assetPath.endsWith('.css') ? [built, source] : [source, built];
+      const file = candidates.find((f) => fs.existsSync(f));
+      const hash = file
+        ? crypto.createHash('md5').update(fs.readFileSync(file)).digest('hex').slice(0, 10)
+        : Date.now().toString(36);
+      assetHashes.set(assetPath, hash);
+    }
+    return `${assetPath}?v=${assetHashes.get(assetPath)}`;
+  });
 
   // Nunjucks has no notion of "now", and Event schema is only worth emitting for
   // events that haven't happened yet.

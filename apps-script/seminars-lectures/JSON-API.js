@@ -90,7 +90,8 @@ function doGet(e) {
 
   // Seminars only keep what is chosen (Facilitator 1-3, Location…); the
   // website still gets the fields it always had, filled from the pools.
-  if (sheet.getName() === 'Seminars') {
+  // Every seminar tab: "Seminars" (West), "East Seminars", "PAT Seminars".
+  if (/Seminars$/.test(sheet.getName())) {
     var venues = venueIndex_(ss);
     jsonData = jsonData.map(function (row) { return enrichSeminar_(row, venues); });
   }

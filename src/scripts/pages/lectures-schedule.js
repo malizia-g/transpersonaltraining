@@ -32,6 +32,18 @@ window.toggleInlineVideo = function(btn, videoUrl) {
     }
 };
 
+// The training path switch (src/_includes/path-filter.njk): radio buttons,
+// "" for all paths. Absent when the page has only one path.
+function selectedPath() {
+    const checked = document.querySelector('input[name="path"]:checked');
+    return checked ? checked.value : '';
+}
+
+function setPath(value) {
+    const radio = document.querySelector(`input[name="path"][value="${value}"]`);
+    if (radio) radio.checked = true;
+}
+
 const MONTH_NAMES = ['january', 'february', 'march', 'april', 'may', 'june',
     'july', 'august', 'september', 'october', 'november', 'december'];
 
@@ -161,6 +173,7 @@ function initializeLectureFilters() {
     if (!cards.length) return;
 
     if (filterPeriod) filterPeriod.addEventListener('change', applyLectureFilters);
+    document.querySelectorAll('input[name="path"]').forEach(r => r.addEventListener('change', applyLectureFilters));
     if (filterModule) filterModule.addEventListener('change', applyLectureFilters);
     if (filterTeacher) filterTeacher.addEventListener('change', applyLectureFilters);
     if (filterSearch) {
@@ -174,6 +187,7 @@ function initializeLectureFilters() {
     if (clearBtn) {
         clearBtn.addEventListener('click', () => {
             if (filterPeriod) filterPeriod.value = 'future';
+            setPath('');
             if (filterModule) filterModule.value = '';
             if (filterTeacher) filterTeacher.value = '';
             if (filterSearch) filterSearch.value = '';
@@ -190,6 +204,10 @@ function initializeLectureFilters() {
         });
     });
 
+    // ?path=east (or west, pat): a link can open the list on one path.
+    const wantedPath = new URLSearchParams(window.location.search).get('path');
+    if (wantedPath) setPath(wantedPath);
+
     applyLectureFilters();
 }
 
@@ -203,6 +221,7 @@ function applyLectureFilters() {
     const emptyEl = document.getElementById('empty-filtered-state');
 
     const selPeriod = filterPeriod?.value || 'future';
+    const selPath = selectedPath();
     const selModule = filterModule?.value || '';
     const selTeacher = filterTeacher?.value || '';
     const searchTerm = (filterSearch?.value || '').toLowerCase().trim();
@@ -220,13 +239,14 @@ function applyLectureFilters() {
                             (selPeriod === 'future' && period !== 'past') ||
                             (selPeriod === 'past' && period === 'past') ||
                             (selPeriod === 'tbd' && period === 'undated');
+        const matchPath = !selPath || (card.dataset.path || '').split(' ').includes(selPath);
         const matchModule = !selModule || module === selModule;
         // data-people is "|lyudmila-skartsesku|kati-wortelkamp|": one option per
         // person, whatever spelling the sheet used.
         const matchTeacher = !selTeacher || people.includes('|' + selTeacher + '|');
         const matchSearch = !searchTerm || title.includes(searchTerm) || teachers.includes(searchTerm);
 
-        if (matchPeriod && matchModule && matchTeacher && matchSearch) {
+        if (matchPeriod && matchPath && matchModule && matchTeacher && matchSearch) {
             card.style.display = '';
             visibleCount++;
         } else {
@@ -267,7 +287,7 @@ function updateLectureFilterCount() {
     const filterSearch = document.getElementById('filter-search');
 
     // "future" is the default, so it doesn't count as a filter the user set.
-    const hasActive = (filterPeriod && filterPeriod.value !== 'future') ||
+    const hasActive = (filterPeriod && filterPeriod.value !== 'future') || selectedPath() ||
                       filterModule?.value || filterTeacher?.value || filterSearch?.value;
 
     if (countEl) countEl.classList.toggle('hidden', !hasActive);

@@ -4,11 +4,51 @@ const fs = require('fs');
 const path = require('path');
 const { hasSheetChanged, commitSheetTimestamp } = require('./sheetTimestamps');
 
-const LECTURES_JSON_URL = 'https://script.google.com/macros/s/AKfycbyRGO028PWtWuqhz4GqKsdL4z-dsiI2RFocHhNbgPA8fjpm-y9j3ZLzX4TCYwYbMZ6i/exec?sheet=Lectures';
-// Renamed when the date fix below landed: CI restores *.cache.json between
-// runs, and the old file still holds the day-early dates. A new name makes the
-// first build after the fix fetch fresh instead of trusting it.
-const CACHE_FILE = path.join(__dirname, 'lectureEvents-berlin.cache.json');
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbyRGO028PWtWuqhz4GqKsdL4z-dsiI2RFocHhNbgPA8fjpm-y9j3ZLzX4TCYwYbMZ6i/exec?sheet=';
+// One tab per training path, same columns in each. "Lectures" is the West
+// Path (the 2024 cohort); East (2021–2025) and PAT (Psychedelic-Assisted
+// Therapy, 2024–2026) were brought over from the old website.
+const PATH_TABS = [
+  { path: 'west', sheet: 'Lectures' },
+  { path: 'east', sheet: 'East Lectures' },
+  { path: 'pat', sheet: 'PAT Lectures' },
+];
+// Renamed whenever the cached rows change shape: CI restores *.cache.json
+// between runs, and a file from before the change would be trusted as is.
+// (-berlin: the day-early date fix; -paths: every row carries its path;
+// -shared: rows shared by two paths are merged and carry `paths`.)
+const CACHE_FILE = path.join(__dirname, 'lectureEvents-shared.cache.json');
+
+// Some Zoom sessions were held for two paths at once (Maykov's cycle and the
+// Enneagram for East and PAT, for instance), so each tab lists them. On the
+// site that is one lecture, not two cards side by side: rows with the same
+// day, first teacher and title become one row that names every path. Each
+// tab keeps its own copy, so a path's programme still reads complete in the
+// sheet. Blank cells are filled from the other copy.
+function sameSessionKey(l) {
+  if (l.dateKind !== 'exact') return null;
+  const title = l.title.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 24);
+  return `${l.date}|${l.teacher1.toLowerCase()}|${title}`;
+}
+
+function mergeSharedSessions(list) {
+  const byKey = new Map();
+  const out = [];
+  for (const l of list) {
+    const key = sameSessionKey(l);
+    const first = key && byKey.get(key);
+    if (!first) {
+      if (key) byKey.set(key, l);
+      out.push(l);
+      continue;
+    }
+    if (!first.paths.includes(l.path)) first.paths.push(l.path);
+    for (const field of ['description', 'teacher2', 'videoLink', 'topic', 'startHour', 'finishHour']) {
+      if (!first[field] && l[field]) first[field] = l[field];
+    }
+  }
+  return out;
+}
 
 // Emergency valve: lets a deploy go out on cached data when the sheet's
 // web app is down and the content cannot wait.
@@ -72,7 +112,13 @@ module.exports = async function() {
 
   try {
     console.log('Fetching lecture data from Google Sheets...');
-    const data = await fetchUrlWithRetry(LECTURES_JSON_URL, 'lectures');
+    const tabs = await Promise.all(PATH_TABS.map(async ({ path: trainingPath, sheet }) => {
+      const rows = await fetchUrlWithRetry(SHEET_URL + encodeURIComponent(sheet), `lectures (${sheet})`);
+      // The web app answers a missing tab with { error }, not an empty list.
+      if (!Array.isArray(rows)) throw new Error(`tab "${sheet}": ${rows && rows.error ? rows.error : 'unexpected answer'}`);
+      return rows.map((item) => ({ ...item, __path: trainingPath }));
+    }));
+    const data = tabs.flat();
 
     const indicative = [];
 
@@ -116,11 +162,16 @@ module.exports = async function() {
         videoLink: (item['video link'] || '').trim(),
         // Which /lectures/<topic>/ page the session belongs to. Empty means
         // "work it out from the title" (lib/site-model.js).
-        topic: (item.topic || '').trim()
+        topic: (item.topic || '').trim(),
+        // west | east | pat: which tab the row came from (PATH_TABS).
+        path: item.__path,
+        paths: [item.__path]
       };
     });
 
-    console.log(`Successfully fetched ${mapped.length} lecture events`);
+    const merged = mergeSharedSessions(mapped);
+
+    console.log(`Successfully fetched ${mapped.length} lecture events (${PATH_TABS.map(({ path: p }) => `${p} ${mapped.filter((l) => l.path === p).length}`).join(', ')}; ${mapped.length - merged.length} shared between paths)`);
 
     // A date nobody can parse is either deliberate or a typo, and only a human
     // can tell which. Name them so a slip shows up here instead of quietly
@@ -132,7 +183,7 @@ module.exports = async function() {
 
     // Save cache for fallback
     try {
-      fs.writeFileSync(CACHE_FILE, JSON.stringify(mapped, null, 2));
+      fs.writeFileSync(CACHE_FILE, JSON.stringify(merged, null, 2));
       console.log('✅ Lecture cache saved');
     } catch (cacheErr) {
       console.warn('⚠️ Could not save lecture cache:', cacheErr.message);
@@ -140,7 +191,7 @@ module.exports = async function() {
 
     await commitSheetTimestamp('lectures');
 
-    return mapped;
+    return merged;
   } catch (error) {
     console.error('Error fetching lecture data:', error.message);
 

@@ -1,0 +1,19 @@
+{# Training path switch for the two schedule pages, above their dropdowns.
+   Radio buttons styled as one segmented control: a fifth dropdown would wrap
+   the filter row, and four short choices read faster side by side.
+   Expects `paths` (the trainingPaths filter). Nothing is shown when only one
+   path has rows. The page script reads input[name="path"]:checked. #}
+{% if paths.length > 1 %}
+<div class="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2" role="radiogroup" aria-labelledby="filter-path-label">
+    <span id="filter-path-label" class="text-sm font-medium text-[color:var(--c-body-dim)]">Training path</span>
+    <div class="inline-flex flex-wrap border border-[color:var(--c-line)]">
+        {% set pathOptions = [{ key: '', short: 'All paths' }].concat(paths) %}
+        {% for p in pathOptions %}
+        <label class="cursor-pointer"{% if p.long %} title="{{ p.long }}"{% endif %}>
+            <input type="radio" name="path" value="{{ p.key }}" class="peer sr-only"{% if loop.first %} checked{% endif %}>
+            <span class="block px-3 py-1.5 text-sm text-[color:var(--c-body)] {% if not loop.first %}border-l border-[color:var(--c-line)]{% endif %} hover:bg-[color:var(--c-paper-2)] transition-colors peer-checked:bg-[color:var(--c-deep)] peer-checked:text-[color:var(--c-on-dark-1)] peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-[color:var(--c-link)]">{{ p.short }}</span>
+        </label>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
