@@ -126,7 +126,7 @@ function reorderLectureCards(period) {
 }
 
 // One heading per year above the visible rows, redrawn after every filter
-// or reorder (same as the intensive schedule).
+// or reorder (same as the In Person Seminars page).
 function lectureYear(dateString) {
     const key = lectureSortKey(dateString);
     return key ? String(key.getFullYear()) : 'Date to be defined';

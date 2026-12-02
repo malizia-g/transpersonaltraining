@@ -1,7 +1,7 @@
 ---
 layout: base.njk
-title: "Holotropic Breathing Intensives & Seminars"
-description: "Upcoming residential intensives and Holotropic Breathing seminars in Germany and Italy, for the Western and Eastern tracks. Dates, venues and teachers."
+title: "In Person Seminars — Holotropic Breathwork Intensives & Weekends"
+description: "In-person seminars of the Transpersonal Training: residential intensives and Holotropic Breathwork weekends in the Black Forest and Tuscany. Open to everyone."
 ---
 
 {% set seminarOptions = scheduleEvents | seminarFilters %}
@@ -20,11 +20,11 @@ description: "Upcoming residential intensives and Holotropic Breathing seminars 
         <div class="max-w-4xl mx-auto">
             <p class="p4-kicker text-[color:var(--c-acc)] mb-6 flex items-center justify-center gap-4">
                 <span class="p4-hairline"></span>
-                Residential intensives
+                Intensives &amp; breathwork weekends
                 <span class="p4-hairline"></span>
             </p>
             <h1 class="p4-display text-4xl md:text-6xl font-medium mb-6 leading-tight text-[color:var(--c-paper-hi)]">
-                Intensive Schedule
+                In Person Seminars
             </h1>
             <p class="text-xl md:text-2xl text-[color:var(--c-on-dark-3)] font-light leading-relaxed max-w-3xl mx-auto">
                 Plan your journey with our upcoming training sessions and workshops
@@ -41,7 +41,7 @@ description: "Upcoming residential intensives and Holotropic Breathing seminars 
             <i data-lucide="chevron-right" class="w-4 h-4"></i>
             <span class="text-[color:var(--c-body-dim)]">Training</span>
             <i data-lucide="chevron-right" class="w-4 h-4"></i>
-            <span class="text-[color:var(--c-heading)] font-medium">Intensive Schedule</span>
+            <span class="text-[color:var(--c-heading)] font-medium">In Person Seminars</span>
         </div>
     </div>
 </div>
@@ -51,6 +51,15 @@ description: "Upcoming residential intensives and Holotropic Breathing seminars 
     <div class="container mx-auto px-6">
         <div class="max-w-5xl mx-auto">
             
+            <!-- Who can come -->
+            <p class="text-lg text-[color:var(--c-body)] leading-relaxed mb-8 max-w-3xl">
+                Our seminars are open to everyone, not only to students of the training. For students, each seminar is included in its module.
+            </p>
+            {# TODO: prices for participants from outside the training. They will be
+               added later; keep this block commented out until then.
+            <p class="text-[color:var(--c-body)] mb-8">Price for external participants: [amount], depending on the venue and the facilitator.</p>
+            #}
+
             <!-- Filters Section -->
             <div id="filters-section" class="mb-8 bg-[color:var(--c-paper-card)] shadow-md p-6 border border-[color:var(--c-line)]">
                 <!-- Header Row with Title and Clear Button -->

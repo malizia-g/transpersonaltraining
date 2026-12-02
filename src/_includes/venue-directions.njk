@@ -1,0 +1,78 @@
+{# "How to get there" for one venue (data: src/_data/venues.js).
+   Four entries as an accordion built on <details>/<summary>, which is
+   keyboard- and screen-reader-accessible without any script; then the
+   practical notes, the room prices where there are some, and the PDF,
+   which scripts/build-directions-pdf.js prints from these same texts.
+   The anchor (#getting-to-todtmoos …) has been shared in messages and in
+   the sheet: keep it. #}
+{% macro howToGetThere(v) %}
+<div id="{{ v.arrivalAnchor }}" class="scroll-mt-24 mt-14">
+    <p class="p4-kicker text-[color:var(--c-sec)] mb-3 flex items-center gap-4"><span class="p4-hairline"></span>How to get there</p>
+    <h3 class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)] mb-2">Getting to {{ v.name }}</h3>
+    <p class="text-[color:var(--c-body)] mb-6">
+        <span class="font-medium text-[color:var(--c-heading)]">{{ v.name }}</span>,
+        {{ v.address.street }}, {{ v.address.postalCode }} {{ v.address.locality }}, {{ v.country }}
+        &middot; nearest city: {{ v.city }}
+    </p>
+
+    <div class="venue-directions border-t border-[color:var(--c-line)]">
+        {% for step in v.arrival %}
+        <details class="group border-b border-[color:var(--c-line)]"{% if loop.first %} open{% endif %}>
+            <summary class="flex items-center gap-3 py-4 cursor-pointer list-none text-[color:var(--c-heading)] hover:text-[color:var(--c-link)]">
+                <i data-lucide="{{ step.icon }}" class="w-5 h-5 text-[color:var(--c-sec)] flex-shrink-0" aria-hidden="true"></i>
+                <span class="font-semibold text-lg flex-1">{{ step.mode }}</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-[color:var(--c-sec)] transition-transform group-open:rotate-180" aria-hidden="true"></i>
+            </summary>
+            <div class="detail-prose text-base pb-5 pl-8">
+                <p>{{ step.html | safe }}</p>
+            </div>
+        </details>
+        {% endfor %}
+    </div>
+
+    {% if v.notes %}
+    <ul class="detail-prose text-base mt-6">
+        {% for note in v.notes %}<li>{{ note }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if v.rooms %}
+    <div class="mt-8 overflow-x-auto">
+        <table class="w-full text-sm border border-[color:var(--c-line)] bg-[color:var(--c-paper-hi)]">
+            <caption class="text-left font-semibold text-[color:var(--c-heading)] mb-2">{{ v.rooms.caption }}</caption>
+            <thead>
+                <tr class="bg-[color:var(--c-paper-2)] text-[color:var(--c-heading)]">
+                    <th scope="col" class="text-left p-2">Room</th>
+                    {% for n in v.rooms.nights %}<th scope="col" class="p-2 text-right whitespace-nowrap">{{ n }} night{{ 's' if n > 1 }}</th>{% endfor %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for r in v.rooms.rows %}
+                <tr class="border-t border-[color:var(--c-line)] text-[color:var(--c-body)]">
+                    <th scope="row" class="text-left font-normal p-2">{{ r.label }}</th>
+                    {% for n in v.rooms.nights %}<td class="p-2 text-right">{{ (r.perNight | times(n)) | euro }}</td>{% endfor %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <p class="text-sm text-[color:var(--c-body-dim)] mt-2">{{ v.rooms.extras }}</p>
+    </div>
+    {% endif %}
+
+    <div class="flex flex-wrap gap-3 mt-8">
+        {% if v.pdf %}
+        <a href="{{ v.pdf | url }}" download class="inline-flex items-center gap-2 bg-[color:var(--c-deep)] hover:bg-[color:var(--c-deep-2)] text-[color:var(--c-paper-hi)] px-5 py-3 font-medium transition-colors">
+            <i data-lucide="file-down" class="w-4 h-4" aria-hidden="true"></i> Download directions (PDF)
+        </a>
+        {% endif %}
+        <a href="{{ v.maps }}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-[color:var(--c-deep)] text-[color:var(--c-heading)] hover:bg-[color:var(--c-paper)] px-5 py-3 font-medium transition-colors">
+            <i data-lucide="map" class="w-4 h-4" aria-hidden="true"></i> Open in Google Maps
+        </a>
+        {% if v.website %}
+        <a href="{{ v.website }}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[color:var(--c-sec)] hover:text-[color:var(--c-sec-dark)] font-medium px-2 py-3">
+            Venue website <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+        </a>
+        {% endif %}
+    </div>
+</div>
+{% endmacro %}

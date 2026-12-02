@@ -121,6 +121,9 @@
           {%- if teacher.website %}
           "sameAs": [{{ teacher.website | dump | safe }}],
           {%- endif %}
+          {%- if teacher.specializations and teacher.specializations.length %}
+          "knowsAbout": {{ teacher.specializations | dump | safe }},
+          {%- endif %}
           "affiliation": {
             "@type": "EducationalOrganization",
             "name": "Transpersonal Training",

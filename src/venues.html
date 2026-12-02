@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Training Venues"
-description: "Where our intensives happen: a house in the Black Forest at Todtmoos, Germany, the Tenuta di Monteverdi estate in Tuscany, and an Eastern venue to come."
+description: "Where our seminars happen: a house in the Black Forest at Todtmoos and an estate in Tuscany. Photos, and how to get there by car, train, bus or plane."
 ---
 
 <!-- Hero Section -->
@@ -60,84 +60,14 @@ description: "Where our intensives happen: a house in the Black Forest at Todtmo
 </section>
 
 
-{# ── How to get there, written from the organisers' own travel notes (data in
-   src/_data/venues.js). The anchors are what gets sent to participants:
-   /venues/#getting-to-todtmoos and /venues/#getting-to-monteverdi. ── #}
-{% macro arrival(v, bg) %}
-<section id="{{ v.arrivalAnchor }}" class="scroll-mt-24 py-14 md:py-16 {{ bg }} border-t border-[color:var(--c-line)]">
-    <div class="container mx-auto px-6">
-        <div class="max-w-6xl mx-auto">
-            <p class="p4-kicker text-[color:var(--c-sec)] mb-3 flex items-center gap-4"><span class="p4-hairline"></span>How to get there</p>
-            <h3 class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)] mb-2">Getting to {{ v.name }}</h3>
-            <p class="text-[color:var(--c-body)] mb-8">
-                <span class="font-medium text-[color:var(--c-heading)]">{{ v.name }}</span>,
-                {{ v.address.street }}, {{ v.address.postalCode }} {{ v.address.locality }}, {{ v.country }}
-                &middot; nearest city: {{ v.city }}
-            </p>
-            <div class="grid md:grid-cols-2 gap-4">
-                {% for step in v.arrival %}
-                <div class="flex gap-4 p-5 bg-[color:var(--c-paper-hi)] border border-[color:var(--c-line)]">
-                    <i data-lucide="{{ step.icon }}" class="w-5 h-5 text-[color:var(--c-sec)] flex-shrink-0 mt-1"></i>
-                    <div class="detail-prose text-base">
-                        <p class="font-semibold text-[color:var(--c-heading)]">{{ step.mode }}</p>
-                        <p class="!mt-1">{{ step.html | safe }}</p>
-                    </div>
-                </div>
-                {% endfor %}
-            </div>
-            {% if v.notes %}
-            <ul class="detail-prose text-base mt-6">
-                {% for note in v.notes %}<li>{{ note }}</li>{% endfor %}
-            </ul>
-            {% endif %}
-            {% if v.rooms %}
-            <div class="mt-8 overflow-x-auto">
-                <table class="w-full text-sm border border-[color:var(--c-line)] bg-[color:var(--c-paper-hi)]">
-                    <caption class="text-left font-semibold text-[color:var(--c-heading)] mb-2">{{ v.rooms.caption }}</caption>
-                    <thead>
-                        <tr class="bg-[color:var(--c-paper-2)] text-[color:var(--c-heading)]">
-                            <th scope="col" class="text-left p-2">Room</th>
-                            {% for n in v.rooms.nights %}<th scope="col" class="p-2 text-right whitespace-nowrap">{{ n }} night{{ 's' if n > 1 }}</th>{% endfor %}
-                        </tr>
-                    </thead>
-                    <tbody>
-                        {% for r in v.rooms.rows %}
-                        <tr class="border-t border-[color:var(--c-line)] text-[color:var(--c-body)]">
-                            <th scope="row" class="text-left font-normal p-2">{{ r.label }}</th>
-                            {% for n in v.rooms.nights %}<td class="p-2 text-right">{{ (r.perNight | times(n)) | euro }}</td>{% endfor %}
-                        </tr>
-                        {% endfor %}
-                    </tbody>
-                </table>
-                <p class="text-sm text-[color:var(--c-body-dim)] mt-2">{{ v.rooms.extras }}</p>
-            </div>
-            {% endif %}
-            <div class="flex flex-wrap gap-3 mt-8">
-                <a href="{{ v.maps }}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[color:var(--c-deep)] hover:bg-[color:var(--c-deep-2)] text-[color:var(--c-paper-hi)] px-5 py-3 font-medium transition-colors">
-                    <i data-lucide="map" class="w-4 h-4"></i> Open in Google Maps
-                </a>
-                {% if v.pdf %}
-                <a href="{{ v.pdf | url }}" download class="inline-flex items-center gap-2 border border-[color:var(--c-deep)] text-[color:var(--c-heading)] hover:bg-[color:var(--c-paper)] px-5 py-3 font-medium transition-colors">
-                    <i data-lucide="file-down" class="w-4 h-4"></i> Download arrival directions (PDF)
-                </a>
-                {% endif %}
-                {% if v.website %}
-                <a href="{{ v.website }}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[color:var(--c-sec)] hover:text-[color:var(--c-sec-dark)] font-medium px-2 py-3">
-                    Venue website <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-                {% endif %}
-            </div>
-        </div>
-    </div>
-</section>
-{% endmacro %}
+{% import "venue-directions.njk" as directions %}
+{% set howToGetThere = directions.howToGetThere %}
 
 <!-- Venue 1: Todtmoos -->
 <section id="todtmoos" class="scroll-mt-24 py-16 md:py-20 bg-[color:var(--c-paper)] border-t border-[color:var(--c-line)]">
     <div class="container mx-auto px-6">
-        <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-            <div>
-                <p class="p4-kicker text-[color:var(--c-sec)] mb-4 flex items-center justify-center md:justify-start gap-4 text-center md:text-left">
+        <div class="max-w-6xl mx-auto">
+            <p class="p4-kicker text-[color:var(--c-sec)] mb-4 flex items-center justify-center md:justify-start gap-4 text-center md:text-left">
                     <span class="p4-hairline"></span>
                     Todtmoos &middot; Black Forest, Germany
                     <span class="p4-hairline md:hidden"></span>
@@ -145,17 +75,9 @@ description: "Where our intensives happen: a house in the Black Forest at Todtmo
                 <h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-5">
                     A house in the Black Forest
                 </h2>
-                <div class="space-y-4 text-[color:var(--c-body)] leading-relaxed text-lg">
-                    <p>
-                        Our German intensives are held in a welcoming house nestled in the forested hills of Todtmoos, in the southern Black Forest. Surrounded by woodland and birdsong, it is a place designed to support deep work, rest and connection.
-                    </p>
-                    <p>
-                        A light-filled training hall, shared living and dining spaces, a sunlit terrace and a garden give the group everything it needs to settle in and turn inward for the duration of the intensive.
-                    </p>
-                </div>
-            </div>
 
-            <div class="grid grid-cols-2 gap-4">
+            {# The venue first: photographs, then the words, then how to get there. #}
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <picture class="col-span-2">
                     <source srcset="{{ '/assets/images/Headers/hero-homepage-venue-exterior.webp' | url }}" type="image/webp">
                     <img src="{{ '/assets/images/Headers/hero-homepage-venue-exterior.jpg' | url }}" alt="The seminar house in the forest at Todtmoos" class="w-full h-56 md:h-64 object-cover shadow-md" loading="lazy">
@@ -180,18 +102,29 @@ description: "Where our intensives happen: a house in the Black Forest at Todtmo
                     <img src="{{ '/assets/images/Venue/venue-todtmoos-firepit.jpg' | url }}" alt="The garden fire circle with the seminar house beyond" class="w-full h-40 md:h-48 object-cover shadow-md" loading="lazy">
                 </picture>
             </div>
+
+            <div class="max-w-3xl mt-10">
+                <div class="space-y-4 text-[color:var(--c-body)] leading-relaxed text-lg">
+                    <p>
+                        Our German intensives are held in a welcoming house nestled in the forested hills of Todtmoos, in the southern Black Forest. Surrounded by woodland and birdsong, it is a place designed to support deep work, rest and connection.
+                    </p>
+                    <p>
+                        A light-filled training hall, shared living and dining spaces, a sunlit terrace and a garden give the group everything it needs to settle in and turn inward for the duration of the intensive.
+                    </p>
+                </div>
+            </div>
+
+            {{ howToGetThere(venues.todtmoos) }}
         </div>
     </div>
 </section>
 
-{{ arrival(venues.todtmoos, "bg-[color:var(--c-paper-card)]") }}
 
 <!-- Venue 2: Tenuta di Monteverdi -->
 <section id="monteverdi" class="scroll-mt-24 py-16 md:py-20 bg-[color:var(--c-paper-card)] border-t border-[color:var(--c-line)]">
     <div class="container mx-auto px-6">
-        <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-            <div class="lg:order-2">
-                <p class="p4-kicker text-[color:var(--c-sec)] mb-4 flex items-center justify-center md:justify-start gap-4 text-center md:text-left">
+        <div class="max-w-6xl mx-auto">
+            <p class="p4-kicker text-[color:var(--c-sec)] mb-4 flex items-center justify-center md:justify-start gap-4 text-center md:text-left">
                     <span class="p4-hairline"></span>
                     Tenuta di Monteverdi &middot; Tuscany, Italy
                     <span class="p4-hairline md:hidden"></span>
@@ -199,21 +132,9 @@ description: "Where our intensives happen: a house in the Black Forest at Todtmo
                 <h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-5">
                     A Tuscan estate in the Maremma
                 </h2>
-                <div class="space-y-4 text-[color:var(--c-body)] leading-relaxed text-lg">
-                    <p>
-                        Our Italian intensives take place at the Tenuta di Monteverdi, a historic estate of over 1,000 hectares in the Maremma, in southern Tuscany. It is centred on a restored 15th-century hamlet with an 18th-century church, wrapped in olive groves, vineyards, woodland and rolling hills.
-                    </p>
-                    <p>
-                        Renovated farmhouses, elegant common rooms, gardens and a pool provide a serene and beautiful setting for residential intensives &mdash; with Siena, Montalcino and Florence within easy reach for those who wish to explore.
-                    </p>
-                </div>
-                <p class="mt-5 text-sm text-[color:var(--c-body-dim)]">
-                    Estate photos courtesy of
-                    <a href="https://www.grimaldisavelli.com/tenuta-di-monteverdi-estate/" target="_blank" rel="noopener" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">grimaldisavelli.com</a>.
-                </p>
-            </div>
 
-            <div class="grid grid-cols-2 gap-4 lg:order-1">
+            {# The venue first: photographs, then the words, then how to get there. #}
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <picture class="col-span-2">
                     <source srcset="{{ '/assets/images/Venue/monteverdi-farmhouse-exterior.webp' | url }}" type="image/webp">
                     <img src="{{ '/assets/images/Venue/monteverdi-farmhouse-exterior.jpg' | url }}" alt="Ivy-covered farmhouse at the Tenuta di Monteverdi" class="w-full h-56 md:h-64 object-cover shadow-md" loading="lazy">
@@ -233,11 +154,27 @@ description: "Where our intensives happen: a house in the Black Forest at Todtmo
                     <source srcset="{{ '/assets/images/Venue/monteverdi-living-room.webp' | url }}" type="image/webp">
                     <img src="{{ '/assets/images/Venue/monteverdi-living-room.jpg' | url }}" alt="Living room with a stone fireplace" class="w-full h-40 md:h-48 object-cover shadow-md" loading="lazy">                </picture>
             </div>
+
+            <div class="max-w-3xl mt-10">
+                <div class="space-y-4 text-[color:var(--c-body)] leading-relaxed text-lg">
+                    <p>
+                        Our Italian intensives take place at the Tenuta di Monteverdi, a historic estate of over 1,000 hectares in the Maremma, in southern Tuscany. It is centred on a restored 15th-century hamlet with an 18th-century church, wrapped in olive groves, vineyards, woodland and rolling hills.
+                    </p>
+                    <p>
+                        Renovated farmhouses, elegant common rooms, gardens and a pool provide a serene and beautiful setting for residential intensives &mdash; with Siena, Montalcino and Florence within easy reach for those who wish to explore.
+                    </p>
+                </div>
+                <p class="mt-5 text-sm text-[color:var(--c-body-dim)]">
+                    Estate photos courtesy of
+                    <a href="https://www.grimaldisavelli.com/tenuta-di-monteverdi-estate/" target="_blank" rel="noopener" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">grimaldisavelli.com</a>.
+                </p>
+            </div>
+
+            {{ howToGetThere(venues.monteverdi) }}
         </div>
     </div>
 </section>
 
-{{ arrival(venues.monteverdi, "bg-[color:var(--c-paper)]") }}
 
 <!-- Venue 3: Eastern track (coming soon) -->
 <section id="eastern-venue" class="scroll-mt-24 py-16 md:py-20 bg-[color:var(--c-paper)] border-t border-[color:var(--c-line)]">
@@ -346,7 +283,7 @@ description: "Where our intensives happen: a house in the Black Forest at Todtmo
             See upcoming residential weekends and intensive seminars across our locations.
         </p>
         <a href="{{ '/schedule/' | url }}" class="inline-block bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-heading)] px-8 py-4 font-medium text-lg tracking-wide transition-all shadow-lg hover:shadow-xl">
-            View the Intensive Schedule
+            View the In Person Seminars
         </a>
     </div>
 </section>

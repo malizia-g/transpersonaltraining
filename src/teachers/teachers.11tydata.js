@@ -47,6 +47,7 @@ module.exports = {
       if (t.image) person.image = SITE + t.image;
       if (t.location) person.homeLocation = { '@type': 'Place', name: t.location };
       if (t.website) person.sameAs = [t.website];
+      if (t.specializations && t.specializations.length) person.knowsAbout = t.specializations;
       person.affiliation = { '@type': 'EducationalOrganization', name: 'Transpersonal Training', url: SITE };
       return {
         '@context': 'https://schema.org',

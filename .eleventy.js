@@ -229,6 +229,7 @@ module.exports = function(eleventyConfig) {
   // both go through these.
   const model = require('./lib/site-model');
   eleventyConfig.addFilter('seminarList', (events) => model.seminars(events));
+  eleventyConfig.addFilter('weekendSummary', (events) => model.weekendSummary(events));
   eleventyConfig.addFilter('seminarFilters', (events) => model.seminarFilters(events));
   eleventyConfig.addFilter('seminarUrl', function (event, events) {
     const found = model.seminars(events).find((s) => s.raw === event);
@@ -269,6 +270,7 @@ module.exports = function(eleventyConfig) {
     'Family Constellation': 'Constellations',
   }[String(t).trim()] || t));
   eleventyConfig.addFilter('compact', (arr) => (arr || []).filter(Boolean));
+  eleventyConfig.addFilter('listJoin', (arr) => { const a = (arr || []).slice(); if (a.length < 2) return a.join(''); const last = a.pop(); return `${a.join(', ')} and ${last}`; });
   eleventyConfig.addFilter('names', (list) => (list || []).map((p) => p.name).join(', '));
   eleventyConfig.addFilter('seminarYears', (list) => [...new Set((list || []).map((s) => (s.range ? s.range.start.slice(0, 4) : 'Date to be defined')))]);
 

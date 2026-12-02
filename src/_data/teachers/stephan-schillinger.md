@@ -4,6 +4,8 @@ name: Stephan Schillinger
 role: Guest Teacher
 location: Switzerland / France
 credentials: "Therapist, Writer & Transpersonal Training Founder"
+# Shown on the teacher page and as schema.org knowsAbout.
+specializations: ["Family Constellations"]
 image: /assets/images/People/teachers/stephan-schillinger.jpg
 section: guest
 order: 9
