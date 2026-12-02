@@ -11,7 +11,7 @@ description: "What a Holotropic Breathwork weekend with the Transpersonal Traini
 >
 > The magic of these weekends is the relationship that grows between the people in the group. Over several weekends it becomes a bond that does not break. You end up loving each other, with a sense of friendship and brotherhood that we often cannot find even in the families we come from. In short, you feel at home, and you find a home inside your own body.
 >
-> — *A student of the training*
+> — *Fabio Malizia, student of the training*
 
 ## What happens on a weekend
 
@@ -43,7 +43,7 @@ Where possible a weekend is held by a woman and a man together.
 
 ## Who it is for, and who it is not for
 
-The weekends are open to everyone, not only to students of the training.
+The weekends are open to everyone, not only to students of the training. No previous experience is needed.
 
 The breathing is demanding for the body, a little like a long session of sport, and old memories can bring strong emotions with them. That is why everyone fills in a health questionnaire and has a conversation with the facilitator before the weekend. Some conditions rule it out or need a doctor's opinion first: heart disease, high blood pressure, pregnancy, epilepsy, glaucoma or retinal detachment, recent surgery, osteoporosis, a history of psychotic episodes or bipolar disorder. If you take psychiatric medication, the decision about it is your doctor's, not ours. If you are unsure, ask us before you sign up.
 
