@@ -634,6 +634,58 @@ body.mobile-menu-open { overflow: hidden; }
     text-shadow: 0 0 2px rgb(0 0 0 / .7), 0 1px 4px rgb(0 0 0 / .6), 0 2px 18px rgb(0 0 0 / .5);
 }
 
+/* ── Header text over photographs: WCAG AA (4.5:1) at the top of the page ──
+   Measured against the brightest pixels behind each word, text shadow not
+   counted. Two veils, no change to the photographs themselves:
+   - behind the transparent navbar, a top fade that disappears as the dark
+     bar fades in on scroll (navigation.js drives --nav-veil);
+   - behind the hero copy, a soft halo attached to the block that holds the
+     h1, so it follows the copy wherever a page places it.
+   The kicker is set in light text: the gold is a mid tone and could only
+   reach 4.5:1 on near-black; its gold hairlines stay. */
+#navbar::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: calc(100% + 3.5rem);
+    background: linear-gradient(to bottom,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .82) 0%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .62) 55%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / 0) 100%);
+    opacity: var(--nav-veil, 1);
+    pointer-events: none;
+    z-index: 0;
+}
+:is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1) {
+    position: relative;
+    isolation: isolate;
+}
+:is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1)::before {
+    content: "";
+    position: absolute;
+    /* An even, soft-edged plate rather than a radial halo: long lines on a
+       phone run edge to edge and would fall outside a halo's bright rim. */
+    inset: -2.5rem -3.5rem;
+    z-index: -1;
+    background: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .74);
+    filter: blur(48px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+@media (max-width: 767px) {
+    /* On a phone the home copy fills the brightest part of the sky. */
+    .hero-clear-home {
+        --v-hero-mid: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .36);
+    }
+    :is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1)::before {
+        inset: -3.5rem -2.5rem;
+        background: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .8);
+    }
+}
+:is(.hero-clear, .hero-clear-home) .p4-kicker {
+    color: var(--c-on-dark-1) !important;
+}
+
 /* ── Detail pages: /teachers/<id>/, /seminars/<slug>/, /lectures/<topic>/ ──
    Long-form text from Markdown and the sheets, without the typography
    plugin the site doesn't load. */
