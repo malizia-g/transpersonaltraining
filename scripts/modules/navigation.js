@@ -69,6 +69,8 @@ export function initNavbarScroll() {
             ? 'transparent'
             : `color-mix(in srgb, var(--c-deep-95) ${(t * 100).toFixed(1)}%, transparent)`;
         navbar.classList.toggle('bg-transparent', t === 0);
+        // The top veil (main.css, #navbar::before) gives way to the bar.
+        navbar.style.setProperty('--nav-veil', (1 - t).toFixed(3));
         navbar.classList.toggle('backdrop-blur-sm', t > 0.5);
 
         const compact = y > 50;
