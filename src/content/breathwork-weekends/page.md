@@ -1,44 +1,31 @@
 ---
 title: "Holotropic Breathwork Weekends"
 kicker: "Weekends in the Black Forest, Tuscany and beyond"
-subtitle: "The breath knows where to go. We learn to follow it."
-description: "What happens on a Holotropic Breathwork weekend with the Transpersonal Training: breathing in pairs, music, mandala and sharing, in a protected house. Who it is for, who leads it, what to bring."
+subtitle: "A collective ritual, outside ordinary time. Open to everyone."
+description: "What a Holotropic Breathwork weekend with the Transpersonal Training is like: breathing in pairs with music, mandala and sharing, in a protected house. Open to everyone; who leads it, who it is not for, what to bring."
 ---
 
-<!--
-  Written from Fabio's own texts (Drive: Reflections → MY_REFLECTIONS →
-  "Website Texts", section "Respirazione olotropica") and from Kati
-  Wortelkamp's lectures "Setting and concept of Holotropic Breathwork" and
-  "Music in Holotropic Breathwork" (Reflections → 23). Keep the voice: short
-  sentences, concrete details, no promises of healing.
--->
+## Seen from the inside
 
-## What it is
+> A weekend of Holotropic Breathwork is like a collective ritual, an experience outside ordinary time. A moment when people take care of themselves and of each other. The unconscious, and above all your own shadow, gets space to express itself, safe and outside any judgment. The body gets space to let out energy it has held back, for example when a trauma took shape.
+>
+> The magic of these weekends is the relationship that grows between the people in the group. Over several weekends it becomes a bond that does not break. You end up loving each other, with a sense of friendship and brotherhood that we often cannot find even in the families we come from. In short, you feel at home, and you find a home inside your own body.
+>
+> — *A student of the training*
 
-Holotropic Breathwork comes from the work of Stanislav and Christina Grof. You lie down, breathe a little deeper and faster than usual, and let evocative music carry you, in a protected room. *Holotropic* means "moving towards wholeness".
+## What happens on a weekend
 
-In this expanded state memories may come up, emotions, sensations in the body, images. Or sometimes, simply quiet. None of this has to be looked for, and none of it has to be avoided.
+You work in pairs. One person lies on a mat and breathes, a little deeper and faster than usual, with music that follows the shape of a session: an opening, a build-up, a peak, then the heart and a long, quiet ending. The other person sits beside them as a *sitter*: they watch over the breather, bring water or a tissue, accompany them to the toilet, and call a facilitator when it is needed. Then the two swap. On a double weekend everyone breathes once and sits once.
 
-## The inner healer
+A session can last three hours, sometimes four or five. Afterwards each person draws a mandala, and the group meets to share. Everyone says what they want to say, and nobody interprets it.
 
-What makes this more than a technique is a simple principle: the facilitator does not know what you need. Your psyche chooses what to bring to light, and in what order. The facilitator does not interpret, does not direct, does not push. They make sure you are safe, and they trust what is happening together with you.
-
-Experience comes first, understanding later. The person who breathes is the expert on their own experience.
-
-## How a weekend unfolds
-
-1. **Before you come.** A health questionnaire and a conversation on the phone, to get to know each other and see whether the experience is right for you now.
-2. **Introduction.** How the process works, the safety rules, and the work in pairs.
-3. **Breathing.** In pairs: one person breathes, the other sits beside them as a *sitter* and watches over them. Then you swap. On a double weekend everyone breathes once and sits once.
-4. **Mandala.** After the session you draw freely whatever stayed with you.
-5. **Sharing in the group.** You tell only what you want to tell. Nobody interprets.
-6. **Integration.** The days after a session can stay intense. If you need it, a conversation afterwards is possible.
+The facilitators support what the process wants to do; they do not decide what it should be. Experience comes first, understanding later. The person who breathes is the expert on their own experience. In the days after a weekend, a conversation with a facilitator is possible if you need one.
 
 ## Why in a group
 
-Breathwork can be done one to one, but it is a group method. The sounds of the other breathers, the shared field of the room, help each person out of the head and into the process. In the sharing you can say things that would sound strange anywhere else, and be understood by people who have been there.
+A session can be done one to one, but Holotropic Breathwork is a group method. The sounds of the other breathers and the shared field of the room help each person out of the head and into the process. In the sharing you can say things that would sound strange anywhere else, and be understood by people who have been through something similar.
 
-One facilitator holds eight to ten breathers; the sitters give the basic care, and when a process needs more strength for bodywork, others join in.
+One facilitator holds eight to ten breathers. The sitters give the basic care, and when a process needs more strength for bodywork, others join in.
 
 ## Why in a house, and never online
 
@@ -54,9 +41,15 @@ Facilitators and assistants who have been on the mat many times themselves, thro
 
 Where possible a weekend is held by a woman and a man together.
 
-## It is not for everyone, and that is fine
+## Who it is for, and who it is not for
 
-Holotropic Breathwork is intense, physically too. Before every weekend we ask you to fill in a health questionnaire, and sometimes to talk to your doctor. It is not suitable, for example, during pregnancy, with cardiovascular disease or serious high blood pressure, epilepsy, glaucoma or retinal detachment, recent surgery, or a history of psychotic episodes or bipolar disorder. If you take psychiatric medication, we look at it together with a doctor. When in doubt, we talk about it first, calmly.
+The weekends are open to everyone, not only to students of the training.
+
+The breathing is demanding for the body, a little like a long session of sport, and old memories can bring strong emotions with them. That is why everyone fills in a health questionnaire and has a conversation with the facilitator before the weekend. Some conditions rule it out or need a doctor's opinion first: heart disease, high blood pressure, pregnancy, epilepsy, glaucoma or retinal detachment, recent surgery, osteoporosis, a history of psychotic episodes or bipolar disorder. If you take psychiatric medication, the decision about it is your doctor's, not ours. If you are unsure, ask us before you sign up.
+
+## Booking and cost
+
+To sign up, [write to us](/#contact) and tell us which weekend you are interested in. The cost depends on the place and on the facilitator; we send it to you with the details of the weekend.
 
 ## What to bring
 
