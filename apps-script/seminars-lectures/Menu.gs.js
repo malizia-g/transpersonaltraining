@@ -44,8 +44,14 @@ function onOpen() {
   const ui = SpreadsheetApp.getUi();
   ui.createMenu('🚀 Automations')
     .addItem('🔄 Update Website (this will take 5 minutes)', 'triggerGitHubRebuild')
+    .addItem('🧪 Update staging preview (5 minutes)', 'triggerStagingRebuild')
     .addSeparator()
     .addItem('📊 Open JSON in New Tab', 'openJsonInNewTab')
+    .addItem('🏷️ Fill empty lecture topics', 'fillLectureTopics')
+    .addSeparator()
+    // One-off (PastLectures.js); remove once it has run.
+    .addItem('📚 Add past lectures + seminars', 'addPastLecturesAndModules')
+    .addItem('🎨 Format sheets', 'formatSheetsFromMenu')
     .addSeparator()
     .addItem('✉️ Send upcoming seminars', 'sendSeminarsEmail')
     .addItem('✉️ Send upcoming lectures', 'sendLecturesEmail')
