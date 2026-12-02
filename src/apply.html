@@ -376,6 +376,6 @@ description: "Apply to our EUROTAS-accredited training in transpersonal psychoth
 
 {% block scripts %}
 {% if applications.open %}
-<script src="../scripts/pages/apply.js"></script>
+<script src="{{ '/scripts/pages/apply.js' | bust | url }}"></script>
 {% endif %}
 {% endblock %}

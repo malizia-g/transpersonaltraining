@@ -1,5 +1,5 @@
 ---
-aliases: ["Rita Aguilar", "Aguilar"]
+aliases: ["Rita Aguilar"]
 id: rita-aguila
 name: Rita Aguila
 location: Portugal

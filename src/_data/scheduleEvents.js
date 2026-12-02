@@ -4,8 +4,51 @@ const fs = require('fs');
 const path = require('path');
 const { hasSheetChanged, commitSheetTimestamp } = require('./sheetTimestamps');
 
-const SHEET_JSON_URL = 'https://script.google.com/macros/s/AKfycbyRGO028PWtWuqhz4GqKsdL4z-dsiI2RFocHhNbgPA8fjpm-y9j3ZLzX4TCYwYbMZ6i/exec?sheet=Seminars';
-const CACHE_FILE = path.join(__dirname, 'scheduleEvents.cache.json');
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbyRGO028PWtWuqhz4GqKsdL4z-dsiI2RFocHhNbgPA8fjpm-y9j3ZLzX4TCYwYbMZ6i/exec?sheet=';
+// One tab per training path, same columns in each (see lectureEvents.js).
+const PATH_TABS = [
+  { path: 'west', sheet: 'Seminars' },
+  { path: 'east', sheet: 'East Seminars' },
+  { path: 'pat', sheet: 'PAT Seminars' },
+];
+// New name because every row now carries its path: CI restores *.cache.json,
+// and the old file would be trusted without one.
+const CACHE_FILE = path.join(__dirname, 'scheduleEvents-paths.cache.json');
+
+// The web app fills a seminar's place from the Venues tab (facilitator "A & B",
+// location = country, venue, city, maps…) for the "Seminars" tab only. The
+// other paths' tabs arrive as typed, so do the same here — the website then
+// sees one shape whatever tab a seminar came from. Mirrors enrichSeminar_()
+// in apps-script/seminars-lectures/JSON-API.js.
+function venueIndex(rows) {
+  const out = {};
+  for (const r of Array.isArray(rows) ? rows : []) {
+    const key = String(r.location || '').trim();
+    if (!key) continue;
+    out[key] = {
+      place: (r.place || '').trim(), city: (r['nearest city'] || '').trim(), region: (r.region || '').trim(),
+      country: (r.country || '').trim(), address: (r.address || '').trim(), maps: (r['google maps'] || '').trim(),
+      arrival: (r.arrival || '').trim()
+    };
+  }
+  return out;
+}
+
+function enrichSeminar(row, venues) {
+  if (row.facilitator || !('facilitator 1' in row)) return row;
+  const out = { ...row };
+  out.facilitator = ['facilitator 1', 'facilitator 2', 'facilitator 3']
+    .map((k) => String(row[k] || '').trim()).filter(Boolean).join(' & ');
+  const label = String(row.location || '').trim();
+  const v = venues[label];
+  if (v) {
+    // A place with no country in the Venues tab (Rottweil, Montpellier…)
+    // keeps its own name as the location rather than becoming blank.
+    Object.assign(out, { locationlabel: label, location: v.country || label, venue: v.place, city: v.city,
+      region: v.region, address: v.address, maps: v.maps, arrival: v.arrival });
+  }
+  return out;
+}
 
 // Emergency valve: lets a deploy go out on cached data when the sheet's
 // web app is down and the content cannot wait.
@@ -70,7 +113,17 @@ module.exports = async function() {
   try {
     console.log('Fetching schedule data from Google Sheets...');
     
-    const data = await fetchUrlWithRetry(SHEET_JSON_URL, 'seminars');
+    const [venueRows, ...tabs] = await Promise.all([
+      fetchUrlWithRetry(SHEET_URL + 'Venues', 'venues'),
+      ...PATH_TABS.map(async ({ path: trainingPath, sheet }) => {
+        const rows = await fetchUrlWithRetry(SHEET_URL + encodeURIComponent(sheet), `seminars (${sheet})`);
+        // The web app answers a missing tab with { error }, not an empty list.
+        if (!Array.isArray(rows)) throw new Error(`tab "${sheet}": ${rows && rows.error ? rows.error : 'unexpected answer'}`);
+        return rows.map((item) => ({ ...item, path: trainingPath }));
+      })
+    ]);
+    const venues = venueIndex(venueRows);
+    const data = tabs.flat().map((row) => enrichSeminar(row, venues));
 
     // Map fields to ensure all expected fields are present
     const mappedData = data.map(item => {
@@ -86,7 +139,7 @@ module.exports = async function() {
       };
     });
     
-    console.log(`Successfully fetched ${mappedData.length} schedule events`);
+    console.log(`Successfully fetched ${mappedData.length} schedule events (${PATH_TABS.map(({ path: p }) => `${p} ${mappedData.filter((e) => e.path === p).length}`).join(', ')})`);
 
     // Event dates are free text ranges, so nothing here rejects a bad one.
     // Flag the ones no parser will understand: an indicative "August 2026" is

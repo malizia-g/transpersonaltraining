@@ -73,6 +73,9 @@ description: "In-person seminars of the Transpersonal Training: residential inte
                         Clear
                     </button>
                 </div>
+
+                {% set paths = scheduleEvents | trainingPaths %}
+                {% include "path-filter.njk" %}
                 
                 <!-- Filter Dropdowns -->
                 <div class="flex flex-wrap gap-4">
@@ -141,6 +144,7 @@ description: "In-person seminars of the Transpersonal Training: residential inte
                 {% endif %}
                 <li class="appointment-card border-b border-[color:var(--c-line)]"
                     data-date="{{ s.date }}"
+                    data-path="{{ s.path }}"
                     data-type1="{{ s.type1 | trim }}"
                     data-type2="{{ s.type2 | trim }}"
                     data-place="{{ s.placeLabel }}"
@@ -167,6 +171,7 @@ description: "In-person seminars of the Transpersonal Training: residential inte
                         </div>
                         <div class="flex flex-wrap sm:flex-col sm:items-end gap-1.5 self-start flex-shrink-0 sm:w-32">
                             {% if s.range and not s.isPast %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-acc-40)] bg-[color:var(--c-acc-15)] text-[color:var(--c-sec)]">Upcoming</span>{% endif %}
+                            {% if paths.length > 1 %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-line)] text-[color:var(--c-body-dim)]">{{ s.pathLabel }}</span>{% endif %}
                             {% if s.isOption %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-line)] text-[color:var(--c-body-dim)]">Optional</span>{% endif %}
                             {% for t in s.types %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-link-25)] bg-[color:var(--c-link-10)] text-[color:var(--c-link)]">{{ t | shortType }}</span>{% endfor %}
                             {% if s.moduleLabel %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-deep-25)] bg-[color:var(--c-deep-10)] text-[color:var(--c-heading)]">{{ s.moduleLabel }}</span>{% endif %}
@@ -232,5 +237,5 @@ description: "In-person seminars of the Transpersonal Training: residential inte
 </section>
 
 {% block scripts %}
-<script src="../scripts/pages/schedule-ssr.js"></script>
+<script src="{{ '/scripts/pages/schedule-ssr.js' | bust | url }}"></script>
 {% endblock %}

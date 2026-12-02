@@ -64,6 +64,9 @@ description: "Live online lectures in transpersonal psychology training. Learn h
                     </button>
                 </div>
 
+                {% set paths = lectureEvents | trainingPaths %}
+                {% include "path-filter.njk" %}
+
                 <div class="flex flex-wrap gap-4">
                     <!-- Period Filter -->
                     <div class="flex-1 min-w-[200px]">
@@ -127,6 +130,7 @@ description: "Live online lectures in transpersonal psychology training. Learn h
                 {% endif %}
                 <li class="lecture-card border-b border-[color:var(--c-line)]"
                     data-module="{{ l.module }}"
+                    data-path="{{ l.path }}"
                     data-people="{{ l.peopleKeys }}"
                     data-teachers="{{ l.teachers | names }}"
                     data-title="{{ l.title }}"
@@ -154,6 +158,7 @@ description: "Live online lectures in transpersonal psychology training. Learn h
                         </div>
                         <div class="flex flex-wrap sm:flex-col sm:items-end gap-1.5 self-start flex-shrink-0 sm:w-32">
                             {% if l.iso and not l.isPast %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-acc-40)] bg-[color:var(--c-acc-15)] text-[color:var(--c-sec)]">Upcoming</span>{% endif %}
+                            {% if paths.length > 1 %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-line)] text-[color:var(--c-body-dim)]">{{ l.pathLabel }}</span>{% endif %}
                             {% if l.module %}<span class="whitespace-nowrap text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[color:var(--c-deep-25)] bg-[color:var(--c-deep-10)] text-[color:var(--c-heading)]">Module {{ l.module }}</span>{% endif %}
                             {% if l.videoLink %}
                             <button type="button" onclick="toggleInlineVideo(this, '{{ l.videoLink }}')"
@@ -205,5 +210,5 @@ description: "Live online lectures in transpersonal psychology training. Learn h
 </section>
 
 {% block scripts %}
-<script src="../scripts/pages/lectures-schedule.js"></script>
+<script src="{{ '/scripts/pages/lectures-schedule.js' | bust | url }}"></script>
 {% endblock %}
