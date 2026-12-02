@@ -647,10 +647,15 @@ body.mobile-menu-open { overflow: hidden; }
     content: "";
     position: absolute;
     inset: 0 0 auto 0;
-    height: calc(100% + 3.5rem);
+    height: calc(100% + 7rem);
+    /* Eased stops: a long, gradual tail instead of a line where it ends. */
     background: linear-gradient(to bottom,
         hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .82) 0%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .62) 55%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .74) 28%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .52) 52%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .28) 72%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .10) 87%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .03) 95%,
         hsl(var(--deep-h) var(--deep-s) var(--deep-l) / 0) 100%);
     opacity: var(--nav-veil, 1);
     pointer-events: none;
@@ -663,13 +668,22 @@ body.mobile-menu-open { overflow: hidden; }
 :is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1)::before {
     content: "";
     position: absolute;
-    /* An even, soft-edged plate rather than a radial halo: long lines on a
-       phone run edge to edge and would fall outside a halo's bright rim. */
-    inset: -2.5rem -3.5rem;
+    /* A wide ellipse that stays dense across the text and fades out over a
+       long, eased tail. No CSS filter: a blur over the playing hero video
+       has to be recomputed on every frame, which can freeze the video in
+       some browsers, and it still showed the edge of the box. */
+    inset: -7rem -10rem;
     z-index: -1;
-    background: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .74);
-    filter: blur(48px);
-    border-radius: 50%;
+    background: radial-gradient(ellipse closest-side at 50% 50%,
+        var(--plate) 0%,
+        var(--plate) 58%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .82)) 68%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .55)) 78%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .28)) 87%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .09)) 94%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / 0) 100%);
+    --plate-a: .76;
+    --plate: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / var(--plate-a));
     pointer-events: none;
 }
 @media (max-width: 767px) {
@@ -678,8 +692,8 @@ body.mobile-menu-open { overflow: hidden; }
         --v-hero-mid: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .36);
     }
     :is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1)::before {
-        inset: -3.5rem -2.5rem;
-        background: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .8);
+        inset: -6rem -4rem;
+        --plate-a: .8;
     }
 }
 :is(.hero-clear, .hero-clear-home) .p4-kicker {
