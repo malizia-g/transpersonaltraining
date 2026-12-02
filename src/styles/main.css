@@ -707,3 +707,8 @@ body.mobile-menu-open { overflow: hidden; }
 .detail-prose a:hover { color: var(--c-link-hover); }
 .detail-prose strong { font-weight: 600; color: var(--c-heading); }
 .detail-prose h2, .detail-prose h3 { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--c-heading); font-weight: 600; margin: 1.5rem 0 .5rem; font-size: 1.35rem; }
+
+/* Venue directions accordion (_includes/venue-directions.njk): our own
+   chevron replaces the native marker, in every browser. */
+.venue-directions summary::-webkit-details-marker { display: none; }
+.venue-directions summary:focus-visible { outline: 2px solid var(--c-link); outline-offset: 2px; }
