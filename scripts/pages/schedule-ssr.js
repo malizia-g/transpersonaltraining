@@ -31,6 +31,18 @@ function extractYear(dateString) {
     return loose ? parseInt(loose[1]) : null;
 }
 
+// The training path switch (src/_includes/path-filter.njk): radio buttons,
+// "" for all paths. Absent when the page has only one path.
+function selectedPath() {
+    const checked = document.querySelector('input[name="path"]:checked');
+    return checked ? checked.value : '';
+}
+
+function setPath(value) {
+    const radio = document.querySelector(`input[name="path"][value="${value}"]`);
+    if (radio) radio.checked = true;
+}
+
 const MONTH_NAMES = ['january', 'february', 'march', 'april', 'may', 'june',
     'july', 'august', 'september', 'october', 'november', 'december'];
 
@@ -172,11 +184,14 @@ function initializeFilters() {
     if (filterPeriod) {
         filterPeriod.addEventListener('change', applyFilters);
     }
+
+    document.querySelectorAll('input[name="path"]').forEach(r => r.addEventListener('change', applyFilters));
     
     // Clear filters button
     if (clearBtn) {
         clearBtn.addEventListener('click', () => {
             if (filterPeriod) filterPeriod.value = 'future';
+            setPath('');
             if (filterYear) filterYear.value = '';
             if (filterType) filterType.value = '';
             if (filterFacilitator) filterFacilitator.value = '';
@@ -191,6 +206,9 @@ function initializeFilters() {
     if (filterPeriod && wanted && [...filterPeriod.options].some(o => o.value === wanted)) {
         filterPeriod.value = wanted;
     }
+    // ?path=east (or west, pat): a link can open the list on one path.
+    const wantedPath = new URLSearchParams(window.location.search).get('path');
+    if (wantedPath) setPath(wantedPath);
 
     // Apply initial filters (future events by default)
     applyFilters();
@@ -208,6 +226,7 @@ function applyFilters() {
     const emptyFilteredState = document.getElementById('empty-filtered-state');
     
     const selectedPeriod = filterPeriod?.value || 'future';
+    const selectedPathKey = selectedPath();
     const selectedYear = filterYear?.value || '';
     const selectedType = filterType?.value || '';
     const selectedFacilitator = filterFacilitator?.value || '';
@@ -228,6 +247,7 @@ function applyFilters() {
                             (selectedPeriod === 'future' && period !== 'past') ||
                             (selectedPeriod === 'past' && period === 'past') ||
                             (selectedPeriod === 'tbd' && period === 'undated');
+        const matchesPath = !selectedPathKey || (card.dataset.path || '').split(' ').includes(selectedPathKey);
         const matchesYear = !selectedYear || cardYear == selectedYear;
         const matchesType = !selectedType || cardType1 === selectedType || cardType2 === selectedType;
         // data-people is "|kati-wortelkamp|lyudmila-skartsesku|": one person per
@@ -235,7 +255,7 @@ function applyFilters() {
         const matchesFacilitator = !selectedFacilitator || cardPeople.includes('|' + selectedFacilitator + '|');
         const matchesLocation = !selectedLocation || cardPlace === selectedLocation;
         
-        if (matchesPeriod && matchesYear && matchesType && matchesFacilitator && matchesLocation) {
+        if (matchesPeriod && matchesPath && matchesYear && matchesType && matchesFacilitator && matchesLocation) {
             card.style.display = '';
             visibleCount++;
         } else {
@@ -281,6 +301,7 @@ function updateFilterCount() {
     const filterLocation = document.getElementById('filter-location');
     
     const hasActiveFilters = (filterPeriod?.value !== 'future') ||
+                            selectedPath() ||
                             filterYear?.value ||
                             filterType?.value ||
                             filterFacilitator?.value ||

@@ -76,12 +76,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/lectures/art-therapy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/lectures/aspects-of-trauma/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures/biotransenergetics/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://transpersonal-training.com/lectures/collective-and-transgenerational-trauma/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/lectures/consciousness-self-and-ego/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,6 +131,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/lectures/heart-and-spiritual-activism-in-psychotherapy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures/holotropic-states-of-consciousness/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -126,7 +146,17 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/lectures/integral-education-for-inner-and-social-transformation/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures/integration/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/lectures/ken-wilber-integral-theory/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -156,7 +186,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/lectures/preparation-and-integration-in-psychedelic-assisted-therapy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures/process-oriented-therapy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/lectures/protection-and-self-care-in-healing-sessions/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/lectures/psychedelic-assisted-therapy-science-and-practice/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -211,12 +256,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/lectures/supervision-in-psychedelic-assisted-therapy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/lectures/the-enneagram-in-personality-psychopathology-and-psychotherapy/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures/the-hero-s-journey/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/lectures/the-law-of-origin/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -271,12 +331,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-chisinau-2027-05-15/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-chisinau-2027-04-24/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-riga-2027-04-17/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/seminars/intensive-holotropic-breathwork-and-working-with-the-old-central-and-the-essence-freiburg-todtmoos-2027-04-06/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-chisinau-2027-04-03/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-chisinau-2027-03-13/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/seminars/intensive-bodywork-in-holotropic-breathwork-freiburg-todtmoos-2027-02-24/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-chisinau-2027-02-20/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -287,6 +377,11 @@
   </url>
   <url>
     <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-freiburg-todtmoos-2026-12-10/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/double-holotropic-breathwork-chisinau-2026-12-05/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -426,6 +521,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-relationships-2025-04-17/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/seminars/intensive-from-regression-to-progression-freiburg-todtmoos-2025-02-21/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -436,12 +536,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/seminars/intervision-chisinau-2025-01-12/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/individual-work-with-lev-belogorodskii-chisinau-2025-01-10/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/seminars/intensive-grof-breathwork-freiburg-todtmoos-2024-11-28/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/seminars/supervision-and-feedback-2024-11-17/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-riga-2024-11-09/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/supervision-and-feedback-2024-10-19/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -471,7 +591,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/seminars/practice-in-process-oriented-psychotherapy-2024-05-31/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-riga-2024-05-18/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-riga-2024-05-04/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/meditation-in-developing-your-counseling-skills-2024-04-27/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -481,7 +616,242 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2024-04-20/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/practice-and-supervision-symbolism-and-shadow-in-psychotherapy-chisinau-2024-03-29/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/seminars/intensive-grof-breathwork-freiburg-todtmoos-2024-02-29/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2024-02-17/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2023-12-15/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-with-lev-belogorodskii-chisinau-2023-11-18/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-effects-of-thoughts-on-matter-chisinau-2023-11-11/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-rottweil-2023-10-19/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2023-10-13/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-holotropic-breathwork-and-ceremony-chisinau-2023-09-22/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2023-07-07/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-holotropic-breathwork-wurzburg-2023-07-05/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/summer-school-in-moldova-chisinau-2023-05-24/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2023-05-12/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-riga-2023-04-29/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-munich-2023-04-27/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2023-04-21/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-and-practice-with-jure-biechonski-chisinau-2023-04-07/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-intensive-2023-03-31/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2023-03-25/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-wurzburg-2023-03-17/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/counseling-workshop-chisinau-2023-03-05/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2023-03-04/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2023-03-03/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2023-02-12/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/counseling-skills-workshop-chisinau-2023-02-11/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-rottweil-2023-02-03/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-2023-02-03/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2023-02-01/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-the-main-criteria-for-counselling-chisinau-2023-01-22/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2023-01-21/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2022-12-02/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-intensive-milan-carate-brianza-2022-11-25/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/the-healing-power-of-presence-2022-11-19/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2022-10-29/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-riga-2022-10-19/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2022-10-19/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-and-shamanic-ritual-montpellier-2022-09-19/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2022-09-09/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2022-07-08/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/summer-school-in-moldova-chisinau-2022-06-23/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2022-06-11/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-riga-2022-05-21/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2022-05-06/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-freiburg-todtmoos-2022-04-08/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-holotropic-breathwork-chisinau-2022-03-18/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/holotropic-breathwork-chisinau-2021-11-26/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/seminars/intensive-the-body-mind-principle-and-resource-communication-chisinau-2021-10-29/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
