@@ -634,16 +634,12 @@ body.mobile-menu-open { overflow: hidden; }
     text-shadow: 0 0 2px rgb(0 0 0 / .7), 0 1px 4px rgb(0 0 0 / .6), 0 2px 18px rgb(0 0 0 / .5);
 }
 
-/* ── Header text over photographs: WCAG AA (4.5:1) at the top of the page ──
-   Measured against the brightest pixels behind each word, text shadow not
-   counted. Two veils, no change to the photographs themselves:
-   - behind the transparent navbar, a top fade that disappears as the dark
-     bar fades in on scroll (navigation.js drives --nav-veil);
-   - behind the hero copy, a soft halo attached to the block that holds the
-     h1, so it follows the copy wherever a page places it.
-   The kicker is set in light text: the gold is a mid tone and could only
-   reach 4.5:1 on near-black; its gold hairlines stay. */
-#navbar::before {
+/* ── Home only: a veil behind the transparent menu bar ──
+   At the top of the home page the menu sits on the bright sky of the
+   video. A fade behind it keeps the menu readable, and gives way to the
+   dark bar as that fades in on scroll (navigation.js drives --nav-veil).
+   Only on the home page (navigation.njk adds .nav-veil there). */
+#navbar.nav-veil::before {
     content: "";
     position: absolute;
     inset: 0 0 auto 0;
@@ -660,44 +656,6 @@ body.mobile-menu-open { overflow: hidden; }
     opacity: var(--nav-veil, 1);
     pointer-events: none;
     z-index: 0;
-}
-:is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1) {
-    position: relative;
-    isolation: isolate;
-}
-:is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1)::before {
-    content: "";
-    position: absolute;
-    /* A wide ellipse that stays dense across the text and fades out over a
-       long, eased tail. No CSS filter: a blur over the playing hero video
-       has to be recomputed on every frame, which can freeze the video in
-       some browsers, and it still showed the edge of the box. */
-    inset: -7rem -10rem;
-    z-index: -1;
-    background: radial-gradient(ellipse closest-side at 50% 50%,
-        var(--plate) 0%,
-        var(--plate) 58%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .82)) 68%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .55)) 78%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .28)) 87%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / calc(var(--plate-a) * .09)) 94%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / 0) 100%);
-    --plate-a: .76;
-    --plate: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / var(--plate-a));
-    pointer-events: none;
-}
-@media (max-width: 767px) {
-    /* On a phone the home copy fills the brightest part of the sky. */
-    .hero-clear-home {
-        --v-hero-mid: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .36);
-    }
-    :is(.hero-clear, .hero-clear-home) :is(div, section):has(> h1)::before {
-        inset: -6rem -4rem;
-        --plate-a: .8;
-    }
-}
-:is(.hero-clear, .hero-clear-home) .p4-kicker {
-    color: var(--c-on-dark-1) !important;
 }
 
 /* ── Detail pages: /teachers/<id>/, /seminars/<slug>/, /lectures/<topic>/ ──
