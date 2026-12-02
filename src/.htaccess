@@ -84,8 +84,8 @@ RewriteRule ^seminars/?$ https://transpersonal-training.com/schedule/ [R=301,L]
 # 64% of the old site's organic clicks. Each one now goes to that teacher's
 # own page, /teachers/<id>/ (src/teachers/teacher.njk) — one URL per person
 # again, as on the old site, instead of the earlier many-to-one redirect to
-# /teachers/#<id>. Anyone still holding a #<id> link is forwarded to the
-# same page by the script at the bottom of src/teachers.html.
+# an anchor on the overview page. Anyone still holding such an anchor link is
+# forwarded to the same page by the script at the bottom of src/teachers.html.
 #
 # 28 of 32 old slugs match the teacher's id exactly:
 

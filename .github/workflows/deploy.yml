@@ -156,7 +156,9 @@ jobs:
 
             # Anchors need the NE flag; without it mod_rewrite emits %23 and the
             # redirect lands on a path that does not exist. This happened in production once.
-            if grep '/teachers/#' _site/.htaccess | grep -qv 'NE'; then
+            # Only RewriteRule lines count: a comment mentioning such a URL
+            # once blocked a deploy that had no anchor rules at all.
+            if grep -E '^[[:space:]]*RewriteRule.*/teachers/#' _site/.htaccess | grep -qv 'NE'; then
               note "a /teachers/# rule is missing the NE flag — it would redirect to a 404"
             fi
 
