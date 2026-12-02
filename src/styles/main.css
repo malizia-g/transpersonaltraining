@@ -643,19 +643,22 @@ body.mobile-menu-open { overflow: hidden; }
     content: "";
     position: absolute;
     inset: 0 0 auto 0;
-    height: calc(100% + 7rem);
-    /* Eased stops: a long, gradual tail instead of a line where it ends. */
+    /* Just the menu bar, with a short eased tail: it must end above the
+       hero copy (on a phone the kicker starts right below the bar). */
+    height: calc(100% + 1.25rem);
     background: linear-gradient(to bottom,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .82) 0%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .74) 28%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .52) 52%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .28) 72%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .10) 87%,
-        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .03) 95%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .72) 0%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .62) 45%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .34) 72%,
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .10) 90%,
         hsl(var(--deep-h) var(--deep-s) var(--deep-l) / 0) 100%);
     opacity: var(--nav-veil, 1);
     pointer-events: none;
     z-index: 0;
+}
+@media (max-width: 767px) {
+    /* The kicker starts about 1rem below the bar here. */
+    #navbar.nav-veil::before { height: calc(100% + .5rem); }
 }
 
 /* ── Detail pages: /teachers/<id>/, /seminars/<slug>/, /lectures/<topic>/ ──
