@@ -13,7 +13,8 @@ Thumbs.db
 *.zip
 
 # IDE
-.vscode/
+.vscode/*
+!.vscode/tasks.json
 .idea/
 
 # Logs

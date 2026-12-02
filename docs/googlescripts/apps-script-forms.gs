@@ -582,9 +582,65 @@ function handleContact_(data) {
       html: contactReplyHtml_(name, message, hasBrochure)
     });
   status.push(confirmError ? 'Reply FAILED: ' + confirmError : 'Reply sent to ' + email);
+  if (newsletter) status.push(addToNewsletter_(name, email));
   sh.getRange(row, 6).setValue(status.join(' · '));
 
   return json_({ status: 'ok' });
+}
+
+// ---- Newsletter (Brevo) ---------------------------------------------------
+// Puts someone who ticked the newsletter box on the contact form into the
+// general Brevo list, the one the newsletter goes to. Needs two Script
+// Properties in THIS project (⚙️ Project Settings → Script properties), the
+// same values as in the Seminars/Lectures project:
+//   BREVO_API_KEY  = the Brevo API key
+//   BREVO_LIST_ALL = the ID of the master list on Brevo
+// Returns a line for the sheet's status column; never throws, so a Brevo
+// problem can't stop the enquiry going through.
+function addToNewsletter_(name, email) {
+  try {
+    var props = PropertiesService.getScriptProperties();
+    var apiKey = props.getProperty('BREVO_API_KEY');
+    var listId = props.getProperty('BREVO_LIST_ALL');
+    if (!apiKey || !listId) return 'Newsletter: BREVO_API_KEY / BREVO_LIST_ALL not set, add them by hand';
+    var res = UrlFetchApp.fetch('https://api.brevo.com/v3/contacts', {
+      method: 'post',
+      contentType: 'application/json',
+      headers: { 'api-key': apiKey, accept: 'application/json' },
+      payload: JSON.stringify({
+        email: email,
+        attributes: { FIRSTNAME: name },
+        listIds: [Number(listId)],
+        updateEnabled: true // already in Brevo → just add them to the list
+      }),
+      muteHttpExceptions: true
+    });
+    var code = res.getResponseCode();
+    return code < 300 ? 'Added to newsletter' : 'Newsletter FAILED (' + code + '): ' + res.getContentText().slice(0, 200);
+  } catch (err) {
+    return 'Newsletter FAILED: ' + err;
+  }
+}
+
+// Run ONCE by hand from the editor: adds to Brevo everyone in the Contact
+// sheet who ticked the newsletter box ("Yes") but isn't there yet — the
+// people who wrote in before the form did this by itself. Safe to run again:
+// rows already marked "Added to newsletter" are skipped.
+function backfillNewsletter() {
+  var sh = sheet_(CONTACT_SHEET, ['Received', 'Name', 'Email', 'Message', 'Newsletter', 'Email status']);
+  var rows = sh.getDataRange().getValues();
+  var done = [];
+  for (var i = 1; i < rows.length; i++) {
+    var name = String(rows[i][1] || '').trim();
+    var email = String(rows[i][2] || '').trim();
+    var wants = String(rows[i][4] || '').trim().toLowerCase() === 'yes';
+    var notes = String(rows[i][5] || '');
+    if (!wants || !email || notes.indexOf('Added to newsletter') !== -1) continue;
+    var result = addToNewsletter_(name, email);
+    sh.getRange(i + 1, 6).setValue(notes ? notes + ' · ' + result : result);
+    done.push(email + ' → ' + result);
+  }
+  Logger.log(done.length ? done.join('\n') : 'Nobody left to add.');
 }
 
 // The brochure PDF from Drive, ready to attach — or null if it isn't set up
