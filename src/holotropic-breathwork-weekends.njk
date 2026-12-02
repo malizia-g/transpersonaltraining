@@ -1,0 +1,88 @@
+---
+layout: base.njk
+permalink: /holotropic-breathwork-weekends/
+eleventyComputed:
+  title: "{{ ('breathwork-weekends/page.md' | pageContent).data.title }} — Transpersonal Training"
+  description: "{{ ('breathwork-weekends/page.md' | pageContent).data.description }}"
+---
+{# The explanatory page every breathwork weekend links to. The text lives in
+   src/content/breathwork-weekends/page.md (Fabio's own words, see the note
+   there); the dates, the facilitators and the count come from the Seminars
+   sheet, so the page keeps itself current. #}
+{% set doc = 'breathwork-weekends/page.md' | pageContent %}
+{% set w = scheduleEvents | weekendSummary %}
+{% set heroImage = '/assets/images/Techniques/technique-mandala-breathwork' %}
+{% set heroAlt = 'A mandala drawn after a Holotropic Breathwork session' %}
+{% set heroPosition = 'object-[50%_70%]' %}
+{% set kicker = doc.data.kicker %}
+{% set heading = doc.data.title %}
+{% set subheading = doc.data.subtitle %}
+{% include "detail-hero.njk" %}
+
+<div class="bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
+    <nav aria-label="Breadcrumb" class="container mx-auto px-6 py-4">
+        <div class="flex items-center gap-2 text-sm text-[color:var(--c-body-dim)] flex-wrap">
+            <a href="{{ '/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Home</a>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            <a href="{{ '/schedule/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Intensive Schedule</a>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            <span class="text-[color:var(--c-heading)] font-medium">Breathwork weekends</span>
+        </div>
+    </nav>
+</div>
+
+<section class="py-16 md:py-20 bg-[color:var(--c-paper-hi)]">
+    <div class="container mx-auto px-6">
+        <div class="max-w-6xl mx-auto grid lg:grid-cols-[1fr_minmax(0,320px)] gap-10 lg:gap-14 items-start">
+            <article class="min-w-0 detail-prose weekend-prose">
+                {{ doc.html | safe }}
+            </article>
+
+            <aside class="lg:sticky lg:top-28 space-y-6">
+                <div class="bg-[color:var(--c-paper-card)] border border-[color:var(--c-line)] shadow-sm">
+                    <div class="h-1 bg-gradient-to-r from-[var(--c-deep)] via-[var(--c-link)] to-[var(--c-acc)]"></div>
+                    <div class="p-6">
+                        <p class="p4-kicker text-[color:var(--c-sec)] mb-4">Next weekends</p>
+                        {% if w.upcoming.length %}
+                        <ul class="space-y-4">
+                            {% for s in w.upcoming %}
+                            <li>
+                                <a href="{{ s.url | url }}" class="group block">
+                                    <span class="block text-sm text-[color:var(--c-body-dim)]">{{ s.dateText }}</span>
+                                    <span class="block font-medium text-[color:var(--c-heading)] group-hover:text-[color:var(--c-link)]">{{ s.cleanTitle }}</span>
+                                    <span class="block text-xs text-[color:var(--c-body-dim)]">{{ s.placeLabel }}{% if s.facilitators.length %} · {{ s.facilitators | names }}{% endif %}</span>
+                                </a>
+                            </li>
+                            {% endfor %}
+                        </ul>
+                        {% else %}
+                        <p class="text-sm text-[color:var(--c-body)]">New dates are coming soon.</p>
+                        {% endif %}
+                        <a href="{{ '/' | url }}#contact" class="mt-6 block text-center bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-heading)] px-5 py-3 font-medium transition-colors">Ask about a weekend</a>
+                    </div>
+                </div>
+
+                {% if w.leaders.length %}
+                <div class="bg-[color:var(--c-paper-card)] border border-[color:var(--c-line)] p-6">
+                    <p class="p4-kicker text-[color:var(--c-sec)] mb-4">Facilitators</p>
+                    <ul class="space-y-3">
+                        {% for p in w.leaders %}
+                        <li>
+                            <a href="{{ p.url | url }}" class="group flex items-center gap-3">
+                                <img src="{{ p.teacher.image | url }}" alt="" class="w-12 h-12 object-cover flex-shrink-0"{% if p.teacher.imagePosition %} style="object-position: {{ p.teacher.imagePosition }};"{% endif %} loading="lazy">
+                                <span class="font-medium text-[color:var(--c-heading)] group-hover:text-[color:var(--c-link)]">{{ p.name }}</span>
+                            </a>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+
+                <p class="text-sm text-[color:var(--c-body-dim)] px-1">
+                    {{ w.held }} breathwork weekends held since {{ w.since }}, in {{ w.places | listJoin }}.
+                    <a href="{{ '/schedule/' | url }}?period=all" class="text-[color:var(--c-link)] underline underline-offset-2">See them all</a>.
+                </p>
+            </aside>
+        </div>
+    </div>
+</section>

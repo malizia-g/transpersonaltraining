@@ -642,6 +642,10 @@ body.mobile-menu-open { overflow: hidden; }
 .detail-prose p + ul,
 .detail-prose ul + p { margin-top: 1rem; }
 .detail-prose ul { list-style: disc; padding-left: 1.4rem; }
+.detail-prose ol { list-style: decimal; padding-left: 1.4rem; }
+.detail-prose ol li { margin: .5rem 0; padding-left: .25rem; }
+.detail-prose ol li::marker { color: var(--c-sec); font-weight: 600; }
+.detail-prose p + ol, .detail-prose ol + p { margin-top: 1rem; }
 .detail-prose ul li { margin: .4rem 0; }
 .detail-prose ul li::marker { color: var(--c-link); }
 .detail-prose a { color: var(--c-link); text-decoration: underline; text-underline-offset: 3px; }
