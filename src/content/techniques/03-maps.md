@@ -14,6 +14,31 @@ icons:
   "Psychedelic Studies, Harm Reduction & Integration": flask-conical
   "The Hero's Journey & the Evolution of Consciousness": compass
   The Body–Mind Foundations: brain
+# "Go deeper in the lectures": per section title, the /lectures/<slug>/
+# pages whose article to link. A slug without an article stops the build.
+articles:
+  Love as a Spectrum of Consciousness:
+    - love-in-the-context-of-psychotherapy
+  Maps of the Psyche:
+    - stanislav-grof-s-map-of-the-psyche
+    - analytical-psychology-c-g-jung
+    - psychosynthesis
+    - perinatal-matrices-death-and-rebirth
+  Ancestral Trauma:
+    - collective-and-transgenerational-trauma
+    - family-constellations
+  Shadow Work:
+    - analytical-psychology-c-g-jung
+    - archetypes
+  "Psychedelic Studies, Harm Reduction & Integration":
+    - psychedelics-in-therapy
+    - spiritual-emergency
+  "The Hero's Journey & the Evolution of Consciousness":
+    - the-hero-s-journey
+    - creative-evolution-2-0
+  The Body–Mind Foundations:
+    - the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds
+    - holotropic-states-of-consciousness
 ---
 
 ### Love as a Spectrum of Consciousness

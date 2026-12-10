@@ -2,39 +2,9 @@
 // taught on it (Gestalt Chair Work I–VI, seven Constellations evenings…).
 // One rich page per subject rather than one thin page per evening: the
 // grouping lives in lib/site-model.js (TOPICS).
-const fs = require('fs');
-const path = require('path');
-const matter = require('gray-matter');
 const { lectureTopics } = require('../../lib/site-model');
+const { articleFor } = require('../../lib/lecture-articles');
 const SITE = 'https://transpersonal-training.com';
-
-// The long-form article of a topic, when there is one: src/content/lectures/
-// *.md, imported from Google Docs by scripts/import-lecture-articles.js. Its
-// `topic:` is the sheet's Topic text, which is what ties it to the page.
-const ARTICLE_DIR = path.join(__dirname, '..', 'content', 'lectures');
-function loadArticles() {
-  if (!fs.existsSync(ARTICLE_DIR)) return [];
-  return fs.readdirSync(ARTICLE_DIR).filter((f) => f.endsWith('.md')).map((f) => {
-    const { data, content } = matter(fs.readFileSync(path.join(ARTICLE_DIR, f), 'utf8'));
-    return { ...data, body: content, faq: faqOf(content) };
-  });
-}
-function articleFor(topic) {
-  const key = (s) => String(s || '').trim().toLowerCase();
-  return loadArticles().find((a) => key(a.topic) === key(topic.title)) || null;
-}
-
-// The "## Frequently Asked Questions" section, as { q, a } pairs for FAQPage
-// structured data: each "### question" and the plain text under it.
-function faqOf(md) {
-  const m = md.match(/^##\s+Frequently Asked Questions\s*$([\s\S]*?)(?=^##\s|(?![\s\S]))/m);
-  if (!m) return [];
-  return m[1].split(/^###\s+/m).slice(1).map((block) => {
-    const [q, ...rest] = block.split('\n');
-    const a = rest.join(' ').replace(/[*_`>]/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
-    return { q: q.trim(), a };
-  }).filter((x) => x.q && x.a);
-}
 
 function clip(text, max) {
   text = String(text || '').replace(/\s+/g, ' ').trim();

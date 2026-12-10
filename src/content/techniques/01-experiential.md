@@ -10,6 +10,20 @@ icons:
   Holotropic Breathing: wind
   Working with Groups: users
   "Trance, Ritual & Expressive Tools": drum
+# "Go deeper in the lectures": per section title, the /lectures/<slug>/
+# pages whose article to link. A slug without an article stops the build.
+articles:
+  Holotropic Breathing:
+    - holotropic-states-of-consciousness
+    - strategy-of-holotropic-breathwork-sessions
+    - music-in-holotropic-breathwork
+  Working with Groups:
+    - family-constellations
+    - practice-and-supervision
+  "Trance, Ritual & Expressive Tools":
+    - biotransenergetics
+    - process-oriented-therapy
+    - meditation-and-heart-based-therapy
 ---
 
 ### Holotropic Breathing

@@ -5,10 +5,11 @@ description: "The pillars our school is built on, and the three branches that gr
 ---
 
 {% set intro = 'techniques/00-intro.md' | pageContent %}
-{% set experiential = 'techniques/01-experiential.md' | pageSections %}
-{% set oneToOne = 'techniques/02-one-to-one.md' | pageSections %}
-{% set maps = 'techniques/03-maps.md' | pageSections %}
+{% set experiential = 'techniques/01-experiential.md' | pageSections | withArticles(lectureEvents, 'techniques/01-experiential.md') %}
+{% set oneToOne = 'techniques/02-one-to-one.md' | pageSections | withArticles(lectureEvents, 'techniques/02-one-to-one.md') %}
+{% set maps = 'techniques/03-maps.md' | pageSections | withArticles(lectureEvents, 'techniques/03-maps.md') %}
 {% set sections = [experiential, oneToOne, maps] %}
+{% set introArticles = intro.data.articles | articleLinks(lectureEvents, 'techniques/00-intro.md') %}
 
 {# ── The leaves ──────────────────────────────────────────────────────────────
    One shape for all three branches: a bordered box of native <details>, the
@@ -46,24 +47,26 @@ description: "The pillars our school is built on, and the three branches that gr
             </picture>
             {% endif %}
             <div class="tq-prose leading-relaxed {{ proseCls }}">{{ block.html | safe }}</div>
+            {% if block.articles.length %}
+            {# Where the leaf is taught at length: the lecture-topic articles. #}
+            <div class="mt-7 pt-5 border-t {{ ruleCls }}">
+                <p class="text-xs uppercase tracking-[0.18em] font-semibold {{ teachersCls }} mb-3">Go deeper in the lectures</p>
+                <ul class="flex flex-col gap-2">
+                    {% for a in block.articles %}
+                    <li>
+                        <a href="{{ a.url | url }}" title="{{ a.title }}" class="group inline-flex items-start gap-2 font-medium {{ titleCls }} hover:text-[color:var(--c-link-hover)]">
+                            <i data-lucide="arrow-right" class="w-4 h-4 mt-1 shrink-0 {{ chevronCls }} transition-transform group-hover:translate-x-0.5" aria-hidden="true"></i>
+                            <span class="underline decoration-[color:var(--c-acc-40)] underline-offset-4 group-hover:decoration-current">{{ a.shortTitle }}</span>
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
         </div>
     </details>
     {% endfor %}
 </div>
-{% endmacro %}
-
-{% macro darkLeaves(sec) %}
-{{ leaves(sec,
-    'border border-[color:var(--c-acc-40)] bg-[color:var(--c-deep-2)]',
-    'divide-[color:var(--c-acc-25)]',
-    'hover:bg-[color:var(--c-deep-20)]',
-    'bg-[color:var(--c-acc)] text-[color:var(--c-deep)]',
-    'text-[color:var(--c-paper-hi)]',
-    'text-[color:var(--c-acc)]',
-    'text-[color:var(--c-on-dark-3)]',
-    'text-[color:var(--c-on-dark-2)]',
-    'text-[color:var(--c-acc)]',
-    'border-[color:var(--c-acc-25)]') }}
 {% endmacro %}
 
 {% macro lightLeaves(sec) %}
@@ -143,6 +146,13 @@ description: "The pillars our school is built on, and the three branches that gr
             <div class="tq-lead text-lg md:text-xl text-[color:var(--c-body)] leading-relaxed font-light">
                 {{ intro.html | safe }}
             </div>
+            {% if introArticles.length %}
+            <p class="mt-8 text-sm md:text-base text-[color:var(--c-body-dim)]">
+                Read the charter at length in
+                {% for a in introArticles %}<a href="{{ a.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ a.shortTitle }}</a>{% if not loop.last %}, {% endif %}{% endfor %},
+                or browse <a href="{{ '/lectures/' | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">all lecture topics</a>.
+            </p>
+            {% endif %}
         </div>
     </div>
 </section>
@@ -221,21 +231,21 @@ description: "The pillars our school is built on, and the three branches that gr
 </section>
 
 <!-- ═══ Branch 01 · Holotropic Breathing & Experiential Work ═══ -->
-<section id="{{ experiential.data.anchor }}" class="scroll-mt-24 py-20 md:py-28 bg-[color:var(--c-deep)] overflow-hidden">
+<section id="{{ experiential.data.anchor }}" class="scroll-mt-24 py-20 md:py-28 bg-[color:var(--c-paper)] overflow-hidden">
     <div class="container mx-auto px-6">
         {{ branchHeader(experiential,
-            'text-[color:var(--c-acc-60)]',
-            'text-[color:var(--c-paper-hi)]',
-            'text-[color:var(--c-on-dark-3)]') }}
+            'text-[color:var(--c-acc)]',
+            'text-[color:var(--c-heading)]',
+            'text-[color:var(--c-body-dim)]') }}
         <div class="max-w-5xl mx-auto">
-            {{ darkLeaves(experiential) }}
+            {{ lightLeaves(experiential) }}
         </div>
     </div>
 </section>
 
 <!-- Quote interlude -->
 <section class="relative py-24 md:py-32 overflow-hidden p4-parallax" style="background-image: url('{{ '/assets/images/Headers/hero-what-is-tp-window-forest.jpg' | url }}'); background-image: image-set(url('{{ '/assets/images/Headers/hero-what-is-tp-window-forest.webp' | url }}') type('image/webp'), url('{{ '/assets/images/Headers/hero-what-is-tp-window-forest.jpg' | url }}') type('image/jpeg'));">
-    <div class="absolute inset-0 bg-[color:var(--c-deep-80)]"></div>
+    <div class="absolute inset-0 bg-[color:var(--c-deep-50)]"></div>
     <div class="relative z-10 container mx-auto px-6 text-center">
         <blockquote class="p4-display italic text-2xl md:text-4xl text-[color:var(--c-paper-hi)] max-w-4xl mx-auto leading-snug drop-shadow-md">
             &ldquo;The continuous breath puts you in contact with your boundaries &mdash; and boundaries are doors.&rdquo;
@@ -258,7 +268,7 @@ description: "The pillars our school is built on, and the three branches that gr
 
 <!-- Quote interlude -->
 <section class="relative py-24 md:py-32 overflow-hidden p4-parallax" style="background-image: url('{{ '/assets/images/Symbolic/symbolic-plant-roots.jpg' | url }}'); background-image: image-set(url('{{ '/assets/images/Symbolic/symbolic-plant-roots.webp' | url }}') type('image/webp'), url('{{ '/assets/images/Symbolic/symbolic-plant-roots.jpg' | url }}') type('image/jpeg'));">
-    <div class="absolute inset-0 bg-[color:var(--c-deep-80)]"></div>
+    <div class="absolute inset-0 bg-[color:var(--c-deep-50)]"></div>
     <div class="relative z-10 container mx-auto px-6 text-center">
         <blockquote class="p4-display italic text-2xl md:text-4xl text-[color:var(--c-paper-hi)] max-w-4xl mx-auto leading-snug drop-shadow-md">
             &ldquo;Experience without a map gets lost; a map without experience stays empty.&rdquo;
@@ -280,15 +290,15 @@ description: "The pillars our school is built on, and the three branches that gr
 </section>
 
 <!-- CTA Section -->
-<section class="py-20 bg-gradient-to-br from-[color:var(--c-deep)] to-[color:var(--c-dusk)] text-center">
+<section class="py-20 bg-[color:var(--c-paper-2)] text-center">
     <div class="container mx-auto px-6">
-        <p class="p4-kicker text-[color:var(--c-acc)] mb-4 flex items-center justify-center gap-4">
+        <p class="p4-kicker text-[color:var(--c-sec)] mb-4 flex items-center justify-center gap-4">
             <span class="p4-hairline"></span>
             Join us
             <span class="p4-hairline"></span>
         </p>
-        <h2 class="p4-display text-3xl md:text-4xl font-medium mb-4 text-[color:var(--c-paper-hi)]">Experience These Techniques</h2>
-        <p class="text-[color:var(--c-on-dark-2)] max-w-2xl mx-auto mb-8 text-lg">
+        <h2 class="p4-display text-3xl md:text-4xl font-medium mb-4 text-[color:var(--c-heading)]">Experience These Techniques</h2>
+        <p class="text-[color:var(--c-body)] max-w-2xl mx-auto mb-8 text-lg">
             Join our training programs to learn and practice these transformative therapeutic approaches.
         </p>
         <a href="{{ '/training-overview/' | url }}" class="inline-block bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-deep)] px-8 py-4 font-medium text-lg tracking-wide transition-all shadow-lg hover:shadow-xl">
