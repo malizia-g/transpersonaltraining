@@ -243,6 +243,23 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter('trainingPaths', (list) => model.pathsIn(list));
   eleventyConfig.addFilter('lectureTopics', (lectures) => model.lectureTopics(lectures));
   eleventyConfig.addFilter('lectureTopicUrl', (lecture) => model.lectureTopicUrl(lecture));
+  // Links from School Pillars to the lecture-topic articles. The content file
+  // names them by topic slug in its front matter — `articles:` maps a leaf's
+  // title to a list of slugs; on the intro it is a plain list — and these
+  // resolve them to { url, title, shortTitle }. A slug or leaf title that
+  // matches nothing stops the build (lib/lecture-articles.js).
+  const lectureArticles = require('./lib/lecture-articles');
+  eleventyConfig.addFilter('articleLinks', (slugs, lectures, where) => lectureArticles.articleLinks(slugs, lectures, where || 'articles'));
+  eleventyConfig.addFilter('withArticles', (sec, lectures, where) => {
+    const map = (sec.data && sec.data.articles) || {};
+    for (const title of Object.keys(map)) {
+      if (!sec.blocks.some((b) => b.title === title)) throw new Error(`${where}: articles for "${title}", but no section has that title`);
+    }
+    return {
+      ...sec,
+      blocks: sec.blocks.map((b) => ({ ...b, articles: lectureArticles.articleLinks(map[b.title], lectures, `${where} › ${b.title}`) })),
+    };
+  });
   eleventyConfig.addFilter('teacherSeminars', (id, events) => model.seminarsFor(id, events));
   eleventyConfig.addFilter('teacherTopics', (id, lectures) => model.topicsFor(id, lectures));
   eleventyConfig.addFilter('people', (str) => model.people(str));

@@ -5,17 +5,31 @@ description: "Join our free monthly info call on Google Meet to meet the school,
 ---
 
 <!-- Hero -->
-<header class="relative min-h-[38vh] flex items-center justify-center text-[color:var(--c-on-dark-1)] pt-28 pb-16 bg-[color:var(--c-deep)] overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-[var(--c-deepest)] via-[var(--c-deep)] to-[var(--c-deepest)] z-0"></div>
-    <div class="container mx-auto px-6 relative z-10 text-center">
-        <div class="max-w-2xl mx-auto">
+<header class="hero-clear relative h-[50vh] min-h-[400px] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+        <picture>
+            {# Wide screens get the sky-and-river band; narrow ones keep the
+               16:9 crop. The river bend sits on the left, so the crop leans
+               left rather than centring. #}
+            <source media="(min-width: 1024px)" srcset="{{ '/assets/images/Headers/hero-monthly-call-dniester-river-wide.webp' | url }}" type="image/webp">
+            <source media="(min-width: 1024px)" srcset="{{ '/assets/images/Headers/hero-monthly-call-dniester-river-wide.jpg' | url }}">
+            <source srcset="{{ '/assets/images/Headers/hero-monthly-call-dniester-river.webp' | url }}" type="image/webp">
+            <img src="{{ '/assets/images/Headers/hero-monthly-call-dniester-river.jpg' | url }}" alt="Open sky over the Dniester river winding below green hills" class="w-full h-full object-cover object-[30%_50%]">
+        </picture>
+        <div class="absolute inset-0 hero-clear-scrim"></div>
+    </div>
+
+    <div class="relative z-10 container mx-auto px-6 text-center pt-20">
+        <div class="animate-fade-in-up">
             <p class="p4-kicker text-[color:var(--c-acc)] mb-6 flex items-center justify-center gap-4">
                 <span class="p4-hairline"></span>
                 Live online &amp; free
                 <span class="p4-hairline"></span>
             </p>
-            <h1 class="p4-display text-3xl md:text-5xl font-medium mb-6 leading-tight text-[color:var(--c-paper-hi)]">Join Our Monthly Online Call</h1>
-            <p class="text-lg text-[color:var(--c-on-dark-3)] font-light leading-relaxed max-w-2xl mx-auto">
+            <h1 class="p4-display text-4xl md:text-6xl font-medium text-[color:var(--c-paper-hi)] mb-6 leading-tight drop-shadow-md">
+                Join Our Monthly Online Call
+            </h1>
+            <p class="text-xl md:text-2xl text-[color:var(--c-on-dark-2)] max-w-3xl mx-auto font-light leading-relaxed">
                 Meet a member of the school live, ask questions, and hear about the training directly &mdash; no obligation.
             </p>
         </div>
@@ -85,23 +99,23 @@ description: "Join our free monthly info call on Google Meet to meet the school,
 </section>
 
 <!-- ═══════════ SIGN-UP ═══════════ -->
-<section id="signup" class="py-20 md:py-24 bg-[color:var(--c-deep)] text-[color:var(--c-on-dark-1)]">
+<section id="signup" class="py-20 md:py-24 bg-[color:var(--c-paper-2)] text-[color:var(--c-heading)]">
     <div class="container mx-auto px-6">
         <div class="max-w-xl mx-auto">
             <div class="text-center mb-10">
-                <p class="p4-kicker text-[color:var(--c-acc)] mb-4 flex items-center justify-center gap-4">
+                <p class="p4-kicker text-[color:var(--c-sec)] mb-4 flex items-center justify-center gap-4">
                     <span class="p4-hairline"></span>Sign up<span class="p4-hairline"></span>
                 </p>
-                <h2 class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-paper-hi)] mb-4">Get the link by email</h2>
-                <p class="text-[color:var(--c-on-dark-3)] leading-relaxed">
+                <h2 class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)] mb-4">Get the link by email</h2>
+                <p class="text-[color:var(--c-body)] leading-relaxed">
                     Tell us where to send it: you will receive the date, the Google Meet link and a reminder to add it to your calendar.
                 </p>
             </div>
 
             <form id="callForm" data-endpoint="{{ monthlyCalls.endpoint }}"
-                  class="border border-[color:var(--c-acc-40)] bg-[color:var(--c-deepest-85)] p-6 md:p-10 space-y-6 shadow-2xl">
+                  class="border border-[color:var(--c-line)] border-t-4 border-t-[color:var(--c-acc)] bg-[color:var(--c-paper-card)] p-6 md:p-10 space-y-6 shadow-2xl">
                 <noscript>
-                    <p class="text-sm p-3 border bg-[color:var(--c-deep-60)] border-[color:var(--c-acc-40)] text-[color:var(--c-on-dark-2)]">
+                    <p class="text-sm p-3 border bg-[color:var(--c-paper-2)] border-[color:var(--c-line)] text-[color:var(--c-body)]">
                         This form needs JavaScript. Please write to us at
                         <a class="underline" href="mailto:west-office@transpersonal-training.com">west-office@transpersonal-training.com</a>
                         and we will send you the link.
@@ -113,11 +127,11 @@ description: "Join our free monthly info call on Google Meet to meet the school,
                 </div>
                 {% if calls.length > 1 %}
                 <div>
-                    <label for="call-event" class="block p4-kicker !text-xs text-[color:var(--c-acc)] mb-3">Which call?</label>
+                    <label for="call-event" class="block p4-kicker !text-xs text-[color:var(--c-sec)] mb-3">Which call?</label>
                     <select id="call-event" name="eventId"
-                            class="w-full bg-transparent border-0 border-b border-[color:var(--c-acc-40)] text-[color:var(--c-on-dark-1)] px-1 py-3 focus:outline-none focus:border-[color:var(--c-acc)] transition-colors">
+                            class="w-full bg-transparent border-0 border-b border-[color:var(--c-line)] text-[color:var(--c-heading)] px-1 py-3 focus:outline-none focus:border-[color:var(--c-acc)] transition-colors">
                         {% for call in calls %}
-                        <option value="{{ call.id }}" data-end="{{ call.end }}" class="text-[color:var(--c-deep)]">{{ call.day }}, {{ call.time }} ({{ call.zone }})</option>
+                        <option value="{{ call.id }}" data-end="{{ call.end }}" class="text-[color:var(--c-heading)]">{{ call.day }}, {{ call.time }} ({{ call.zone }})</option>
                         {% endfor %}
                     </select>
                 </div>
@@ -125,23 +139,23 @@ description: "Join our free monthly info call on Google Meet to meet the school,
                 <input type="hidden" name="eventId" value="{{ calls[0].id }}">
                 {% endif %}
                 <div>
-                    <label for="call-name" class="block p4-kicker !text-xs text-[color:var(--c-acc)] mb-3">Name</label>
+                    <label for="call-name" class="block p4-kicker !text-xs text-[color:var(--c-sec)] mb-3">Name</label>
                     <input type="text" id="call-name" name="name" required autocomplete="name"
-                           class="w-full bg-transparent border-0 border-b border-[color:var(--c-acc-40)] text-[color:var(--c-on-dark-1)] px-1 py-3 focus:outline-none focus:border-[color:var(--c-acc)] transition-colors placeholder:text-[color:var(--c-on-dark-5)]"
+                           class="w-full bg-transparent border-0 border-b border-[color:var(--c-line)] text-[color:var(--c-heading)] px-1 py-3 focus:outline-none focus:border-[color:var(--c-acc)] transition-colors placeholder:text-[color:var(--c-body-dim)]"
                            placeholder="Your full name">
                 </div>
                 <div>
-                    <label for="call-email" class="block p4-kicker !text-xs text-[color:var(--c-acc)] mb-3">Email</label>
+                    <label for="call-email" class="block p4-kicker !text-xs text-[color:var(--c-sec)] mb-3">Email</label>
                     <input type="email" id="call-email" name="email" required autocomplete="email"
-                           class="w-full bg-transparent border-0 border-b border-[color:var(--c-acc-40)] text-[color:var(--c-on-dark-1)] px-1 py-3 focus:outline-none focus:border-[color:var(--c-acc)] transition-colors placeholder:text-[color:var(--c-on-dark-5)]"
+                           class="w-full bg-transparent border-0 border-b border-[color:var(--c-line)] text-[color:var(--c-heading)] px-1 py-3 focus:outline-none focus:border-[color:var(--c-acc)] transition-colors placeholder:text-[color:var(--c-body-dim)]"
                            placeholder="you@example.com">
                 </div>
                 <div class="flex items-start gap-3">
                     <input type="checkbox" id="call-newsletter" name="newsletter" value="yes"
-                           class="mt-1 w-4 h-4 shrink-0 accent-[var(--c-acc)] bg-transparent border border-[color:var(--c-acc-40)] focus:outline-none focus:ring-2 focus:ring-[color:var(--c-acc)]">
-                    <label for="call-newsletter" class="text-sm text-[color:var(--c-on-dark-2)] leading-relaxed">
+                           class="mt-1 w-4 h-4 shrink-0 accent-[var(--c-acc)] bg-transparent border border-[color:var(--c-line)] focus:outline-none focus:ring-2 focus:ring-[color:var(--c-acc)]">
+                    <label for="call-newsletter" class="text-sm text-[color:var(--c-body)] leading-relaxed">
                         Also sign me up to the newsletter, for occasional updates about the training and the school.
-                        <span class="block text-xs text-[color:var(--c-on-dark-4)] mt-1">Optional &mdash; left unticked by default, and you can unsubscribe at any time.</span>
+                        <span class="block text-xs text-[color:var(--c-body-dim)] mt-1">Optional &mdash; left unticked by default, and you can unsubscribe at any time.</span>
                     </label>
                 </div>
                 <button type="submit" id="callBtn"
@@ -149,12 +163,12 @@ description: "Join our free monthly info call on Google Meet to meet the school,
                     <span id="callBtnLabel">{% if calls.length %}Send me the link{% else %}Tell me the next date{% endif %}</span>
                 </button>
                 <div id="callStatus" class="text-sm hidden" role="status"></div>
-                <p class="text-xs text-[color:var(--c-on-dark-4)] leading-relaxed">
+                <p class="text-xs text-[color:var(--c-body-dim)] leading-relaxed">
                     By signing up you consent to Transpersonal Training processing your name and email to send you the
                     call details and to let you know about future info calls, in accordance with the GDPR
                     (Regulation (EU) 2016/679). We will only add you to our newsletter if you tick the box above.
                     Write to us at any time to be removed. See our
-                    <button type="button" onclick="document.getElementById('privacy-modal').showModal()" class="underline underline-offset-4 hover:text-[color:var(--c-acc)] bg-transparent border-none p-0 cursor-pointer font-inherit">Privacy Policy</button>.
+                    <button type="button" onclick="document.getElementById('privacy-modal').showModal()" class="underline underline-offset-4 hover:text-[color:var(--c-link-hover)] bg-transparent border-none p-0 cursor-pointer font-inherit">Privacy Policy</button>.
                 </p>
             </form>
         </div>

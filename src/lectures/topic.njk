@@ -1,7 +1,7 @@
 {% set heroImage = '/assets/images/Headers/hero-lectures-group-listening-wide' %}
 {% set heroAlt = 'A group of students listening during a lecture' %}
 {% set kicker = 'Online lecture topic' %}
-{% set heading = topic.title %}
+{% set heading = article.title if article else topic.title %}
 {% set subheading = topic.sessions.length + ' session' + ('s' if topic.sessions.length != 1 else '') + (' · ' + (topic.teachers | names) if topic.teachers.length else '') %}
 {% include "detail-hero.njk" %}
 {% set crumb = topic.title %}
@@ -11,12 +11,17 @@
     <div class="container mx-auto px-6">
         <div class="max-w-6xl mx-auto grid lg:grid-cols-[1fr_minmax(0,320px)] gap-10 lg:gap-14 items-start">
             <div class="min-w-0">
-                {% if topic.descriptions.length %}
+                {% if article %}
+                <article class="detail-prose lecture-article">
+                    {{ article.body | markdown | safe }}
+                    {% if article.credit %}<p class="lecture-article-credit">{{ article.credit }}</p>{% endif %}
+                </article>
+                {% elif topic.descriptions.length %}
                 <div class="detail-prose">
                     {% for d in topic.descriptions %}<p>{{ d }}</p>{% endfor %}
                 </div>
                 {% endif %}
-                <div class="detail-prose mt-4">
+                <div class="detail-prose {{ 'mt-10' if article else 'mt-4' }}">
                     <p>These lectures are part of the online programme of the four-year <a href="{{ '/training-overview/' | url }}">Transpersonal Psychotherapy &amp; Holotropic Breathwork training</a>: live evening sessions on Zoom shared by the whole international East–West cohort, between the residential intensives.</p>
                 </div>
 
@@ -27,6 +32,7 @@
                         <span class="text-sm text-[color:var(--c-body-dim)] sm:w-40 flex-shrink-0">{% if s.iso %}<time datetime="{{ s.iso }}">{{ s.dateText }}</time>{% else %}{{ s.dateText }}{% endif %}</span>
                         <span class="flex-1">
                             <span class="block font-medium text-[color:var(--c-heading)]">{{ s.title }}</span>
+                            {% if article and s.description and not ('not been announced' in s.description) %}<span class="block text-sm text-[color:var(--c-body)] mt-1 mb-1">{{ s.description }}</span>{% endif %}
                             <span class="block text-sm text-[color:var(--c-body-dim)]">
                                 {% for p in s.teachers %}{% if p.url %}<a href="{{ p.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-2">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}
                                 {% if s.module %}{% if s.teachers.length %} · {% endif %}Module {{ s.module }}{% endif %}

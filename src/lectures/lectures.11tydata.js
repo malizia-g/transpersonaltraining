@@ -3,6 +3,7 @@
 // One rich page per subject rather than one thin page per evening: the
 // grouping lives in lib/site-model.js (TOPICS).
 const { lectureTopics } = require('../../lib/site-model');
+const { articleFor } = require('../../lib/lecture-articles');
 const SITE = 'https://transpersonal-training.com';
 
 function clip(text, max) {
@@ -23,12 +24,20 @@ module.exports = {
   },
   breadcrumbParent: { name: 'Lecture topics', url: '/lectures/' },
   eleventyComputed: {
+    article: (data) => articleFor(data.topic),
     crumbName: (data) => data.topic.title,
     permalink: (data) => data.topic.url,
-    title: (data) => `${data.topic.title} — Online Lectures in Transpersonal Psychotherapy`,
-    description: (data) => clip(data.topic.descriptions[0] || `${data.topic.title}: online lectures in the Transpersonal Training programme.`, 158),
+    title: (data) => {
+      const a = articleFor(data.topic);
+      return (a && a.seoTitle) || `${data.topic.title} — Online Lectures in Transpersonal Psychotherapy`;
+    },
+    description: (data) => {
+      const a = articleFor(data.topic);
+      return clip((a && a.description) || data.topic.descriptions[0] || `${data.topic.title}: online lectures in the Transpersonal Training programme.`, 158);
+    },
     structuredData: (data) => {
       const t = data.topic;
+      const a = articleFor(t);
       const url = SITE + t.url;
       const instructors = t.teachers.map((p) => (p.teacher
         ? { '@type': 'Person', name: p.name, url: SITE + p.url }
@@ -38,7 +47,7 @@ module.exports = {
         '@type': 'Course',
         name: t.title,
         url,
-        description: t.descriptions[0] || t.title,
+        description: (a && a.description) || t.descriptions[0] || t.title,
         inLanguage: 'en',
         provider: { '@type': 'EducationalOrganization', name: 'Transpersonal Training', url: SITE },
         isPartOf: { '@type': 'Course', name: 'Transpersonal Psychotherapy & Holotropic Breathing Training', url: SITE + '/training-overview/' },
@@ -51,7 +60,26 @@ module.exports = {
         return ci;
       });
       if (instances.length) course.hasCourseInstance = instances;
-      return course;
+      if (!a) return course;
+      const graph = [course, {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: a.title,
+        description: a.description,
+        url,
+        inLanguage: 'en',
+        ...(a.keywords && a.keywords.length ? { keywords: a.keywords.join(', ') } : {}),
+        publisher: { '@type': 'EducationalOrganization', name: 'Transpersonal Training', url: SITE },
+        about: { '@type': 'Course', name: t.title, url },
+      }];
+      if (a.faq.length) {
+        graph.push({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+        });
+      }
+      return graph;
     },
   },
 };

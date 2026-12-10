@@ -310,11 +310,13 @@ html {
        wash of palette colour laid over them. Each band's wash is scaled by its
        own multiplier, so how much of the picture survives is a separate
        decision from what colour the page is. 1 is the design's own weight;
-       these are the weights Indigo Night was tuned at. */
+       these are the weights Indigo Night was tuned at, except quote and
+       contact, lightened so the photographs show through rather than reading
+       as dark blocks. */
     --veil-hero: 0.95;
     --veil-glow: 0.35;
-    --veil-quote: 1;
-    --veil-contact: 0.8;
+    --veil-quote: 0.55;
+    --veil-contact: 0.6;
 
     /* Hero: a vertical wash, a wash from the left, and a warm glow off the
        bottom edge that carries the sunset up into the type. */
@@ -682,6 +684,14 @@ body.mobile-menu-open { overflow: hidden; }
 .detail-prose a:hover { color: var(--c-link-hover); }
 .detail-prose strong { font-weight: 600; color: var(--c-heading); }
 .detail-prose h2, .detail-prose h3 { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--c-heading); font-weight: 600; margin: 1.5rem 0 .5rem; font-size: 1.35rem; }
+/* Long-form topic articles (lectures/topic.njk, src/content/lectures/*.md):
+   a real heading hierarchy, and room between sections. */
+.lecture-article h2 { font-size: 1.85rem; line-height: 1.2; font-weight: 500; margin: 2.75rem 0 .9rem; }
+.lecture-article h3 { font-size: 1.4rem; line-height: 1.25; margin: 2rem 0 .6rem; }
+.lecture-article > :first-child { margin-top: 0; }
+.lecture-article p + h2, .lecture-article ul + h2, .lecture-article ol + h2, .lecture-article blockquote + h2 { margin-top: 2.75rem; }
+.lecture-article blockquote { margin: 1.75rem 0; }
+.lecture-article-credit { margin-top: 2.5rem !important; padding-top: 1.25rem; border-top: 1px solid var(--c-line); font-size: .9rem; font-style: italic; color: var(--c-body-dim); }
 
 /* Venue directions accordion (_includes/venue-directions.njk): our own
    chevron replaces the native marker, in every browser. */

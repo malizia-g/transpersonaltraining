@@ -10,6 +10,19 @@ icons:
   "The Central — Recognition of the Central Drama and the Essence": target
   "Inner Child Work — Regression to Progression": baby
   "Counseling Skills & Psychotherapy Skills": ear
+# "Go deeper in the lectures": per section title, the /lectures/<slug>/
+# pages whose article to link. A slug without an article stops the build.
+articles:
+  "The Central — Recognition of the Central Drama and the Essence":
+    - psychopathology-transpersonal-view
+    - gestalt-chair-work
+  "Inner Child Work — Regression to Progression":
+    - hypnotherapy-and-the-inner-child
+    - regression-therapy
+  "Counseling Skills & Psychotherapy Skills":
+    - counseling-skills
+    - psychotherapeutic-approaches
+    - resource-based-systemic-therapy
 ---
 
 ### The Central — Recognition of the Central Drama and the Essence

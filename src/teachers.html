@@ -226,15 +226,15 @@ description: "Meet our faculty: Jure Biechonski, Manal Al-Hammadi, Lyudmila Skar
 
 
 <!-- CTA Section -->
-<section class="py-24 bg-gradient-to-br from-[var(--c-deep)] to-[var(--c-deep-2)] text-[color:var(--c-on-dark-1)] relative overflow-hidden">
+<section class="py-24 bg-[color:var(--c-paper-2)] text-[color:var(--c-heading)] relative overflow-hidden">
     <div class="container mx-auto px-6 text-center relative z-10">
-        <p class="p4-kicker text-[color:var(--c-acc)] mb-5 flex items-center justify-center gap-4">
+        <p class="p4-kicker text-[color:var(--c-sec)] mb-5 flex items-center justify-center gap-4">
             <span class="p4-hairline"></span>
             Join us
             <span class="p4-hairline"></span>
         </p>
-        <h2 class="p4-display text-4xl md:text-5xl font-medium mb-6 text-[color:var(--c-paper-hi)]">Learn from the Best</h2>
-        <p class="text-xl text-[color:var(--c-on-dark-3)] max-w-2xl mx-auto mb-10">
+        <h2 class="p4-display text-4xl md:text-5xl font-medium mb-6 text-[color:var(--c-heading)]">Learn from the Best</h2>
+        <p class="text-xl text-[color:var(--c-body)] max-w-2xl mx-auto mb-10">
             Join our internationally recognized training program and study with experienced teachers from around the world
         </p>
         {% if applications.open %}
@@ -243,7 +243,7 @@ description: "Meet our faculty: Jure Biechonski, Manal Al-Hammadi, Lyudmila Skar
             <i data-lucide="arrow-right" class="w-5 h-5"></i>
         </a>
         {% else %}
-        <span aria-disabled="true" class="inline-flex items-center gap-2 border border-dashed border-[color:var(--c-on-dark-5)] text-[color:var(--c-on-dark-4)] px-8 py-4 font-medium text-lg tracking-wide cursor-not-allowed">
+        <span aria-disabled="true" class="inline-flex items-center gap-2 border border-dashed border-[color:var(--c-body-dim)] text-[color:var(--c-body-dim)] px-8 py-4 font-medium text-lg tracking-wide cursor-not-allowed">
             {{ applications.notice }}
         </span>
         {% endif %}

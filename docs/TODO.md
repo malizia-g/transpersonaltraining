@@ -242,7 +242,7 @@ no traffic, dilutes the domain's topical signal, wastes crawl budget, and expose
 ~~Both upload paths 404 while `/program-2026/` itself is live: find the file and republish it.~~ Wrong
 framing — there was never a file to lose. **Per Fabio:** the West Program PDF *is* the Curriculum
 PDF — same document, same spreadsheet-driven generator
-([docs/googlescripts/curriculum-pdf-download-apps-script.js](../docs/googlescripts/curriculum-pdf-download-apps-script.js)),
+([apps-script/curriculum/curriculum-pdf-download-apps-script.js](../apps-script/curriculum/curriculum-pdf-download-apps-script.js)),
 already wired up as the "Download PDF" button on `/curriculum/`
 ([src/curriculum.html](../src/curriculum.html), `curriculumData.pdfUrl`). The old WordPress uploads
 paths were just where that same generated PDF used to live.
@@ -754,7 +754,7 @@ Also closes [task 34](#task-34): the West Program 2026 PDF is this same generato
 file, so its two old WordPress URLs (redirected to `/curriculum/` in `src/.htaccess`) start serving
 the real thing the moment this is done.
 
-- [ ] Install `docs/googlescripts/curriculum-pdf-apps-script.js` into the Curriculum spreadsheet
+- [ ] Install `apps-script/curriculum/pdf_creator_for_sheet.js` into the Curriculum spreadsheet
 - [ ] Test both PDF outputs
 - [ ] Adjust styling and exported content as needed
 
