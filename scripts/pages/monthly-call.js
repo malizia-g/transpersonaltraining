@@ -57,9 +57,9 @@
     var EMAIL_LINK = '<a class="underline" href="mailto:west-office@transpersonal-training.com">west-office@transpersonal-training.com</a>';
 
     function setStatus(kind, html) {
-        var tone = kind === 'ok' ? 'bg-green-900/40 border-green-500/50 text-green-100'
-                 : kind === 'err' ? 'bg-red-900/40 border-red-500/50 text-red-100'
-                 : 'bg-[color:var(--c-deep-60)] border-[color:var(--c-acc-40)] text-[color:var(--c-on-dark-2)]';
+        var tone = kind === 'ok' ? 'bg-green-50 border-green-700/40 text-green-900'
+                 : kind === 'err' ? 'bg-red-50 border-red-700/40 text-red-900'
+                 : 'bg-[color:var(--c-paper-2)] border-[color:var(--c-line)] text-[color:var(--c-body)]';
         statusEl.className = 'text-sm p-3 border ' + tone;
         statusEl.innerHTML = html;
     }
