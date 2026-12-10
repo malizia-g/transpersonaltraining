@@ -310,11 +310,13 @@ html {
        wash of palette colour laid over them. Each band's wash is scaled by its
        own multiplier, so how much of the picture survives is a separate
        decision from what colour the page is. 1 is the design's own weight;
-       these are the weights Indigo Night was tuned at. */
+       these are the weights Indigo Night was tuned at, except quote and
+       contact, lightened so the photographs show through rather than reading
+       as dark blocks. */
     --veil-hero: 0.95;
     --veil-glow: 0.35;
-    --veil-quote: 1;
-    --veil-contact: 0.8;
+    --veil-quote: 0.55;
+    --veil-contact: 0.6;
 
     /* Hero: a vertical wash, a wash from the left, and a warm glow off the
        bottom edge that carries the sunset up into the type. */

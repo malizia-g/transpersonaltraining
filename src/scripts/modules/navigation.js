@@ -49,12 +49,15 @@ export function initMobileMenu() {
  * Transparent and roomy at the top. The dark bar fades in with the first
  * pixels of scroll (fully solid by FADE_PX), in whichever dark the active
  * palette has set; the padding compresses once past 50px.
+ * Pages whose hero is light (front matter navSolid → .nav-solid) keep the bar
+ * solid from the top, or its light text would sit on a light ground.
  */
 export function initNavbarScroll() {
     const navbar = document.getElementById('navbar');
     if (!navbar) return;
 
     const FADE_PX = 120;
+    const solid = navbar.classList.contains('nav-solid');
     // The background follows the scroll directly, so it must not lag behind
     // the 0.3s transition the padding uses
     navbar.style.transitionProperty = 'padding, box-shadow';
@@ -63,7 +66,7 @@ export function initNavbarScroll() {
     const updateNavbarStyle = () => {
         ticking = false;
         const y = window.scrollY;
-        const t = Math.min(Math.max(y / FADE_PX, 0), 1);
+        const t = solid ? 1 : Math.min(Math.max(y / FADE_PX, 0), 1);
 
         navbar.style.backgroundColor = t === 0
             ? 'transparent'

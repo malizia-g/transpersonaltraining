@@ -285,15 +285,15 @@ description: "All modules across three levels: consciousness studies, counsellin
 </section>
 
 <!-- CTA Section -->
-<section class="bg-gradient-to-br from-[var(--c-deep)] to-[var(--c-deep-2)] text-[color:var(--c-on-dark-1)] py-16">
+<section class="bg-[color:var(--c-paper-2)] text-[color:var(--c-heading)] py-16">
     <div class="container mx-auto px-6 text-center">
-        <p class="p4-kicker text-[color:var(--c-acc)] mb-4 flex items-center justify-center gap-4">
+        <p class="p4-kicker text-[color:var(--c-sec)] mb-4 flex items-center justify-center gap-4">
             <span class="p4-hairline"></span>
             Next step
             <span class="p4-hairline"></span>
         </p>
-        <h3 class="p4-display text-3xl md:text-4xl font-medium mb-4 text-[color:var(--c-paper-hi)]">Ready to begin?</h3>
-        <p class="text-[color:var(--c-on-dark-3)] max-w-2xl mx-auto mb-8">{% if applications.open %}See how to apply, or get in touch{% else %}Get in touch{% endif %} to find the right entry point for you.</p>
+        <h3 class="p4-display text-3xl md:text-4xl font-medium mb-4 text-[color:var(--c-heading)]">Ready to begin?</h3>
+        <p class="text-[color:var(--c-body)] max-w-2xl mx-auto mb-8">{% if applications.open %}See how to apply, or get in touch{% else %}Get in touch{% endif %} to find the right entry point for you.</p>
         {# Someone who has read the whole curriculum is further along than most
            visitors — this page used to end without ever offering the application
            page, which left /apply/ reachable only from the nav. #}
@@ -303,11 +303,11 @@ description: "All modules across three levels: consciousness studies, counsellin
                 Apply
             </a>
             {% else %}
-            <span aria-disabled="true" class="inline-block border border-dashed border-[color:var(--c-on-dark-5)] text-[color:var(--c-on-dark-4)] px-8 py-3 font-medium tracking-wide cursor-not-allowed">
+            <span aria-disabled="true" class="inline-block border border-dashed border-[color:var(--c-body-dim)] text-[color:var(--c-body-dim)] px-8 py-3 font-medium tracking-wide cursor-not-allowed">
                 {{ applications.notice }}
             </span>
             {% endif %}
-            <a href="{{ '/' | url }}#contact" class="inline-block border border-[color:var(--c-paper-hi-60)] hover:border-[color:var(--c-acc)] text-[color:var(--c-paper-hi)] hover:text-[color:var(--c-acc)] px-8 py-3 font-medium tracking-wide transition-all">
+            <a href="{{ '/' | url }}#contact" class="inline-block border border-[color:var(--c-heading)] hover:border-[color:var(--c-acc)] text-[color:var(--c-heading)] hover:text-[color:var(--c-link-hover)] hover:bg-[color:var(--c-paper-card)] px-8 py-3 font-medium tracking-wide transition-all">
                 Get in touch
             </a>
         </div>

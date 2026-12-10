@@ -77,13 +77,16 @@ var WEB_PDF = {
   FOLDER_ID: ''
 };
 
-/* The page's palette, so the PDF reads as the same document as the website. */
+/* The website's palette (src/styles/main.css), resolved to hex, so the PDF
+   reads as the same document as the page: INK is --c-heading, KICKER --c-sec,
+   GOLD --c-acc, PAPER --c-paper, BORDER --c-line. Kept light on purpose: no
+   dark filled blocks, only gold rules and ink type. */
 var WEB_PDF_COLOR = {
-  NAVY:   '#0F2540',
-  RUST:   '#B65E3F',
-  GOLD:   '#D9A756',
-  CREAM:  '#FAF3E7',
-  BORDER: '#E7D6BE',
+  INK:    '#242163',
+  KICKER: '#6A3EA8',
+  GOLD:   '#D4B75E',
+  PAPER:  '#F7F4ED',
+  BORDER: '#DCD7CB',
   TEXT:   '#1F2937',
   MUTED:  '#5D584E',
   WHITE:  '#FFFFFF'
@@ -556,12 +559,12 @@ function webPdfTitleBlock_(body, model) {
     model.levels.length + ' Levels',
     model.totalModules + ' Modules'
   ].join('  ·  '), {
-    font: WEB_PDF_FONT.BODY, size: 9, bold: true, color: WEB_PDF_COLOR.RUST,
+    font: WEB_PDF_FONT.BODY, size: 9, bold: true, color: WEB_PDF_COLOR.KICKER,
     align: DocumentApp.HorizontalAlignment.CENTER, spacingAfter: 6
   });
 
   webPdfParagraph_(body, 'Curriculum', {
-    font: WEB_PDF_FONT.DISPLAY, size: 28, color: WEB_PDF_COLOR.NAVY,
+    font: WEB_PDF_FONT.DISPLAY, size: 28, color: WEB_PDF_COLOR.INK,
     align: DocumentApp.HorizontalAlignment.CENTER, spacingAfter: 10
   });
 
@@ -573,12 +576,12 @@ function webPdfTitleBlock_(body, model) {
   webPdfRule_(body);
 
   webPdfParagraph_(body, 'The path', {
-    font: WEB_PDF_FONT.BODY, size: 9, bold: true, color: WEB_PDF_COLOR.RUST,
+    font: WEB_PDF_FONT.BODY, size: 9, bold: true, color: WEB_PDF_COLOR.KICKER,
     spacingBefore: 14, spacingAfter: 4
   });
 
   webPdfParagraph_(body, 'Our Hero Journey', {
-    font: WEB_PDF_FONT.DISPLAY, size: 18, color: WEB_PDF_COLOR.NAVY,
+    font: WEB_PDF_FONT.DISPLAY, size: 18, color: WEB_PDF_COLOR.INK,
     spacingAfter: 12
   });
 }
@@ -613,22 +616,30 @@ function webPdfLevelBlock_(body, level) {
   }
 }
 
-/** The navy bar standing in for the page's level card header. */
+/** The level card header: a paper band with a gold rule down its left edge.
+    Docs tables take one border for all sides, so the rule is a narrow gold
+    first column rather than a left border. */
 function webPdfLevelHeading_(body, level) {
-  var table = body.appendTable([['']]);
-  var cell  = table.getCell(0, 0);
+  var table = body.appendTable([['', '']]);
+  var rule  = table.getCell(0, 0);
+  var cell  = table.getCell(0, 1);
 
-  table.setBorderColor(WEB_PDF_COLOR.NAVY).setBorderWidth(0);
-  cell.setBackgroundColor(WEB_PDF_COLOR.NAVY)
+  table.setBorderColor(WEB_PDF_COLOR.PAPER).setBorderWidth(0);
+  table.setColumnWidth(0, 4);
+  rule.setBackgroundColor(WEB_PDF_COLOR.GOLD)
+      .setPaddingTop(0).setPaddingBottom(0).setPaddingLeft(0).setPaddingRight(0);
+  webPdfStyle_(rule.getChild(0).asParagraph(), { size: 1 });
+
+  cell.setBackgroundColor(WEB_PDF_COLOR.PAPER)
       .setPaddingTop(10).setPaddingBottom(10).setPaddingLeft(12).setPaddingRight(12);
 
   webPdfCellHeading_(cell, level.roman + '.  ' + level.label + ' - ' + level.title, {
-    font: WEB_PDF_FONT.DISPLAY, size: 15, bold: true, color: WEB_PDF_COLOR.WHITE
+    font: WEB_PDF_FONT.DISPLAY, size: 15, bold: true, color: WEB_PDF_COLOR.INK
   });
 
   var count = level.modules.length === 1 ? '1 module' : level.modules.length + ' modules';
   webPdfStyle_(cell.appendParagraph(count), {
-    font: WEB_PDF_FONT.BODY, size: 9, color: WEB_PDF_COLOR.GOLD, spacingBefore: 2
+    font: WEB_PDF_FONT.BODY, size: 9, color: WEB_PDF_COLOR.KICKER, spacingBefore: 2
   });
 }
 
@@ -638,11 +649,11 @@ function webPdfCertificateBox_(body, certificate) {
   var cell  = table.getCell(0, 0);
 
   table.setBorderColor(WEB_PDF_COLOR.GOLD).setBorderWidth(1);
-  cell.setBackgroundColor(WEB_PDF_COLOR.CREAM)
+  cell.setBackgroundColor(WEB_PDF_COLOR.PAPER)
       .setPaddingTop(8).setPaddingBottom(8).setPaddingLeft(12).setPaddingRight(12);
 
   webPdfCellHeading_(cell, 'WHAT YOU EARN', {
-    font: WEB_PDF_FONT.BODY, size: 8, bold: true, color: WEB_PDF_COLOR.RUST, spacingAfter: 3
+    font: WEB_PDF_FONT.BODY, size: 8, bold: true, color: WEB_PDF_COLOR.KICKER, spacingAfter: 3
   });
 
   webPdfStyle_(cell.appendParagraph(certificate.title), {
@@ -656,7 +667,7 @@ function webPdfCertificateBox_(body, certificate) {
 
 function webPdfSectionHeading_(body, text) {
   webPdfParagraph_(body, text, {
-    font: WEB_PDF_FONT.DISPLAY, size: 12, bold: true, color: WEB_PDF_COLOR.NAVY,
+    font: WEB_PDF_FONT.DISPLAY, size: 12, bold: true, color: WEB_PDF_COLOR.INK,
     spacingBefore: 14, spacingAfter: 6
   });
 }
@@ -679,7 +690,7 @@ function webPdfModuleBlock_(body, module) {
   if (module.deliveryFormat) chips.push(module.deliveryFormat);
   if (chips.length > 0) {
     webPdfParagraph_(body, chips.join('  ·  '), {
-      font: WEB_PDF_FONT.BODY, size: 8.5, bold: true, color: WEB_PDF_COLOR.NAVY, spacingAfter: 4
+      font: WEB_PDF_FONT.BODY, size: 8.5, bold: true, color: WEB_PDF_COLOR.INK, spacingAfter: 4
     });
   }
 
@@ -736,7 +747,7 @@ function webPdfClosingBlock_(body) {
   webPdfRule_(body);
 
   webPdfParagraph_(body, 'Ready to begin?', {
-    font: WEB_PDF_FONT.DISPLAY, size: 18, color: WEB_PDF_COLOR.NAVY,
+    font: WEB_PDF_FONT.DISPLAY, size: 18, color: WEB_PDF_COLOR.INK,
     align: DocumentApp.HorizontalAlignment.CENTER, spacingBefore: 16, spacingAfter: 6
   });
 
@@ -747,7 +758,7 @@ function webPdfClosingBlock_(body) {
     });
 
   webPdfParagraph_(body, WEB_PDF.SITE, {
-    font: WEB_PDF_FONT.BODY, size: 10, bold: true, color: WEB_PDF_COLOR.RUST,
+    font: WEB_PDF_FONT.BODY, size: 10, bold: true, color: WEB_PDF_COLOR.KICKER,
     align: DocumentApp.HorizontalAlignment.CENTER
   });
 }
@@ -835,9 +846,9 @@ function webPdfRedirectPage_(downloadUrl, fileName) {
   return HtmlService.createHtmlOutput(
     '<!DOCTYPE html><html><head><meta charset="utf-8">' +
     '<title>Downloading the curriculum…</title>' +
-    '<style>body{margin:0;padding:48px 24px;text-align:center;color:#0F2540;' +
-    'font-family:Arial,Helvetica,sans-serif;background:#FAF3E7}' +
-    'a{color:#B65E3F}</style></head><body>' +
+    '<style>body{margin:0;padding:48px 24px;text-align:center;color:#242163;' +
+    'font-family:Arial,Helvetica,sans-serif;background:#F7F4ED}' +
+    'a{color:#202579}</style></head><body>' +
     '<p>Your download is starting…</p>' +
     '<p><a href="' + safeUrl + '">' + safeName + '</a></p>' +
     '<script>window.top.location.replace(' + JSON.stringify(downloadUrl) + ');<\/script>' +
@@ -857,9 +868,9 @@ function webPdfErrorPage_(error, debug) {
   return HtmlService.createHtmlOutput(
     '<!DOCTYPE html><html><head><meta charset="utf-8">' +
     '<title>The curriculum PDF is not available</title>' +
-    '<style>body{margin:0;padding:48px 24px;text-align:center;color:#0F2540;' +
-    'font-family:Arial,Helvetica,sans-serif;background:#FAF3E7}' +
-    'a{color:#B65E3F}</style></head><body>' +
+    '<style>body{margin:0;padding:48px 24px;text-align:center;color:#242163;' +
+    'font-family:Arial,Helvetica,sans-serif;background:#F7F4ED}' +
+    'a{color:#202579}</style></head><body>' +
     '<p>Sorry — the curriculum PDF could not be prepared just now.</p>' +
     '<p><a href="' + webPdfEscape_(WEB_PDF.PAGE_URL) + '">Read the curriculum on the website</a></p>' +
     '<pre style="color:#5D584E;font-size:12px;white-space:pre-wrap;text-align:left">' +

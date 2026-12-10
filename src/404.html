@@ -1,5 +1,7 @@
 ---
 layout: base.njk
+# Light hero: the menu bar stays solid dark from the top (navigation.js).
+navSolid: true
 title: "Page Not Found"
 description: "That page isn't here — the link may be old or the page may have moved. Find the training overview, curriculum, intensives schedule and teachers instead."
 permalink: /404.html
@@ -9,19 +11,18 @@ sitemap:
 ---
 
 <!-- Hero -->
-<header class="relative min-h-[45vh] flex items-center justify-center text-[color:var(--c-on-dark-1)] pt-28 pb-16 bg-[color:var(--c-deep)] overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-[var(--c-deepest)] via-[var(--c-deep)] to-[var(--c-deepest)] z-0"></div>
+<header class="relative min-h-[45vh] flex items-center justify-center text-[color:var(--c-heading)] pt-36 pb-16 bg-[color:var(--c-paper-2)] overflow-hidden">
     <div class="container mx-auto px-6 relative z-10 text-center">
         <div class="max-w-4xl mx-auto">
-            <p class="p4-kicker text-[color:var(--c-acc)] mb-6 flex items-center justify-center gap-4">
+            <p class="p4-kicker text-[color:var(--c-sec)] mb-6 flex items-center justify-center gap-4">
                 <span class="p4-hairline"></span>
                 Error 404
                 <span class="p4-hairline"></span>
             </p>
-            <h1 class="p4-display text-3xl md:text-5xl font-medium mb-6 leading-tight text-[color:var(--c-paper-hi)]">
+            <h1 class="p4-display text-3xl md:text-5xl font-medium mb-6 leading-tight text-[color:var(--c-heading)]">
                 We couldn&rsquo;t find that page
             </h1>
-            <p class="text-lg md:text-xl text-[color:var(--c-on-dark-3)] font-light leading-relaxed max-w-2xl mx-auto">
+            <p class="text-lg md:text-xl text-[color:var(--c-body)] font-light leading-relaxed max-w-2xl mx-auto">
                 The link may be old, or the page may have moved when we rebuilt the site. Everything below is a good place to pick up where you left off.
             </p>
         </div>
