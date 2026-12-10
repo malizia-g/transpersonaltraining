@@ -1,0 +1,100 @@
+---
+topic: Archetypes
+title: >-
+  Archetypes in Non-Ordinary States: Universal Patterns, COEX Systems, and the
+  Inner Healer
+seoTitle: 'Archetypes in Holotropic States: Grof, COEX & Healing'
+description: >-
+  How universal archetypes shape non-ordinary states of consciousness, linking
+  COEX emotional themes, perinatal matrices, planetary symbolism, and inner
+  healing.
+keywords:
+  - Archetypes in Holotropic States
+  - Jungian archetypes collective unconscious
+  - COEX systems condensed experience
+  - Grof Tarnas archetypal astrology
+  - inner healer transpersonal
+  - perinatal matrices
+credit: >-
+  Based on a lecture by Kati Wortelkamp (Module 4: 29/10/2024), Eastwest
+  Transpersonal Training School.
+source: >-
+  https://docs.google.com/document/d/1ZEzRYu4XXDjGNjJArr1G0c8T6t4sKOqxVGIOmrvmNUA/edit
+---
+In everyday life, recurring fears or intense emotional themes often seem strictly personal, tied to childhood events or current stress. Yet across thousands of non-ordinary and holotropic sessions, remarkably consistent mythological, cosmic, and somatic dramas emerge in people of completely different backgrounds. **Archetypes**, first formulated in depth psychology by Carl Gustav Jung as universal organising patterns of the collective unconscious, appear not as dry philosophical abstractions, but as living forces that the human psyche actively steps into and lives through.
+
+> "He saw in thousands of sessions with LSD or holotropic breathwork that always the same patterns appear. Our psyche acts it out."
+>
+> *— Kati Wortelkamp*
+
+Rather than reducing these encounters to hallucinations or purely biographical memories, transpersonal psychology examines archetypes as a deep structural ground linking personal biography, birth imprints, and collective human symbolism.
+
+## 1\. Governing Principles of the Psyche and COEX Systems
+
+Within Stanislav Grof's cartography of consciousness, ordinary ego awareness sits on top of deeper dynamic governing principles that shape emotional life. Three interlocking principles organise how archetypal material enters awareness:
+
+1. **Systems of Condensed Experience (COEX):** Emotionally charged themes and physical sensations that recur across distinct chapters of a person's life.  
+2. **Basic Perinatal Matrices (BPM I–IV):** Embodied emotional and sensory templates rooted in gestation and biological birth.  
+3. **Archetypal Templates of the Collective Unconscious:** Universal mythological motifs and cosmic energies resonating beneath personal history.
+
+A COEX system acts like a magnetic thread running from the surface of conscious life down through forgotten memory into transpersonal depths. Take the theme of suffocation or receiving no air. On a biographical level, someone may remember a frightening childhood incident of nearly drowning in the sea, or rough play where a sibling squeezed their throat. Beneath conscious memory sits a forgotten perinatal imprint, such as an umbilical cord pressed tight during contractions so air could not flow freely with each wave of labour.
+
+Further down still, in the transpersonal unconscious, the exact same somatic signature can surface alongside ancestral or collective imagery of choking, siege, or mortal struggle. Every layer of a COEX system shares the same emotional core and physical signature, and beneath all of them rests an archetypal motif holding that pattern together.
+
+## 2\. Perinatal Matrices and Their Archetypal Imagery
+
+Birth is far more than a medical event completed once the lungs first expand. While the physical body survives delivery, the psyche often carries undigested terror, helplessness, and awe forward until later life or expanded states allow integration. Each stage of perinatal experience naturally pairs fetal sensation with corresponding archetypal scenes from myth and dream:
+
+* **BPM I (Intrauterine Bliss):** Warmth, nourishment, and effortless oceanic floating in the womb, mirroring mythic images of paradise, cosmic unity, and serene nature.  
+* **BPM II (Cosmic Engulfment and No Exit):** The onset of contractions before the cervix opens, producing claustrophobia, helplessness, and endless dark enclosure. Artists who repeatedly paint trapped, compressed figures without knowing why are frequently expressing this second matrix.  
+* **BPM III (Death-Rebirth Struggle):** Movement through the birth canal under intense compression where one cannot cry out or escape, calling up archetypal scenes of warfare, titanic struggle, volcanic fire, shedding skin like a serpent, or descending through hell.  
+* **BPM IV (Separation and Emergence):** Leaving the aquatic world of the womb to breathe air and digest food as an independent mammal, accompanied by symbols of sudden dawn, liberation, and stepping into new life.
+
+During breathwork or psychedelic sessions, a single energetic surge often translates through dozens of shifting images, as the psyche clothes raw somatic tension in personal and universal symbols so the feeling can finally move to completion.
+
+## 3\. Macrocosm and Microcosm: Grof, Tarnas, and Planetary Archetypes
+
+Alongside Richard Tarnas, Stanislav Grof conducted empirical comparisons between the thematic quality of holotropic and psychedelic sessions and major planetary transits. Both approached the inquiry from sceptical, scientifically trained backgrounds, yet observed striking statistical and qualitative correspondences over many years of clinical documentation.
+
+> "For Grof, archetypal astrology is the key for understanding the content of holotropic states of consciousness."
+>
+> *— Kati Wortelkamp*
+
+In this framework, planets do not beam physical rays that force events to happen. Instead, planetary cycles act as symbolic indicators mirroring the qualitative texture active in the collective archetypal field at a given moment, closely aligned with the four perinatal matrices:
+
+* **Neptune** corresponds to mystical unity, dissolution of boundaries, and oceanic belonging (resonating with BPM I).  
+* **Saturn** mirrors contraction, limitation, weight, and inescapable pressure (resonating with BPM II).  
+* **Pluto** reflects elemental destruction and creation, volcanic intensity, and death-rebirth struggle (resonating with BPM III).  
+* **Uranus** signals sudden breakthrough, liberation, awakening, and abrupt change (resonating with BPM IV).
+
+Crucially, this perspective distinguishes meaningful synchronicity from mechanical determinism.
+
+> "What happens in the macrocosmos has a correlation to the microcosmos. It is a correlation, not a causality."
+>
+> *— Kati Wortelkamp*
+
+Clinicians repeatedly notice that participants breathing together in a single group session often walk through strikingly similar emotional climates at the same time, reflecting shared resonances in the wider field rather than isolated coincidences.
+
+## 4\. Meeting Archetypes as Living Healing Allies
+
+Archetypes do not belong only to analysis after an experience; they can also be met directly through embodied attention and active imagination. In transpersonal modalities such as Biotransenergetics, developed by Pier Luigi Lattuada, practitioners intentionally open awareness to invite specific archetypal qualities into posture, movement, and voice. Rather than observing a mythic figure at arm's length, stepping physically into an archetype makes dormant psychological resources palpable in the room.
+
+Equally central is the **healing potential** held inside archetypal figures. Traditional and Indigenous lineages speak of helper spirits, deities, or the intelligence of sacred plants; somatic traditions speak of **Kundalini** energy rising spontaneously to clear and reorganise the psyche. In holotropic work, facilitators rely directly on the **Inner Healer**, an innate organising intelligence that surfaces when ordinary ego control steps back and guides the breath, posture, and emotion toward whatever integration is needed next.
+
+## Frequently Asked Questions
+
+### How does an archetype differ from a personal childhood memory?
+
+A personal memory belongs to an individual's specific biography, such as a concrete family conflict or near-drowning incident. An archetype is a universal, collective pattern—such as the hero, the serpent shedding its skin, or the death-rebirth struggle—that repeats across cultures and shapes how personal memories gather emotional weight inside COEX systems.
+
+### What is a COEX system in Stanislav Grof's psychology?
+
+COEX stands for System of Condensed Experience. It describes an emotionally charged theme, paired with characteristic bodily sensations, that connects similar biographical events, perinatal birth memories, and transpersonal or archetypal motifs under one recurring pattern.
+
+### Does archetypal astrology claim that planets cause psychological symptoms?
+
+No. Grof and Richard Tarnas explicitly frame planetary transits in terms of correlation rather than physical causality. Planetary cycles mirror shifts in the collective archetypal atmosphere much like a clock shows time without causing time to pass.
+
+### What is the Inner Healer in holotropic work?
+
+The Inner Healer is an autonomous, organising archetypal intelligence within the psyche that surfaces in non-ordinary states of consciousness, guiding emotional release, somatic movement, and psychological integration once conscious ego resistance softens.
