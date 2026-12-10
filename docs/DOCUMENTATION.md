@@ -482,7 +482,7 @@ Completed refactoring phases:
 
 ## Curriculum JSON Endpoint
 
-Script: `docs/googlescripts/curriculum-json-apps-script.js`
+Script: `apps-script/curriculum/json_creator.js`
 
 The Apps Script deployed as a **Web App** on the Curriculum spreadsheet. Its `doGet`
 is a router over two routes:
@@ -507,7 +507,7 @@ the change. Verify the output first with **Preview JSON data** in the PDF script
 
 ## Curriculum PDF Generator
 
-Script: `docs/googlescripts/curriculum-pdf-apps-script.js`
+Script: `apps-script/curriculum/pdf_creator_for_sheet.js`
 
 A Google Apps Script that adds a **📄 Curriculum Tools** menu to the Curriculum Google Spreadsheet, allowing you to generate and download PDF documents directly from the spreadsheet data.
 
@@ -516,7 +516,7 @@ A Google Apps Script that adds a **📄 Curriculum Tools** menu to the Curriculu
 1. Open the **Curriculum Spreadsheet** in Google Sheets
 2. Go to **Extensions → Apps Script**
 3. Delete any existing code (or create a new `.gs` file)
-4. Copy and paste the entire contents of `docs/googlescripts/curriculum-pdf-apps-script.js`
+4. Copy and paste the entire contents of `apps-script/curriculum/pdf_creator_for_sheet.js`
 5. Save (Ctrl+S)
 6. Reload the spreadsheet — a **📄 Curriculum Tools** menu will appear in the menu bar
 7. First use will prompt for Google authorization (access to Drive & Docs)
@@ -630,7 +630,7 @@ Defined in `src/become-a-practice-client.html` via `if/elif` blocks (full class 
 
 ## Curriculum PDF Download (website)
 
-Script: `docs/googlescripts/curriculum-pdf-download-apps-script.js`
+Script: `apps-script/curriculum/curriculum-pdf-download-apps-script.js`
 
 The **Download PDF** button in the hero of `/curriculum/` links to the JSON web app
 with `?format=pdf`. The URL is built in `src/_data/curriculumData.js` and reaches the
@@ -663,9 +663,19 @@ rebuilds it (a few seconds). `&refresh=1` forces a rebuild.
 
 ### Setup
 
+The curriculum spreadsheet's script project is under clasp in `apps-script/curriculum/`
+(`json_creator.js` is the JSON web app and router, `pdf_creator_for_sheet.js` the
+spreadsheet-menu PDF, this file the website download). To publish a change:
+`cd apps-script/curriculum && npx clasp push`, then
+`npx clasp deploy -i <the deployment id in src/_data/curriculumData.js>` so the URL the
+site uses serves the new version. Bump `WEB_PDF.RENDER_VERSION` when the layout changes,
+or the cached PDF keeps being served.
+
+First-time setup, for reference:
+
 1. Curriculum spreadsheet → **Extensions → Apps Script**
 2. **+ → Script**, name it `curriculum-pdf-download`, paste the file
-3. Update the JSON script from `curriculum-json-apps-script.js` (its `doGet` is now
+3. Update the JSON script from `json_creator.js` (its `doGet` is now
    the router, and the parser has moved into `buildCurriculumTree()`)
 4. Run **`webPdfWarmUp()`** once from the editor and accept the Drive/Docs
    permissions — the web app runs as you, but new scopes must be granted

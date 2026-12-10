@@ -2,7 +2,7 @@
  * ═══════════════════════════════════════════════════════════════════
  *  Curriculum Spreadsheet → downloadable PDF for the website
  *  Google Apps Script — add as a NEW file in the SAME script project as the
- *  JSON web app (docs/googlescripts/curriculum-json-apps-script.js)
+ *  JSON web app (apps-script/curriculum/json_creator.js)
  * ═══════════════════════════════════════════════════════════════════
  *
  *  WHAT IT DOES
@@ -70,7 +70,7 @@ var WEB_PDF = {
   /* Bump this after editing the layout: it is part of the fingerprint, so it
      forces the next request to rebuild a PDF that content alone would have
      considered up to date. */
-  RENDER_VERSION: 'v1',
+  RENDER_VERSION: 'v2',
 
   /* '' keeps the PDF next to the spreadsheet. Set a Drive folder id to put it
      somewhere else. */
