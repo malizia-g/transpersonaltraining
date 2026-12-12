@@ -1,7 +1,7 @@
 ---
 topic: Psychotherapeutic Approaches
 title: 'Psychotherapeutic Approaches: From CBT and Humanism to Transpersonal Tools'
-seoTitle: 'Psychotherapeutic Approaches: CBT to Transpersonal \| Eastwest'
+seoTitle: 'Psychotherapeutic Approaches: CBT to Transpersonal \| EastWest'
 description: >-
   Compare CBT, humanistic holism, Maslow's hierarchy of needs, and trance-based
   criteria tools to see how transpersonal psychotherapy works in practice.
@@ -14,8 +14,8 @@ keywords:
   - permission to feel
 credit: >-
   Based on lectures by Prof. Jure Biechonski (Module 1: 13/02/2024, 20/02/2024,
-  27/02/2024) and Lyudmila Skartsesku (Module 3: 23/07/2024), Eastwest
-  Transpersonal Training School.
+  27/02/2024) and Lyudmila Skartsesku (Module 3: 23/07/2024), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1a2JGVaTNyc4R5bBF3aBNw_qymKDCrAdiEyDJPL_6FJ4/edit
 ---

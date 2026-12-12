@@ -16,7 +16,7 @@ keywords:
   - Stanislav Grof biography
 credit: >-
   Based on lectures by Kati Wortelkamp (Module 5: 06/05/2025; Module 6:
-  19/08/2025, 26/08/2025), Eastwest Transpersonal Training School.
+  19/08/2025, 26/08/2025), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/19Nbc8TneJCoCHubTIUt5gHOV2pwn0Fj8BpFPMwM5t80/edit
 ---

@@ -15,8 +15,8 @@ keywords:
   - anima and animus
   - four functions of the mind
 credit: >-
-  Based on a lecture by Prof. Jure Biechonski (Module 1, 05/03/2024), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Prof. Jure Biechonski (Module 1, 05/03/2024), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1h93THYgFqRbGNNpvTGgC0EfZs8vGSweYftXBSr9XOnY/edit
 ---

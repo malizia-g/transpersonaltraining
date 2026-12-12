@@ -25,13 +25,17 @@
     {% twitterCard "" %}
 
     {# JSON-LD Structured Data #}
-    {% if page.url == "/" %}
+    {# The school, on every page, under one @id (src/_data/org.js). Other
+       entities below refer to it by that @id. #}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "EducationalOrganization",
-      "name": "Transpersonal Training",
-      "url": "https://transpersonal-training.com",
+      "@id": {{ org.id | dump | safe }},
+      "name": {{ org.name | dump | safe }},
+      "alternateName": {{ org.alternateName | dump | safe }},
+      "url": {{ org.url | dump | safe }},
+      "logo": {{ org.logo | dump | safe }},
       "description": "Professional transpersonal psychotherapy and breathwork training. EUROTAS-accredited online programme, one international East–West cohort, with in-person intensives in Europe.",
       "contactPoint": [
         {
@@ -51,7 +55,7 @@
           "availableLanguage": ["Russian", "English"]
         }
       ],
-      "sameAs": ["https://www.facebook.com/EastwestTranspersonalTrainingSchool/"],
+      "sameAs": {{ org.sameAs | dump | safe }},
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "Professional Certification",
@@ -62,17 +66,14 @@
       }
     }
     </script>
+    {% if page.url == "/" %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Course",
       "name": "Transpersonal Psychotherapy & Holotropic Breathing Training",
       "description": "A four-year, EUROTAS-accredited training in Transpersonal Psychotherapy, Counselling and Holotropic Breathing, delivered online to one international East–West cohort, with in-person intensives held in Europe.",
-      "provider": {
-        "@type": "EducationalOrganization",
-        "name": "Transpersonal Training",
-        "url": "https://transpersonal-training.com"
-      },
+      "provider": {{ org.ref | dump | safe }},
       "educationalLevel": "Professional",
       "educationalCredentialAwarded": "Certificate as Transpersonal Psychotherapy & Breathwork Facilitator (EUROTAS-accredited), with an optional EUROTAS certification track",
       "timeRequired": "P4Y",
@@ -124,11 +125,7 @@
           {%- if teacher.specializations and teacher.specializations.length %}
           "knowsAbout": {{ teacher.specializations | dump | safe }},
           {%- endif %}
-          "affiliation": {
-            "@type": "EducationalOrganization",
-            "name": "Transpersonal Training",
-            "url": "https://transpersonal-training.com"
-          }
+          "affiliation": {{ org.ref | dump | safe }}
         }{% if not loop.last %},{% endif %}
       {%- endfor %}
       ]
@@ -184,11 +181,7 @@
           "performer": { "@type": "Person", "name": {{ item.e.facilitator | dump | safe }} },
           {%- endif %}
           "url": "https://transpersonal-training.com{{ (item.e | seminarUrl(scheduleEvents)) or '/schedule/' }}",
-          "organizer": {
-            "@type": "EducationalOrganization",
-            "name": "Transpersonal Training",
-            "url": "https://transpersonal-training.com"
-          }
+          "organizer": {{ org.ref | dump | safe }}
         }{% if not loop.last %},{% endif %}
       {%- endfor %}
       ]
@@ -221,11 +214,7 @@
       {%- if author %}
       "author": { "@type": "Person", "name": {{ author | dump | safe }} },
       {%- endif %}
-      "publisher": {
-        "@type": "EducationalOrganization",
-        "name": "Transpersonal Training",
-        "url": "https://transpersonal-training.com"
-      }
+      "publisher": {{ org.ref | dump | safe }}
     }
     </script>
     {% endif %}

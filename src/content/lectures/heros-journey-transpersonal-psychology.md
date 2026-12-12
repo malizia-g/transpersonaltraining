@@ -1,7 +1,7 @@
 ---
 topic: The Hero's Journey
 title: 'The Hero''s Journey: Joseph Campbell''s Monomyth in Transpersonal Psychology'
-seoTitle: The Hero's Journey in Transpersonal Psychology \| Eastwest
+seoTitle: The Hero's Journey in Transpersonal Psychology \| EastWest
 description: >-
   Explore Joseph Campbell's Hero's Journey as a practical map for transpersonal
   psychology, holotropic breathwork, shadow work, and returning to daily life.
@@ -14,7 +14,7 @@ keywords:
   - crossing the return threshold
 credit: >-
   Based on lectures by Kati Wortelkamp and Lyudmila Skartsesku (Module 1,
-  06/02/2024), Eastwest Transpersonal Training School.
+  06/02/2024), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1SGUzmAqbl0gPS9oMEOmlyX4fJILqeT6jEGbln7kqI-Y/edit
 ---

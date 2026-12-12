@@ -14,8 +14,8 @@ keywords:
   - agape eunoia psychotherapy
   - therapist authenticity transference
 credit: >-
-  Based on a lecture by Bernadette Blin (Module 9: 31/03/2026), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Bernadette Blin (Module 9: 31/03/2026), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/158lFYxK26UOkDSbPm5tG29k2yV9jmgA-1tHOGOExchM/edit
 ---

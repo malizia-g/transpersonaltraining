@@ -14,7 +14,7 @@ order: 1
 
 ## Biography
 
-Kati Wortelkamp is Co-Founder and Head West of the Transpersonal Training program, based near Freiburg, Germany. She brings decades of experience in Holotropic Breathwork® and transpersonal psychotherapy, overseeing the Western curriculum and ensuring the program meets EUROTAS standards for professional transpersonal training, and conducts training programs in Germany and Latvia. With over ten years at the Cancer-Hotline of the University Medical Center Freiburg, she brings deep compassion and practical expertise to therapeutic work, alongside an extensive background in bioenergetic, Kundalini and Iyengar yoga and other body-oriented methods.
+Kati Wortelkamp is Co-Founder and Head West of the EastWest Transpersonal Training program, based near Freiburg, Germany. She brings decades of experience in Holotropic Breathwork® and transpersonal psychotherapy, overseeing the Western curriculum and ensuring the program meets EUROTAS standards for professional transpersonal training, and conducts training programs in Germany and Latvia. With over ten years at the Cancer-Hotline of the University Medical Center Freiburg, she brings deep compassion and practical expertise to therapeutic work, alongside an extensive background in bioenergetic, Kundalini and Iyengar yoga and other body-oriented methods.
 
 ## Credentials
 

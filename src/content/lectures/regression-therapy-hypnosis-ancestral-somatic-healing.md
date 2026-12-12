@@ -16,7 +16,7 @@ keywords:
   - future progression hypnosis
 credit: >-
   Based on lectures by Vera Covaliciuc (Module 7: 25/11/2025, 02/12/2025,
-  09/12/2025, 16/12/2025), Eastwest Transpersonal Training School.
+  09/12/2025, 16/12/2025), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1gS7locMuhB-LjUV37nR_BdZfeX5KHEUt7XqInXFieYU/edit
 ---

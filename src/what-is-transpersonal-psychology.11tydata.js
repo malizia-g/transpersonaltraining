@@ -5,6 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
+const ORG = require('./_data/org');
 
 const SITE = 'https://transpersonal-training.com';
 const URL = `${SITE}/what-is-transpersonal-psychology/`;
@@ -32,11 +33,7 @@ module.exports = {
   crumbName: 'What is Transpersonal Psychology',
   eleventyComputed: {
     structuredData: (data) => {
-      const publisher = {
-        '@type': 'EducationalOrganization',
-        name: 'Transpersonal Training',
-        url: SITE,
-      };
+      const publisher = ORG.ref;
       const article = {
         '@type': 'Article',
         '@id': `${URL}#article`,

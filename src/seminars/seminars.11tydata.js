@@ -1,3 +1,4 @@
+const ORG = require('../_data/org');
 // One page per seminar at /seminars/<title>-<city>-<place>-<date>/, built
 // from the Seminars sheet. The URL comes from the sheet's Slug column when it
 // is filled (so a corrected title never breaks a link), otherwise from
@@ -76,7 +77,7 @@ module.exports = {
       // Conferences are run by EUROTAS, not by us: listed so students know
       // about them, but we don't claim to organise them.
       if (!s.isConference) {
-        event.organizer = { '@type': 'EducationalOrganization', name: 'Transpersonal Training', url: SITE };
+        event.organizer = ORG.ref;
       }
       return event;
     },

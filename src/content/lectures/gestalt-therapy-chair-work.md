@@ -14,8 +14,7 @@ keywords:
   - contact interruption psychotherapy
 credit: >-
   Based on lectures and clinical practice sessions by Lilian Gscheidel (Module
-  2: July 2024; Module 9: April – May 2026), Eastwest Transpersonal Training
-  School.
+  2: July 2024; Module 9: April – May 2026), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1jpIFzo8LLbux3SAD7werUqn50koF7ATmuskLLuREmu4/edit
 ---

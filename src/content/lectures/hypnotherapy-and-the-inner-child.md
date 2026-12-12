@@ -14,7 +14,7 @@ keywords:
   - future projection psychotherapy
 credit: >-
   Based on lectures and clinical supervision by Prof. Jure Biechonski (Module 5:
-  March – April 2025), Eastwest Transpersonal Training School.
+  March – April 2025), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1ELxrMIVUG6PrEkRdP_diVuIxLYCnVFr7G48-AQpB3AM/edit
 ---

@@ -16,7 +16,7 @@ keywords:
   - trauma screening
 credit: >-
   Based on lectures by Prof. Jure Biechonski and Lyudmila Skartsesku (Modules 1,
-  6 & 8: March 2024 – February 2026), Eastwest Transpersonal Training School.
+  6 & 8: March 2024 – February 2026), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1nzFgvl5EgRTbehxWUZSgal7EPdqbMnAxUbEzClLYN6Y/edit
 ---

@@ -16,8 +16,8 @@ keywords:
   - healing sentences
 credit: >-
   Based on lectures by Samvedam B. Randles, Erik Andersen, and Dr. Cathy Geils
-  (Modules 1, 6, 9 & 10: April 2024 – July 2026), Eastwest Transpersonal
-  Training School.
+  (Modules 1, 6, 9 & 10: April 2024 – July 2026), EastWest Transpersonal
+  Training.
 source: >-
   https://docs.google.com/document/d/1qEvQ6i5Q2WbTae0zLK7Tf8HQ16OS4v0MlYh2qM55q3A/edit
 ---

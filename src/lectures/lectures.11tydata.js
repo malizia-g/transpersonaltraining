@@ -1,3 +1,4 @@
+const ORG = require('../_data/org');
 // One page per lecture *topic* at /lectures/<topic>/, gathering every session
 // taught on it (Gestalt Chair Work I–VI, seven Constellations evenings…).
 // One rich page per subject rather than one thin page per evening: the
@@ -33,7 +34,7 @@ module.exports = {
     },
     description: (data) => {
       const a = articleFor(data.topic);
-      return clip((a && a.description) || data.topic.descriptions[0] || `${data.topic.title}: online lectures in the Transpersonal Training programme.`, 158);
+      return clip((a && a.description) || data.topic.descriptions[0] || `${data.topic.title}: online lectures in the EastWest Transpersonal Training programme.`, 158);
     },
     structuredData: (data) => {
       const t = data.topic;
@@ -49,7 +50,7 @@ module.exports = {
         url,
         description: (a && a.description) || t.descriptions[0] || t.title,
         inLanguage: 'en',
-        provider: { '@type': 'EducationalOrganization', name: 'Transpersonal Training', url: SITE },
+        provider: ORG.ref,
         isPartOf: { '@type': 'Course', name: 'Transpersonal Psychotherapy & Holotropic Breathing Training', url: SITE + '/training-overview/' },
       };
       if (instructors.length) course.instructor = instructors;
@@ -69,7 +70,7 @@ module.exports = {
         url,
         inLanguage: 'en',
         ...(a.keywords && a.keywords.length ? { keywords: a.keywords.join(', ') } : {}),
-        publisher: { '@type': 'EducationalOrganization', name: 'Transpersonal Training', url: SITE },
+        publisher: ORG.ref,
         about: { '@type': 'Course', name: t.title, url },
       }];
       if (a.faq.length) {

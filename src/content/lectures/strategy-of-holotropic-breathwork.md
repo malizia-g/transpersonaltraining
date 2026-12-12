@@ -16,8 +16,8 @@ keywords:
   - trauma of omission
 credit: >-
   Based on lectures by Lyudmila Skartsesku (Module 10: 22 September 2026; Module
-  11: 29 September, 27 October & 3 November 2026), Eastwest Transpersonal
-  Training School.
+  11: 29 September, 27 October & 3 November 2026), EastWest Transpersonal
+  Training.
 source: >-
   https://docs.google.com/document/d/1LNzb3XzNsQgocWQBpEf8TkLGBOO2Ox0HwqGRxLbjPKk/edit
 ---

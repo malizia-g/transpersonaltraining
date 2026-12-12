@@ -17,7 +17,7 @@ keywords:
   - personal vs transpersonal psychosynthesis
 credit: >-
   Based on lectures by Charlotte Kihl (Module 6: 02/09/2025, 09/09/2025,
-  23/09/2025), Eastwest Transpersonal Training School.
+  23/09/2025), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1e9url9gQWhQXnDwuvROhxKSFMdNg_FJP0ziiEdOArYc/edit
 ---

@@ -14,8 +14,8 @@ keywords:
   - precognition childhood neglect
   - post-traumatic growth transpersonal
 credit: >-
-  Based on a lecture by Dr. Kirsten E. Cameron (Module 9: 14/04/2026), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Dr. Kirsten E. Cameron (Module 9: 14/04/2026), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1L4lhnV-L-ghoVykmGQy0yDB6e_pwzbY1a1eDvT2YkPo/edit
 ---

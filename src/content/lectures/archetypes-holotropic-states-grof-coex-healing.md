@@ -16,8 +16,8 @@ keywords:
   - inner healer transpersonal
   - perinatal matrices
 credit: >-
-  Based on a lecture by Kati Wortelkamp (Module 4: 29/10/2024), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Kati Wortelkamp (Module 4: 29/10/2024), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1ZEzRYu4XXDjGNjJArr1G0c8T6t4sKOqxVGIOmrvmNUA/edit
 ---

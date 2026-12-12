@@ -14,8 +14,8 @@ keywords:
   - transpersonal psychedelic therapy
 credit: >-
   Based on lectures by Dr. Ingo Benjamin Jahrsetz, Stephan Schillinger, Rita
-  Aguila, and Manal Al-Hammadi (Module 8: February – March 2026), Eastwest
-  Transpersonal Training School.
+  Aguila, and Manal Al-Hammadi (Module 8: February – March 2026), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/13uvDtNfWOJlR-NN7hml4z43r3E_lCIhSYk9OYHR0wMk/edit
 ---

@@ -16,8 +16,8 @@ keywords:
   - borderline projection dynamics
   - transpersonal healing inner warrior
 credit: >-
-  Based on a lecture by Dr. Stefan Dressler (Module 7: 12/11/2025), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Dr. Stefan Dressler (Module 7: 12/11/2025), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1PMQnVqOZwxFd-1UXH0tQcpCA1wNEskP_fg4Ib5_mqck/edit
 ---

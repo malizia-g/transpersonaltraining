@@ -1,8 +1,8 @@
 module.exports = {
-  title: 'Transpersonal Training',
+  title: 'EastWest Transpersonal Training',
   description: 'Professional transpersonal psychotherapy and breathwork training. EUROTAS-accredited online programme, one international East–West cohort, with in-person intensives in Europe.',
   url: 'https://transpersonal-training.com',
-  author: 'Transpersonal Training',
+  author: 'EastWest Transpersonal Training',
   image: '/assets/images/Graphics/og-default.jpg',
   options: {
     // Each page writes its own complete <title>. Without this the plugin appends

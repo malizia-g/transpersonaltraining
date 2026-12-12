@@ -14,8 +14,8 @@ keywords:
   - somatic truth
   - psychiatric pathologisation
 credit: >-
-  Based on a lecture by Prof. Jure Biechonski (Module 11: 10/11/2026), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Prof. Jure Biechonski (Module 11: 10/11/2026), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/10I2ycvIZwoTC7nbXRAos9s3qLwq8tsq-E8-yj0udJI4/edit
 ---
