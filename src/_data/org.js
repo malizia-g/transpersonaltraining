@@ -19,6 +19,9 @@ module.exports = {
   logo: `${SITE}/assets/images/Graphics/logo-badge-email.png`,
   sameAs: [
     'https://www.facebook.com/EastwestTranspersonalTrainingSchool/',
+    // Google Business Profile (Maps CID, stable; decoded from the profile's
+    // search link — share.google short links are redirects, not identifiers).
+    'https://maps.google.com/?cid=9871202957424623306',
   ],
   // Short reference for use inside other entities.
   ref: { '@type': 'EducationalOrganization', '@id': `${SITE}/#organization`, name: 'EastWest Transpersonal Training', url: SITE },

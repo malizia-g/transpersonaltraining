@@ -67,6 +67,19 @@
     }
     </script>
     {% if page.url == "/" %}
+    {# Site name shown by Google above the title in results. Without it Google
+       guesses from the title, which is how "Transpersonal Training" (the
+       discipline) could end up as the site name. #}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": {{ org.name | dump | safe }},
+      "alternateName": {{ org.alternateName | dump | safe }},
+      "url": "https://transpersonal-training.com/",
+      "publisher": { "@id": {{ org.id | dump | safe }} }
+    }
+    </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
