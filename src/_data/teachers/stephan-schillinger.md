@@ -3,7 +3,7 @@ id: stephan-schillinger
 name: Stephan Schillinger
 role: Guest Teacher
 location: Switzerland / France
-credentials: "Therapist, Writer & Transpersonal Training Founder"
+credentials: "Therapist, Writer & Founder of Par un Curieux Hasard"
 # Shown on the teacher page and as schema.org knowsAbout.
 specializations: ["Family Constellations", "Neuroconstellation®"]
 image: /assets/images/People/teachers/stephan-schillinger.jpg
