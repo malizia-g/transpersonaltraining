@@ -17,6 +17,12 @@ function where(s) {
   return [s.venueData && s.venueData.place, s.city, s.country].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ');
 }
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function shortDate(iso) {
+  const [y, m, d] = String(iso).split('-').map(Number);
+  return y && m && d ? `${d} ${MONTHS[m - 1]} ${y}` : String(iso).slice(0, 4);
+}
+
 module.exports = {
   layout: 'base.njk',
   pagination: {
@@ -32,7 +38,9 @@ module.exports = {
     permalink: (data) => data.seminar.url,
     title: (data) => {
       const s = data.seminar;
-      return [s.cleanTitle, where(s), s.range ? s.range.start.slice(0, 4) : ''].filter(Boolean).join(' · ');
+      // The full start date, not only the year: the same weekend repeated in
+      // one city (four Chisinau dates in 2027) otherwise gets identical titles.
+      return [s.cleanTitle, where(s), s.range ? shortDate(s.range.start) : ''].filter(Boolean).join(' · ');
     },
     description: (data) => {
       const s = data.seminar;

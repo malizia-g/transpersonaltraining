@@ -5,7 +5,9 @@ eleventyExcludeFromCollections: true
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {%- for page in collections.all %}
-  {%- if not page.data.eleventyExcludeFromCollections %}
+  {#- Syndicated posts (sourceUrl) canonicalise to the original article, so
+      they are not ours to submit: listing them is a sitemap error. #}
+  {%- if not page.data.eleventyExcludeFromCollections and not page.data.sourceUrl %}
   <url>
     <loc>https://transpersonal-training.com{{ page.url }}</loc>
     {#-
