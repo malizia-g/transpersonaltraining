@@ -1,7 +1,7 @@
 ---
 topic: Hypnotherapy and the Inner Child
 title: 'Hypnotherapy and the Inner Child: Affect, Memory, and Clinical Presence'
-seoTitle: 'Hypnotherapy and the Inner Child: Clinical Approaches'
+seoTitle: 'Hypnotherapy and Inner Child Work: Clinical Approaches'
 description: >-
   Learn how hypnotherapy and inner child work trace adult symptoms to early
   emotional roots through affect bridging, trauma pacing, and human presence.
@@ -14,7 +14,7 @@ keywords:
   - future projection psychotherapy
 credit: >-
   Based on lectures and clinical supervision by Prof. Jure Biechonski (Module 5:
-  March – April 2025), Eastwest Transpersonal Training School.
+  March – April 2025), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1ELxrMIVUG6PrEkRdP_diVuIxLYCnVFr7G48-AQpB3AM/edit
 ---

@@ -14,7 +14,7 @@ keywords:
   - expanded states of consciousness
 credit: >-
   Based on lectures by Vladimir Maykov (Modules 3 & 4: August – November 2024),
-  Eastwest Transpersonal Training School.
+  EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1w2z9mP2vH8BS7Et2XCqF9JW3Nuk8nwEbfAMrq5h8qCg/edit
 ---

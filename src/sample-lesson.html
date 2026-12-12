@@ -209,11 +209,7 @@ ogType: website
   {% if lesson.data.uploadDate %}"uploadDate": {{ lesson.data.uploadDate | dump | safe }},{% endif %}
   {% if lesson.data.duration %}"duration": {{ lesson.data.duration | dump | safe }},{% endif %}
   "isAccessibleForFree": true,
-  "publisher": {
-    "@type": "EducationalOrganization",
-    "name": "East West Transpersonal Training",
-    "url": "https://transpersonal-training.com"
-  }
+  "publisher": {{ org.ref | dump | safe }}
 }
 </script>
 {% endif %}

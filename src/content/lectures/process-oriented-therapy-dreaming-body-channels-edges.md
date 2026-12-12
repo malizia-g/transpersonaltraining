@@ -16,7 +16,7 @@ keywords:
   - world work charged fields
 credit: >-
   Based on lectures by Liudmila Serbina (Module 2: 28/05/2024, 04/06/2024,
-  18/06/2024, 25/06/2024, 02/07/2024), Eastwest Transpersonal Training School.
+  18/06/2024, 25/06/2024, 02/07/2024), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1mIvDluj290LdTr2QONDvXBS8Z-SHM3g7XbzKjjRy7PM/edit
 ---

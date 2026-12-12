@@ -1,13 +1,66 @@
 ---
 layout: base.njk
-title: "What is Transpersonal Psychology?"
-description: "Non-ordinary states of consciousness and soul as embodied psychology. Transpersonal psychotherapy: rigorous, evidence-based, and who it's for."
+title: "What is Transpersonal Psychology? Definition, History & Methods"
+description: "What is transpersonal psychology? A clear definition, its history and founders (Maslow, Grof, Jung), key methods, the evidence, and how to become a therapist."
+# Shown under the introduction and used in the structured data (Article.author,
+# WebPage.reviewedBy). `url` is optional: Fabio and Georgia get one once the
+# board members section exists. A section can name its own reviewers with
+# `reviewedBy` in its Markdown front matter (see 08-evidence.md).
+pageAuthors:
+  - { name: "Manal Al-Hammadi", url: "/teachers/manal-al-hammadi/" }
+  - { name: "Fabio Malizia" }
+pageReviewers:
+  - { name: "Kati Wortelkamp", url: "/teachers/kati-wortelkamp/" }
+  - { name: "Lyudmila Skartsesku", url: "/teachers/lyudmila-skartsesku/" }
+  - { name: "Georgia Pownall" }
+  - { name: "Fabio Malizia" }
 ---
 
-{% set abstract = 'what-is-transpersonal-psychology/00-abstract.md' | pageContent %}
-{% set s1 = 'what-is-transpersonal-psychology/01-understanding-the-field.md' | pageContent %}
-{% set s2 = 'what-is-transpersonal-psychology/02-science-and-spirit.md' | pageContent %}
-{% set s3 = 'what-is-transpersonal-psychology/03-why-it-matters.md' | pageContent %}
+{#- Every section is a Markdown file in src/content/what-is-transpersonal-psychology/,
+    rendered in filename order. 00 is the introduction and 01 the definition, both
+    always visible; every later section is a collapsible <details> (Google indexes
+    collapsed content like visible content). Each section's id is its filename
+    without number and extension (08-evidence.md -> #evidence), and a link to that
+    id opens it. 11 is the FAQ, whose questions also feed the FAQPage JSON-LD in
+    what-is-transpersonal-psychology.11tydata.js. A section may list `quotes`
+    (text, by, url) and `reviewedBy` (name, url) in its front matter.
+    Links in the Markdown are written as site-root paths (/lectures/…); the
+    path prefix is added by lib/prefix-markdown-links.js, so nothing to do here. #}
+{%- macro quotes(list) -%}
+{%- for q in list %}
+<blockquote>
+	<p>&ldquo;{{ q.text }}&rdquo;</p>
+	<p><em>— {% if q.url %}<a href="{{ q.url | url }}">{{ q.by }}</a>{% else %}{{ q.by }}{% endif %}</em></p>
+</blockquote>
+{%- endfor %}
+{%- endmacro %}
+{%- macro sectionBody(s) -%}
+{{ s.html | safe }}
+{%- if s.data.quotes %}{{ quotes(s.data.quotes) }}{% endif %}
+{%- if s.data.faq %}
+<div class="divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
+	{%- for item in s.data.faq %}
+	<details class="group py-5">
+		<summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+			<h3 style="margin:0" class="text-lg font-serif font-bold text-[color:var(--c-heading)]">{{ item.q }}</h3>
+			<i data-lucide="plus" class="w-5 h-5 mt-1 shrink-0 text-[color:var(--c-acc)] group-open:rotate-45 transition-transform"></i>
+		</summary>
+		<div class="mt-3">{{ item.a | markdown | safe }}</div>
+	</details>
+	{%- endfor %}
+</div>
+{%- endif %}
+{%- if s.data.reviewedBy %}
+<p class="text-sm text-[color:var(--c-body-dim)]">This section was reviewed by {{ people(s.data.reviewedBy) }}.</p>
+{%- endif %}
+{%- endmacro %}
+{%- macro people(list) -%}
+{%- for p in list -%}
+{%- if not loop.first %}{% if loop.last %} and {% else %}, {% endif %}{% endif -%}
+{%- if p.url %}<a href="{{ p.url | url }}" class="text-[color:var(--c-link)] underline underline-offset-4">{{ p.name }}</a>{% else %}{{ p.name }}{% endif -%}
+{%- endfor -%}
+{%- endmacro %}
+{% set sections = 'what-is-transpersonal-psychology' | pageContentDir %}
 
 <header class="hero-clear relative h-[50vh] min-h-[400px] flex items-center justify-center text-[color:var(--c-on-dark-1)] bg-[color:var(--c-deep)] overflow-hidden">
 	<picture>
@@ -37,28 +90,31 @@ description: "Non-ordinary states of consciousness and soul as embodied psycholo
 		<div class="flex items-center gap-2 text-sm text-[color:var(--c-body-dim)]">
 			<a href="{{ '/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Home</a>
 			<i data-lucide="chevron-right" class="w-4 h-4"></i>
-			<span class="text-[color:var(--c-body-dim)]">Resources</span>
+			<a href="{{ '/resources/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Resources</a>
 			<i data-lucide="chevron-right" class="w-4 h-4"></i>
 			<span class="text-[color:var(--c-heading)] font-medium">What is Transpersonal Psychology</span>
 		</div>
 	</div>
 </div>
 
+{%- set intro = sections[0] %}
+{%- set definition = sections[1] %}
 <section class="py-12 bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
 	<div class="container mx-auto px-6">
 		<div class="max-w-3xl mx-auto text-center text-lg text-[color:var(--c-body-dim)] leading-relaxed">
-			{{ abstract.html | safe }}
+			{{ intro.html | safe }}
+			{%- if pageAuthors %}
+			<p class="mt-6 text-sm">Written by {{ people(pageAuthors) }}{% if pageReviewers %} · Reviewed by {{ people(pageReviewers) }}{% endif %}</p>
+			{%- endif %}
 		</div>
 	</div>
 </section>
 
-<section class="py-16 bg-[color:var(--c-paper-hi)]">
+<section id="{{ definition.filename.slice(3, -3) }}" class="scroll-mt-24 py-16 bg-[color:var(--c-paper-hi)]">
 	<div class="container mx-auto px-6">
 		<div class="max-w-4xl mx-auto">
-			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s1.data.heading }}</h2>
-			<div class="space-y-6 text-[color:var(--c-body)] leading-relaxed">
-				{{ s1.html | safe }}
-			</div>
+			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ definition.data.heading }}</h2>
+			<div class="detail-prose">{{ sectionBody(definition) }}</div>
 		</div>
 	</div>
 </section>
@@ -66,34 +122,41 @@ description: "Non-ordinary states of consciousness and soul as embodied psycholo
 <section class="py-16 bg-[color:var(--c-paper)]">
 	<div class="container mx-auto px-6">
 		<div class="max-w-4xl mx-auto">
-			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s2.data.heading }}</h2>
-			<div class="space-y-6 text-[color:var(--c-body)] leading-relaxed">
-				{{ s2.html | safe }}
-				<blockquote class="border-l-4 border-[color:var(--c-acc)] pl-6 italic text-[color:var(--c-heading)] p4-display text-xl">
-					{{ s2.data.blockquote }}
-				</blockquote>
-				<p class="text-sm text-[color:var(--c-body-dim)]">{{ s2.data.blockquote_source }}</p>
-			</div>
-		</div>
-	</div>
-</section>
-
-<section class="py-16 bg-[color:var(--c-paper-hi)]">
-	<div class="container mx-auto px-6">
-		<div class="max-w-4xl mx-auto">
-			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s3.data.heading }}</h2>
-			<div class="space-y-6 text-[color:var(--c-body)] leading-relaxed">
-				{{ s3.html | safe }}
+			<div class="wtp-sections divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
+				{%- for s in sections %}{% if loop.index > 2 %}
+				<details id="{{ s.filename.slice(3, -3) }}" class="group scroll-mt-24">
+					<summary class="cursor-pointer list-none flex items-center justify-between gap-6 py-6">
+						<h2 class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)]">{{ s.data.heading }}</h2>
+						<i data-lucide="plus" class="w-6 h-6 shrink-0 text-[color:var(--c-acc)] group-open:rotate-45 transition-transform"></i>
+					</summary>
+					<div class="detail-prose pb-10">{{ sectionBody(s) }}</div>
+				</details>
+				{%- endif %}{% endfor %}
 			</div>
 
-			<div class="mt-10 flex flex-col sm:flex-row gap-4">
+			<div class="mt-12 flex flex-col sm:flex-row gap-4">
 				<a href="{{ '/training-overview/' | url }}" class="bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-heading)] px-6 py-3 font-medium tracking-wide transition-all text-center shadow-lg hover:shadow-xl">
 					Explore the Training Overview
 				</a>
-				<a href="{{ '/' | url }}" class="border border-[color:var(--c-deep-40)] hover:border-[color:var(--c-sec)] text-[color:var(--c-heading)] hover:text-[color:var(--c-sec)] px-6 py-3 font-medium tracking-wide transition-all text-center">
-					Back to Home
+				<a href="{{ '/#contact' | url }}" class="border border-[color:var(--c-deep-40)] hover:border-[color:var(--c-sec)] text-[color:var(--c-heading)] hover:text-[color:var(--c-sec)] px-6 py-3 font-medium tracking-wide transition-all text-center">
+					Ask Us a Question
 				</a>
 			</div>
 		</div>
 	</div>
 </section>
+
+<script>
+	// Open the section a link points to (#evidence, #states…), on load and on
+	// in-page clicks, then scroll it into view.
+	(function () {
+		function openFromHash() {
+			var id = decodeURIComponent(location.hash.slice(1));
+			if (!id) return;
+			var el = document.getElementById(id);
+			if (el && el.tagName === 'DETAILS' && !el.open) { el.open = true; el.scrollIntoView(); }
+		}
+		window.addEventListener('hashchange', openFromHash);
+		openFromHash();
+	})();
+</script>

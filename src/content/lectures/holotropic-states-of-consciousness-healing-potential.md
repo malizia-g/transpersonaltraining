@@ -17,7 +17,7 @@ keywords:
   - transpersonal integration
 credit: >-
   Based on lectures by Kati Wortelkamp and Lyudmila Skartsesku (Modules 6, 8, 9
-  & 10: August 2025 – September 2026), Eastwest Transpersonal Training School.
+  & 10: August 2025 – September 2026), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1ACY5U_GqXj4i6sr0PSPVQW9M0uOVbgDr-E63_WjC_Wo/edit
 ---

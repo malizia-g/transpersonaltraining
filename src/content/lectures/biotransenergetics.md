@@ -14,7 +14,7 @@ keywords:
   - mudra mantra yantra
 credit: >-
   Based on lecture(s) by Pier Luigi Lattuada (Modules 4 & 5: November 2024 –
-  February 2025), Eastwest Transpersonal Training School.
+  February 2025), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1cyzActeicb9PtGF-S4DrTsOc6FCNy1w5b52RTajYci0/edit
 ---

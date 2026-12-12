@@ -3,10 +3,8 @@ topic: Family Constellations in the Group
 title: >-
   Family Constellations in the Group: Orders of Love, the Knowing Field, and
   Systemic Healing
-seoTitle: 'Family Constellations: Orders of Love & Systemic Healing'
-description: >-
-  Explore Family Constellations in group therapy: the Orders of Love, knowing
-  field, representative perception, healing sentences, and trauma integration.
+seoTitle: 'Family Constellation Therapy: Orders of Love & Healing'
+description: 'Family constellation therapy in the group: the Orders of Love, the knowing field, representative perception, healing sentences and trauma integration.'
 keywords:
   - Family Constellations
   - Orders of Love
@@ -16,8 +14,8 @@ keywords:
   - healing sentences
 credit: >-
   Based on lectures by Samvedam B. Randles, Erik Andersen, and Dr. Cathy Geils
-  (Modules 1, 6, 9 & 10: April 2024 – July 2026), Eastwest Transpersonal
-  Training School.
+  (Modules 1, 6, 9 & 10: April 2024 – July 2026), EastWest Transpersonal
+  Training.
 source: >-
   https://docs.google.com/document/d/1qEvQ6i5Q2WbTae0zLK7Tf8HQ16OS4v0MlYh2qM55q3A/edit
 ---

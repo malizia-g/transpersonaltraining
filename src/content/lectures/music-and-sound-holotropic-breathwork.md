@@ -15,8 +15,8 @@ keywords:
   - non-familiarity principle
   - breathwork playlist
 credit: >-
-  Based on lecture(s) by Kati Wortelkamp (Module 9: 2 June 2026), Eastwest
-  Transpersonal Training School.
+  Based on lecture(s) by Kati Wortelkamp (Module 9: 2 June 2026), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/19iRJZHANz7cloT6Cg6GwikU_W9tIzdd8CFCslBiC2o4/edit
 ---

@@ -18,7 +18,7 @@ keywords:
 credit: >-
   Based on lectures by Dr. Tina Lindhard (Module 5: 08/04/2025; Module 6:
   24/06/2025, 15/07/2025; Module 7: 14/10/2025, 28/10/2025, 04/11/2025),
-  Eastwest Transpersonal Training School.
+  EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1w2287WBmn1U16uhnrg7qtXNfaE8Y0efqk_yvwfO998Y/edit
 ---

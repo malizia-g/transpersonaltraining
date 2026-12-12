@@ -16,8 +16,8 @@ keywords:
   - post-traumatic learning
   - cultural silence trauma
 credit: >-
-  Based on a lecture by Samvedam B. Randles (Module 7: 07/10/2025), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Samvedam B. Randles (Module 7: 07/10/2025), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1E-D6R1SQG13Mbso9Ym4Rx3vdXf7AfK0Jx-ZhY5pFHQU/edit
 ---

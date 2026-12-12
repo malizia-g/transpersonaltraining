@@ -1,7 +1,7 @@
 ---
 topic: Spiritual Emergency and Spiritual Crisis
 title: 'Spiritual Emergency, Spiritual Crisis, and the Trap of Spiritual Bypassing'
-seoTitle: 'Spiritual Emergency & Crisis: Grounding vs Bypassing'
+seoTitle: 'Spiritual Bypassing, Spiritual Emergency and Crisis'
 description: >-
   Explore spiritual emergency, spiritual crisis, and spiritual bypassing in
   transpersonal therapy: signs, developmental function, grounding, and clinical
@@ -14,8 +14,8 @@ keywords:
   - somatic truth
   - psychiatric pathologisation
 credit: >-
-  Based on a lecture by Prof. Jure Biechonski (Module 11: 10/11/2026), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Prof. Jure Biechonski (Module 11: 10/11/2026), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/10I2ycvIZwoTC7nbXRAos9s3qLwq8tsq-E8-yj0udJI4/edit
 ---
@@ -122,3 +122,8 @@ Without supportive cultural or clinical context, intense non-ordinary states suc
 ### What keeps transpersonal therapy grounded when working with non-ordinary states?
 
 Grounding relies on bodily awareness, developmental pacing, and non-directive inquiry. Rather than diagnosing from outside or chasing peak experiences, the clinician asks what the experience means to the client personally, how it registers physiologically in the body, and how it connects past wounds with present-day choices.
+
+## Further Reading
+
+- [Spiritual emergency](https://en.wikipedia.org/wiki/Spiritual_emergency) on Wikipedia
+- [Spiritual bypass](https://en.wikipedia.org/wiki/Spiritual_bypass) on Wikipedia

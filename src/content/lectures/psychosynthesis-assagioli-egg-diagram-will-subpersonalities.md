@@ -17,7 +17,7 @@ keywords:
   - personal vs transpersonal psychosynthesis
 credit: >-
   Based on lectures by Charlotte Kihl (Module 6: 02/09/2025, 09/09/2025,
-  23/09/2025), Eastwest Transpersonal Training School.
+  23/09/2025), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1e9url9gQWhQXnDwuvROhxKSFMdNg_FJP0ziiEdOArYc/edit
 ---
@@ -133,3 +133,8 @@ No. Subpersonalities sit mainly in the lower personal unconscious as protective 
 ### What are the main qualities of mature will in Psychosynthesis?
 
 Assagioli identified four dimensions of will: strong will (persistence and focus), good will (empathy and alignment with collective wellbeing), skillful will (wise, economical timing), and transpersonal will (action serving wider meaning beyond ego gain).
+
+## Further Reading
+
+- [Psychosynthesis](https://en.wikipedia.org/wiki/Psychosynthesis) on Wikipedia
+- [Roberto Assagioli](https://en.wikipedia.org/wiki/Roberto_Assagioli) on Wikipedia

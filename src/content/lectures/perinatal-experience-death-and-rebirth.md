@@ -17,7 +17,7 @@ keywords:
   - holding space
 credit: >-
   Based on a lecture by Dr. Ingo Benjamin Jahrsetz (Module 11: 17 November
-  2026), Eastwest Transpersonal Training School.
+  2026), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1LwJnmSja7O4kFbiFWhtBkgOC315koyBnn6NBiojlw2k/edit
 ---

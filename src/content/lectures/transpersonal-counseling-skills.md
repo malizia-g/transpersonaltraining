@@ -3,10 +3,8 @@ topic: Transpersonal Counseling Skills and the Counseling Process
 title: >-
   Transpersonal Counseling Skills: Deep Listening, Process Stages, and Ethical
   Presence
-seoTitle: Transpersonal Counseling Skills and the Counseling Process
-description: >-
-  Learn transpersonal counseling skills: deep listening, reflecting feelings,
-  childhood screening, somatic presence, ethical boundaries, and session stages.
+seoTitle: 'Counselling Skills: Transpersonal Counseling Process'
+description: 'Transpersonal counselling skills: deep listening, reflecting feelings, childhood screening, somatic presence, ethical boundaries and the stages of a session.'
 keywords:
   - transpersonal counseling skills
   - counseling process stages
@@ -16,7 +14,7 @@ keywords:
   - trauma screening
 credit: >-
   Based on lectures by Prof. Jure Biechonski and Lyudmila Skartsesku (Modules 1,
-  6 & 8: March 2024 – February 2026), Eastwest Transpersonal Training School.
+  6 & 8: March 2024 – February 2026), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1nzFgvl5EgRTbehxWUZSgal7EPdqbMnAxUbEzClLYN6Y/edit
 ---

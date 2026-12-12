@@ -1,3 +1,4 @@
+const ORG = require('../_data/org');
 // One page per teacher at /teachers/<id>/. The /teachers/ overview links to
 // these; the old WordPress bio URLs (/kati-wortelkamp/ …) 301 straight here
 // (src/.htaccess §2), so each name has its own indexable page again.
@@ -48,7 +49,7 @@ module.exports = {
       if (t.location) person.homeLocation = { '@type': 'Place', name: t.location };
       if (t.website) person.sameAs = [t.website];
       if (t.specializations && t.specializations.length) person.knowsAbout = t.specializations;
-      person.affiliation = { '@type': 'EducationalOrganization', name: 'Transpersonal Training', url: SITE };
+      person.affiliation = ORG.ref;
       return {
         '@context': 'https://schema.org',
         '@type': 'ProfilePage',

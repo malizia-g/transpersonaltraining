@@ -17,8 +17,8 @@ keywords:
   - states of consciousness therapy
 credit: >-
   Based on lectures by Bernadette Blin (Module 5: 29/04/2025; Module 7:
-  30/09/2025) and Gabriel Fernandez-Borsot, PhD (Module 7: 18/11/2025), Eastwest
-  Transpersonal Training School.
+  30/09/2025) and Gabriel Fernandez-Borsot, PhD (Module 7: 18/11/2025), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1Tzh8rA0rkiXKUm1pa45ZBkZbpVgwwHAxaWfBQjJA7DA/edit
 ---

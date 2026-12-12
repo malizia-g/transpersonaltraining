@@ -15,7 +15,7 @@ keywords:
   - breathwork integration
 credit: >-
   Based on lectures by Lyudmila Skartsesku (Module 11: 6 October, 13 October & 1
-  December 2026), Eastwest Transpersonal Training School.
+  December 2026), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1nJEQ3c6WPaxb-veW8PMnJCrBEZYB9WGAg82ch262DR0/edit
 ---

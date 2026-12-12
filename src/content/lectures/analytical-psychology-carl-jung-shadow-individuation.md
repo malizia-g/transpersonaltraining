@@ -15,8 +15,8 @@ keywords:
   - anima and animus
   - four functions of the mind
 credit: >-
-  Based on a lecture by Prof. Jure Biechonski (Module 1, 05/03/2024), Eastwest
-  Transpersonal Training School.
+  Based on a lecture by Prof. Jure Biechonski (Module 1, 05/03/2024), EastWest
+  Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1h93THYgFqRbGNNpvTGgC0EfZs8vGSweYftXBSr9XOnY/edit
 ---
@@ -103,3 +103,8 @@ Freud focused mainly on the personal unconscious shaped by repressed childhood d
 ### What is the goal of the individuation process?
 
 Individuation aims at wholeness rather than perfection. It brings together the social persona, the hidden shadow, and inner masculine and feminine polarities so a person lives authentically from their own centre rather than repeating inherited family scripts.
+
+## Further Reading
+
+- [Analytical psychology](https://en.wikipedia.org/wiki/Analytical_psychology) on Wikipedia
+- [Carl Jung](https://en.wikipedia.org/wiki/Carl_Jung) on Wikipedia

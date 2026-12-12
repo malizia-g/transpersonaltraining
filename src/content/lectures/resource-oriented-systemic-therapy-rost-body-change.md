@@ -17,7 +17,7 @@ keywords:
   - inner figures subpersonalities
 credit: >-
   Based on lectures by Lev Belogorodskii (Module 2: 02/05/2024, 07/05/2024,
-  16/05/2024, 21/05/2024), Eastwest Transpersonal Training School.
+  16/05/2024, 21/05/2024), EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1cfnJ0Yswr5_22oSJ9IxYLtECbwEDbfD02Awubbt9uJ8/edit
 ---
