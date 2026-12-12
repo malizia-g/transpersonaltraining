@@ -2,6 +2,7 @@
 title: "The Hero's Journey & Personal Transformation"
 description: "Joseph Campbell's monomyth as a map for human maturation. Why the structure of the hero's journey matters for transpersonal development."
 author: "Fabio Malizia"
+authorUrl: "https://transpersonal-training.com/board-members/#fabio-malizia"
 date: 2026-07-20
 image: subramanya-peacock-engraving.jpg
 imageAlt: "Hand-coloured 1782 engraving of the Hindu deity Subramanya, many-headed and many-armed, riding his peacock and holding a spear, flanked by two attendants"

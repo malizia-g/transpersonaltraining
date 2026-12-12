@@ -794,6 +794,8 @@ because the pages themselves are driven by Google Sheets at build time.
 <a id="task-67"></a>
 ### 67. Board members section — Fabio Malizia and Georgia Pownall
 
+**Done 12/12/2026:** `/board-members/` (School Leadership, footer link only) with Kati, Lyudmila, Georgia and Fabio; bylines on the what-is page now link to `#fabio-malizia` and `#georgia-pownall`.
+
 Fabio and Georgia sit on the school's board but appear on the site only among the students.
 They now sign `/what-is-transpersonal-psychology/` (Fabio as co-author and reviewer, Georgia
 as reviewer), so each needs a page that the byline and the `Person` JSON-LD can point to.

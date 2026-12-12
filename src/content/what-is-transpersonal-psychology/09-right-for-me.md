@@ -1,8 +1,8 @@
 ---
 heading: Is Transpersonal Therapy Right for Me?
 reviewedBy:
-  - { name: "Fabio Malizia" }
-  - { name: "Georgia Pownall" }
+  - { name: "Fabio Malizia", url: "/board-members/#fabio-malizia" }
+  - { name: "Georgia Pownall", url: "/board-members/#georgia-pownall" }
   - { name: "Kati Wortelkamp", url: "/teachers/kati-wortelkamp/" }
   - { name: "Lyudmila Skartsesku", url: "/teachers/lyudmila-skartsesku/" }
 ---

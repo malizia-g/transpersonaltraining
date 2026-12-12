@@ -226,7 +226,7 @@
       "datePublished": "{{ page.date | date('yyyy-MM-dd') }}",
       {%- endif %}
       {%- if author %}
-      "author": { "@type": "Person", "name": {{ author | dump | safe }} },
+      "author": { "@type": "Person", "name": {{ author | dump | safe }}{% if authorUrl %}, "url": {{ authorUrl | dump | safe }}{% endif %} },
       {%- endif %}
       "publisher": {{ org.ref | dump | safe }}
     }

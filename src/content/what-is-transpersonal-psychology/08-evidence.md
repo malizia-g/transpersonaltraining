@@ -5,7 +5,7 @@ quotes:
     by: International Journal of Transpersonal Studies, Aims & Scope
 reviewedBy:
   - { name: "Manal Al-Hammadi", url: "/teachers/manal-al-hammadi/" }
-  - { name: "Fabio Malizia" }
+  - { name: "Fabio Malizia", url: "/board-members/#fabio-malizia" }
 ---
 
 It is a fair question, and it deserves an honest answer.
