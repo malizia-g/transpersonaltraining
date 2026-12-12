@@ -1,8 +1,9 @@
 ---
 title: "Holotropic Breathwork Weekends"
+seoTitle: "Holotropic Breathwork: What It Is and Weekends in Europe"
 kicker: "Weekends in the Black Forest, Tuscany and beyond"
 subtitle: "A collective ritual, outside ordinary time. Open to everyone."
-description: "A Holotropic Breathwork weekend: breathing in pairs with music, mandala and sharing, in a protected house. Open to all, no experience needed. What to bring."
+description: "What Holotropic Breathwork is, how a session works and who it is for. Weekends in the Black Forest and across Europe, open to all, no experience needed."
 ---
 
 ## Seen from the inside

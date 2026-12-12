@@ -88,6 +88,17 @@ module.exports = function(eleventyConfig) {
 
   // Read a content MD file and return { html, data }
   // filename is relative to src/content/ (e.g. 'home/welcome.md')
+  // Give h2/h3 elements without an id a slug id from their text, so FAQ answers
+  // and other pages can link to a section (#who-it-is-for-and-who-it-is-not-for).
+  eleventyConfig.addFilter('headingIds', function(html) {
+    return String(html || '').replace(/<(h[23])>([\s\S]*?)<\/\1>/g, (m, tag, inner) => {
+      const text = inner.replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, ' ');
+      const id = text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      return id ? `<${tag} id="${id}">${inner}</${tag}>` : m;
+    });
+  });
+
   eleventyConfig.addFilter('pageContent', function(filename) {
     try {
       const contentPath = path.join(__dirname, 'src/content', filename);

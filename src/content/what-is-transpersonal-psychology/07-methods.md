@@ -10,7 +10,7 @@ quotes:
 
 The methods taught in our training include:
 
-- **Holotropic Breathwork** — faster, deeper breathing, evocative music and focused bodywork to access non-ordinary states, followed by mandala drawing and sharing. → [Strategy of Holotropic Breathwork sessions](/lectures/strategy-of-holotropic-breathwork-sessions/) · [Music and sound in Holotropic Breathwork](/lectures/music-in-holotropic-breathwork/)
+- **Holotropic Breathwork** — faster, deeper breathing, evocative music and focused bodywork to access non-ordinary states, followed by mandala drawing and sharing. → [What Holotropic Breathwork is, and our weekends](/holotropic-breathwork-weekends/) · [Strategy of Holotropic Breathwork sessions](/lectures/strategy-of-holotropic-breathwork-sessions/) · [Music and sound in Holotropic Breathwork](/lectures/music-in-holotropic-breathwork/)
 - **Gestalt therapy and chair work** — completing unfinished emotional situations through direct, present-moment contact. → [Gestalt therapy and chair work](/lectures/gestalt-chair-work/)
 - **Family constellations** — making visible the hidden loyalties and patterns that pass between generations. → [Family constellations in the group](/lectures/family-constellations/)
 - **Hypnotherapy, regression and inner child work** — tracing present symptoms to their emotional roots. → [Hypnotherapy and the inner child](/lectures/hypnotherapy-and-the-inner-child/) · [Regression therapy](/lectures/regression-therapy/)

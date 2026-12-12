@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /holotropic-breathwork-weekends/
 eleventyComputed:
-  title: "{{ ('breathwork-weekends/page.md' | pageContent).data.title }} — Transpersonal Training"
+  title: "{{ ('breathwork-weekends/page.md' | pageContent).data.seoTitle or ('breathwork-weekends/page.md' | pageContent).data.title }}"
   description: "{{ ('breathwork-weekends/page.md' | pageContent).data.description }}"
 ---
 {# The explanatory page every breathwork weekend links to. The text lives in
@@ -10,6 +10,19 @@ eleventyComputed:
    there); the dates, the facilitators and the count come from the Seminars
    sheet, so the page keeps itself current. #}
 {% set doc = 'breathwork-weekends/page.md' | pageContent %}
+{#- Informational sections (Dec 2026, SEO): src/content/holotropic-breathwork/.
+    00 is the definition shown above Fabio's text; the rest are collapsible
+    sections after it. Their FAQ also feeds the FAQPage JSON-LD in
+    holotropic-breathwork-weekends.11tydata.js. #}
+{% set info = 'holotropic-breathwork' | pageContentDir %}
+{%- macro quotes(list) -%}
+{%- for q in list %}
+<blockquote>
+	<p>&ldquo;{{ q.text }}&rdquo;</p>
+	<p><em>— {% if q.url %}<a href="{{ q.url | url }}">{{ q.by }}</a>{% else %}{{ q.by }}{% endif %}</em></p>
+</blockquote>
+{%- endfor %}
+{%- endmacro %}
 {% set w = scheduleEvents | weekendSummary %}
 {% set heroImage = '/assets/images/Techniques/technique-mandala-breathwork' %}
 {% set heroAlt = 'A mandala drawn after a Holotropic Breathwork session' %}
@@ -35,7 +48,48 @@ eleventyComputed:
     <div class="container mx-auto px-6">
         <div class="max-w-6xl mx-auto grid lg:grid-cols-[1fr_minmax(0,320px)] gap-10 lg:gap-14 items-start">
             <article class="min-w-0 detail-prose weekend-prose">
-                {{ doc.html | safe }}
+                {{ info[0].html | safe }}
+                {{ doc.html | headingIds | safe }}
+
+                <h2 id="more-about-holotropic-breathwork">More about Holotropic Breathwork</h2>
+                <div class="divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)] not-prose">
+                    {%- for s in info %}{% if not loop.first %}
+                    <details id="{{ s.filename.slice(3, -3) }}" class="group scroll-mt-24">
+                        <summary class="cursor-pointer list-none flex items-center justify-between gap-6 py-5">
+                            <h3 style="margin:0" class="font-serif text-xl md:text-2xl font-semibold text-[color:var(--c-heading)]">{{ s.data.heading }}</h3>
+                            <i data-lucide="plus" class="w-5 h-5 shrink-0 text-[color:var(--c-acc)] group-open:rotate-45 transition-transform"></i>
+                        </summary>
+                        <div class="pb-8">
+                            {{ s.html | safe }}
+                            {%- if s.data.quotes %}{{ quotes(s.data.quotes) }}{% endif %}
+                            {%- if s.data.faq %}
+                            <div class="divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
+                                {%- for item in s.data.faq %}
+                                <details class="group/q py-4">
+                                    <summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+                                        <h4 style="margin:0" class="font-serif text-lg font-semibold text-[color:var(--c-heading)]">{{ item.q }}</h4>
+                                        <i data-lucide="plus" class="w-4 h-4 mt-1 shrink-0 text-[color:var(--c-acc)] group-open/q:rotate-45 transition-transform"></i>
+                                    </summary>
+                                    <div class="mt-3">{{ item.a | markdown | safe }}</div>
+                                </details>
+                                {%- endfor %}
+                            </div>
+                            {%- endif %}
+                        </div>
+                    </details>
+                    {%- endif %}{% endfor %}
+                </div>
+                <script>
+                    // Open the section a link points to (#faq, #origins…), on load and on in-page clicks.
+                    (function () {
+                        function openFromHash() {
+                            var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+                            if (el && el.tagName === 'DETAILS' && !el.open) { el.open = true; el.scrollIntoView(); }
+                        }
+                        window.addEventListener('hashchange', openFromHash);
+                        openFromHash();
+                    })();
+                </script>
             </article>
 
             <aside class="lg:sticky lg:top-28 space-y-6">
