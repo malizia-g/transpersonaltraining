@@ -1,4 +1,4 @@
 ---
 ---
 
-Transpersonal psychology is a well-established, evidence-based field of research that views the human being as a whole — mind, body and soul. Central to this is the study of states of consciousness and experiences of meaning, which are often overlooked in conventional psychology. Transpersonal psychology bridges the gap between clinical science and contemplative wisdom, rather than pitting them against one another. It thus provides a foundation for therapeutic work that promotes both psychological healing and deeper human growth.
+**Transpersonal psychology** is the branch of psychology that studies the whole human being — mind, body and spirit — including the experiences in which our sense of self reaches beyond the individual ego: meditation, peak experiences, spiritual crises and non-ordinary states of consciousness. Rather than pitting clinical science against contemplative wisdom, it brings the two into dialogue, and offers a foundation for therapy that supports both psychological healing and deeper human growth.

@@ -1,13 +1,20 @@
 ---
 layout: base.njk
-title: "What is Transpersonal Psychology?"
-description: "Non-ordinary states of consciousness and soul as embodied psychology. Transpersonal psychotherapy: rigorous, evidence-based, and who it's for."
+title: "What is Transpersonal Psychology? Definition, History & Methods"
+description: "What is transpersonal psychology? A clear definition, its history and founders (Maslow, Grof, Jung), key methods, the evidence, and how to become a therapist."
+# Fill in once confirmed, e.g. { name: "Manal Al-Hammadi", url: "/teachers/manal-al-hammadi/" }.
+# Shown under the introduction and used in the Article structured data.
+pageAuthor:
+pageReviewer:
 ---
 
-{% set abstract = 'what-is-transpersonal-psychology/00-abstract.md' | pageContent %}
-{% set s1 = 'what-is-transpersonal-psychology/01-understanding-the-field.md' | pageContent %}
-{% set s2 = 'what-is-transpersonal-psychology/02-science-and-spirit.md' | pageContent %}
-{% set s3 = 'what-is-transpersonal-psychology/03-why-it-matters.md' | pageContent %}
+{#- Every section is a Markdown file in src/content/what-is-transpersonal-psychology/,
+    rendered in filename order. 00 is the introduction, 11 the FAQ (its questions
+    also feed the FAQPage JSON-LD in what-is-transpersonal-psychology.11tydata.js).
+    Links in the Markdown are written as site-root paths (/lectures/…); the replace
+    below adds the path prefix so they also work in the staging preview. #}
+{% set sections = 'what-is-transpersonal-psychology' | pageContentDir %}
+{% set prefix = '/' | url %}
 
 <header class="hero-clear relative h-[50vh] min-h-[400px] flex items-center justify-center text-[color:var(--c-on-dark-1)] bg-[color:var(--c-deep)] overflow-hidden">
 	<picture>
@@ -37,63 +44,65 @@ description: "Non-ordinary states of consciousness and soul as embodied psycholo
 		<div class="flex items-center gap-2 text-sm text-[color:var(--c-body-dim)]">
 			<a href="{{ '/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Home</a>
 			<i data-lucide="chevron-right" class="w-4 h-4"></i>
-			<span class="text-[color:var(--c-body-dim)]">Resources</span>
+			<a href="{{ '/resources/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Resources</a>
 			<i data-lucide="chevron-right" class="w-4 h-4"></i>
 			<span class="text-[color:var(--c-heading)] font-medium">What is Transpersonal Psychology</span>
 		</div>
 	</div>
 </div>
 
+{% for s in sections %}
+{%- set html = s.html | replace('href="/', 'href="' + prefix) %}
+{%- if loop.first %}
 <section class="py-12 bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
 	<div class="container mx-auto px-6">
 		<div class="max-w-3xl mx-auto text-center text-lg text-[color:var(--c-body-dim)] leading-relaxed">
-			{{ abstract.html | safe }}
+			{{ html | safe }}
+			{%- if pageAuthor %}
+			<p class="mt-6 text-sm">Written by <a href="{{ pageAuthor.url | url }}" class="text-[color:var(--c-link)] underline underline-offset-4">{{ pageAuthor.name }}</a>{% if pageReviewer %} · Reviewed by <a href="{{ pageReviewer.url | url }}" class="text-[color:var(--c-link)] underline underline-offset-4">{{ pageReviewer.name }}</a>{% endif %}</p>
+			{%- endif %}
 		</div>
 	</div>
 </section>
-
-<section class="py-16 bg-[color:var(--c-paper-hi)]">
+{%- else %}
+<section class="py-16 {{ 'bg-[color:var(--c-paper-hi)]' if loop.index is even else 'bg-[color:var(--c-paper)]' }}">
 	<div class="container mx-auto px-6">
 		<div class="max-w-4xl mx-auto">
-			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s1.data.heading }}</h2>
-			<div class="space-y-6 text-[color:var(--c-body)] leading-relaxed">
-				{{ s1.html | safe }}
-			</div>
-		</div>
-	</div>
-</section>
-
-<section class="py-16 bg-[color:var(--c-paper)]">
-	<div class="container mx-auto px-6">
-		<div class="max-w-4xl mx-auto">
-			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s2.data.heading }}</h2>
-			<div class="space-y-6 text-[color:var(--c-body)] leading-relaxed">
-				{{ s2.html | safe }}
+			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s.data.heading }}</h2>
+			<div class="detail-prose">
+				{{ html | safe }}
+				{%- if s.data.blockquote %}
 				<blockquote class="border-l-4 border-[color:var(--c-acc)] pl-6 italic text-[color:var(--c-heading)] p4-display text-xl">
-					{{ s2.data.blockquote }}
+					{{ s.data.blockquote }}
 				</blockquote>
-				<p class="text-sm text-[color:var(--c-body-dim)]">{{ s2.data.blockquote_source }}</p>
+				<p class="text-sm text-[color:var(--c-body-dim)]">{{ s.data.blockquote_source }}</p>
+				{%- endif %}
+				{%- if s.data.faq %}
+				<div class="divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
+					{%- for item in s.data.faq %}
+					<details class="group py-5">
+						<summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+							<h3 style="margin:0" class="text-lg font-serif font-bold text-[color:var(--c-heading)]">{{ item.q }}</h3>
+							<i data-lucide="plus" class="w-5 h-5 mt-1 shrink-0 text-[color:var(--c-acc)] group-open:rotate-45 transition-transform"></i>
+						</summary>
+						<p class="mt-3">{{ item.a }}</p>
+					</details>
+					{%- endfor %}
+				</div>
+				{%- endif %}
 			</div>
-		</div>
-	</div>
-</section>
-
-<section class="py-16 bg-[color:var(--c-paper-hi)]">
-	<div class="container mx-auto px-6">
-		<div class="max-w-4xl mx-auto">
-			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s3.data.heading }}</h2>
-			<div class="space-y-6 text-[color:var(--c-body)] leading-relaxed">
-				{{ s3.html | safe }}
-			</div>
-
+			{%- if loop.last %}
 			<div class="mt-10 flex flex-col sm:flex-row gap-4">
 				<a href="{{ '/training-overview/' | url }}" class="bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-heading)] px-6 py-3 font-medium tracking-wide transition-all text-center shadow-lg hover:shadow-xl">
 					Explore the Training Overview
 				</a>
-				<a href="{{ '/' | url }}" class="border border-[color:var(--c-deep-40)] hover:border-[color:var(--c-sec)] text-[color:var(--c-heading)] hover:text-[color:var(--c-sec)] px-6 py-3 font-medium tracking-wide transition-all text-center">
-					Back to Home
+				<a href="{{ '/sample-lesson/' | url }}" class="border border-[color:var(--c-deep-40)] hover:border-[color:var(--c-sec)] text-[color:var(--c-heading)] hover:text-[color:var(--c-sec)] px-6 py-3 font-medium tracking-wide transition-all text-center">
+					Watch a Free Sample Lesson
 				</a>
 			</div>
+			{%- endif %}
 		</div>
 	</div>
 </section>
+{%- endif %}
+{% endfor %}

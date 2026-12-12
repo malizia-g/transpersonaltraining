@@ -80,7 +80,7 @@ sheet.
 | `/training-overview/` | transpersonal training for therapists | self development, shadow work, spiritual crisis, **transpersonal psychology degree europe, eurotas accreditation** | `Transpersonal Training for Therapists and Self-Development` |
 | `/curriculum/` | transpersonal psychotherapy curriculum | counselling skills, psychotherapy skills, holotropic breathwork | `Transpersonal Psychotherapy Curriculum` |
 | `/teachers/` ⭐ | transpersonal psychotherapy teachers | **the teachers' own names** — 64% of all clicks | `Transpersonal Psychotherapy Teachers` |
-| `/what-is-transpersonal-psychology/` | what is transpersonal psychology | transpersonal psychotherapy, hero journey, non-ordinary states of consciousness, integrative therapy education | `What is Transpersonal Psychology?` |
+| `/what-is-transpersonal-psychology/` | transpersonal psychology / what is transpersonal psychology | define transpersonal psychology, transpersonal therapy, transcendental psychology, altered / non-ordinary states of consciousness, transpersonal psychology degree, transpersonal psychotherapy — hub page linking every lecture topic (Dec 2026 rewrite) | `What is Transpersonal Psychology? Definition, History & Methods` |
 | `/techniques/` | holotropic breathwork | breathwork certification, somatic healing, gestalt, breathwork for anxiety | `School Pillars — Holotropic Breathwork & Transpersonal Training` |
 | `/become-a-practice-client/` | low-cost counselling | supervised student therapy, discounted breathwork seminar | `Low-Cost Counselling & Breathwork with Supervised Students` — "free" was dropped from the keyword and title in 2026-10: private sessions carry a reduced fee, and only the volunteer-model option in class is free, so "free counselling" misled visitors |
 | `/schedule/` | breathwork seminars | holotropic breathwork intensives, residential training Europe | `Holotropic Breathwork Intensives & Seminars` |
@@ -159,8 +159,10 @@ Worth a page when there is capacity to write one — all low difficulty. The wor
 [TODO 53](TODO.md#task-53) (focus), [TODO 27](TODO.md#task-27) (Accreditation page) and
 [TODO 42](TODO.md#task-42) (the Hero's Journey title):
 
-- `transpersonal psychotherapy` — 320/mo, **difficulty 2**. Currently spread thin; consider making it
-  the explicit focus of `/what-is-transpersonal-psychology/`
+- `transpersonal psychotherapy` — 320/mo, **difficulty 2** in the original research. **Re-checked Dec 2026:
+  Semrush gives 40/mo (UK) and 20/mo (US), and GSC shows 2 impressions in 3 months** against 154 for
+  `transpersonal psychology`. Not worth a page of its own; it is covered inside
+  `/what-is-transpersonal-psychology/`, whose focus is `transpersonal psychology` (590/mo UK, 1,900/mo US).
 - `transpersonal psychology degree europe` (difficulty 5) and `eurotas accredited psychotherapy
   schools` — an **Accreditation page** would own both (Marketing plan Phase F)
 - `hero journey` — 3,600/mo, difficulty 19, the biggest volume in the research. Partly addressed
