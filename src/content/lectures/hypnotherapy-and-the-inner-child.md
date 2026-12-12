@@ -1,7 +1,7 @@
 ---
 topic: Hypnotherapy and the Inner Child
 title: 'Hypnotherapy and the Inner Child: Affect, Memory, and Clinical Presence'
-seoTitle: 'Hypnotherapy and the Inner Child: Clinical Approaches'
+seoTitle: 'Hypnotherapy and Inner Child Work: Clinical Approaches'
 description: >-
   Learn how hypnotherapy and inner child work trace adult symptoms to early
   emotional roots through affect bridging, trauma pacing, and human presence.

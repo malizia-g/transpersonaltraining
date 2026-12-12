@@ -133,3 +133,7 @@ No. Positive COEX systems group memories of nourishment, attuned touch, safety, 
 ### Why did Stanislav and Christina Grof develop Holotropic Breathwork?
 
 After global drug prohibitions halted legal LSD psychotherapy research in the early 1970s, participants at Esalen asked for a safe, non-pharmacological way to access healing non-ordinary states. Blending deep psychiatry with yogic breath traditions, Stan and Christina Grof created Holotropic Breathwork using accelerated breathing, evocative music, bodywork, and mandala drawing.
+
+## Further Reading
+
+- [Stanislav Grof](https://en.wikipedia.org/wiki/Stanislav_Grof) on Wikipedia

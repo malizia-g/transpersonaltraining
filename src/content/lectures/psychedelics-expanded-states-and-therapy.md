@@ -1,10 +1,8 @@
 ---
 topic: 'Psychedelics, Expanded States and Therapy'
 title: 'Psychedelics, Expanded States, and Therapy: From Harm Reduction to Integration'
-seoTitle: 'Psychedelics, Expanded States and Therapy: Safety Guide'
-description: >-
-  Explore psychedelic-assisted therapy, harm reduction, set and setting,
-  integration, and distinguishing spiritual emergency from psychosis safely.
+seoTitle: 'Psychedelic Integration, Harm Reduction and Therapy'
+description: 'Psychedelic integration and psychedelic-assisted therapy: harm reduction, set and setting, integration, and telling spiritual emergency from psychosis.'
 keywords:
   - psychedelics expanded states and therapy
   - psychedelic harm reduction
@@ -133,3 +131,7 @@ Expanded states temporarily heighten neural plasticity and challenge long-standi
 ### How do clinicians tell a spiritual emergency apart from a psychotic episode?
 
 In a spiritual emergency, a distressed person can still make coherent human contact, slow their breathing with guidance, recognize reality boundaries, and relate visions to personal life themes. A psychotic episode involves sustained inability to test reality, disorganized speech, literal grandiosity, failure of basic daily self-care, or safety risks requiring urgent psychiatric care.
+
+## Further Reading
+
+- [Psychedelic therapy](https://en.wikipedia.org/wiki/Psychedelic_therapy) on Wikipedia

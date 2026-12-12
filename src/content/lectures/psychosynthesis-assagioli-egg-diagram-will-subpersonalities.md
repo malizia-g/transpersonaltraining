@@ -133,3 +133,8 @@ No. Subpersonalities sit mainly in the lower personal unconscious as protective 
 ### What are the main qualities of mature will in Psychosynthesis?
 
 Assagioli identified four dimensions of will: strong will (persistence and focus), good will (empathy and alignment with collective wellbeing), skillful will (wise, economical timing), and transpersonal will (action serving wider meaning beyond ego gain).
+
+## Further Reading
+
+- [Psychosynthesis](https://en.wikipedia.org/wiki/Psychosynthesis) on Wikipedia
+- [Roberto Assagioli](https://en.wikipedia.org/wiki/Roberto_Assagioli) on Wikipedia

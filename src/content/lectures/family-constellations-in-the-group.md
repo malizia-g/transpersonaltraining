@@ -3,10 +3,8 @@ topic: Family Constellations in the Group
 title: >-
   Family Constellations in the Group: Orders of Love, the Knowing Field, and
   Systemic Healing
-seoTitle: 'Family Constellations: Orders of Love & Systemic Healing'
-description: >-
-  Explore Family Constellations in group therapy: the Orders of Love, knowing
-  field, representative perception, healing sentences, and trauma integration.
+seoTitle: 'Family Constellation Therapy: Orders of Love & Healing'
+description: 'Family constellation therapy in the group: the Orders of Love, the knowing field, representative perception, healing sentences and trauma integration.'
 keywords:
   - Family Constellations
   - Orders of Love
