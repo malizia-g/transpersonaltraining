@@ -1,0 +1,71 @@
+---
+layout: base.njk
+title: "School Leadership & Board Members | EastWest"
+description: "Who leads EastWest Transpersonal Training: the two Heads of School, Kati Wortelkamp and Lyudmila Skartsesku, and the team running enrolment and digital learning."
+---
+
+{#- Not in the main menu: linked from the footer and from author bylines.
+    People and roles come from src/_data/board.js. #}
+
+<header class="hero-clear relative h-[40vh] min-h-[340px] flex items-center justify-center overflow-hidden bg-[color:var(--c-deep)]">
+    <div class="absolute inset-0 z-0">
+        <picture>
+            <source srcset="{{ '/assets/images/Headers/hero-collaborations-terrace-autumn.webp' | url }}" type="image/webp">
+            <img src="{{ '/assets/images/Headers/hero-collaborations-terrace-autumn.jpg' | url }}" alt="Autumn light through the trees above the terrace at the Black Forest seminar house" class="w-full h-full object-cover object-center">
+        </picture>
+        <div class="absolute inset-0 hero-clear-scrim"></div>
+    </div>
+    <div class="relative z-10 container mx-auto px-6 text-center pt-20">
+        <p class="p4-kicker text-[color:var(--c-acc)] mb-6 flex items-center justify-center gap-4">
+            <span class="p4-hairline"></span>
+            The school
+            <span class="p4-hairline"></span>
+        </p>
+        <h1 class="p4-display text-4xl md:text-6xl font-medium text-[color:var(--c-paper-hi)] mb-6 leading-tight drop-shadow-md">
+            School Leadership
+        </h1>
+        <p class="text-xl md:text-2xl text-[color:var(--c-on-dark-2)] max-w-3xl mx-auto font-light leading-relaxed">
+            The people who lead EastWest Transpersonal Training
+        </p>
+    </div>
+</header>
+
+<div class="bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
+    <div class="container mx-auto px-6 py-4">
+        <div class="flex items-center gap-2 text-sm text-[color:var(--c-body-dim)]">
+            <a href="{{ '/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Home</a>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            <span class="text-[color:var(--c-heading)] font-medium">School Leadership</span>
+        </div>
+    </div>
+</div>
+
+<section class="py-16 bg-[color:var(--c-paper-hi)]">
+    <div class="container mx-auto px-6 max-w-4xl">
+        <p class="text-lg text-[color:var(--c-body)] leading-relaxed mb-12">
+            The school is led by two Heads of School, one for the Western and one for the Eastern region, who decide together on curriculum, faculty, safety and the Holotropic pathway. Day-to-day work is shared with the team below and with our <a href="{{ '/teachers/' | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">teachers</a>.
+        </p>
+
+        <div class="grid gap-8 md:grid-cols-2">
+            {% for p in board %}
+            <article id="{{ p.id }}" class="scroll-mt-24 bg-[color:var(--c-paper-card)] border border-[color:var(--c-line)] shadow-sm flex flex-col">
+                <img src="{{ p.image | url }}" alt="{{ p.name }}" loading="lazy" class="w-full h-72 object-cover object-top">
+                <div class="p-6 flex flex-col flex-grow">
+                    <h2 class="p4-display text-2xl font-medium text-[color:var(--c-heading)]">{{ p.name }}</h2>
+                    <p class="text-sm font-semibold uppercase tracking-wide text-[color:var(--c-sec)] mt-1 mb-4">{{ p.title }}</p>
+                    <p class="text-[color:var(--c-body)] leading-relaxed flex-grow">{{ p.summary }}</p>
+                    {% if p.teacherUrl %}
+                    <a href="{{ p.teacherUrl | url }}" class="mt-4 inline-flex items-center gap-2 text-[color:var(--c-sec)] hover:text-[color:var(--c-sec-dark)] font-medium text-sm">
+                        <i data-lucide="user" class="w-4 h-4"></i>Teacher profile of {{ p.name.split(' ')[0] }}
+                    </a>
+                    {% elif p.studentUrl %}
+                    <a href="{{ p.studentUrl | url }}" class="mt-4 inline-flex items-center gap-2 text-[color:var(--c-sec)] hover:text-[color:var(--c-sec-dark)] font-medium text-sm">
+                        <i data-lucide="user" class="w-4 h-4"></i>Student profile of {{ p.name.split(' ')[0] }}
+                    </a>
+                    {% endif %}
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
