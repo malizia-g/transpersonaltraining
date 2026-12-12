@@ -791,6 +791,18 @@ because the pages themselves are driven by Google Sheets at build time.
 
 - [ ] `npx update-browserslist-db@latest`
 
+<a id="task-67"></a>
+### 67. Board members section — Fabio Malizia and Georgia Pownall
+
+Fabio and Georgia sit on the school's board but appear on the site only among the students.
+They now sign `/what-is-transpersonal-psychology/` (Fabio as co-author and reviewer, Georgia
+as reviewer), so each needs a page that the byline and the `Person` JSON-LD can point to.
+
+- [ ] Decide the shape: a "Board" block on `/teachers/` (or its own page), with one page per member like `/teachers/<id>/`
+- [ ] Short bio and photo for Fabio Malizia and Georgia Pownall
+- [ ] Remove them from the students list once they have their own entries
+- [ ] Add their `url` to `pageAuthors` / `pageReviewers` in [src/what-is-transpersonal-psychology.html](../src/what-is-transpersonal-psychology.html) and to `reviewedBy` in `src/content/what-is-transpersonal-psychology/08-evidence.md` and `09-right-for-me.md`
+
 <a id="task-65"></a>
 ### 65. Remove the 2027 announcement popup — **January 2027**
 
