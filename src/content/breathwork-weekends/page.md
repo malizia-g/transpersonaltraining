@@ -12,7 +12,7 @@ description: "What Holotropic Breathwork is, how a session works and who it is f
 >
 > The magic of these weekends is the relationship that grows between the people in the group. Over several weekends it becomes a bond that does not break. You end up loving each other, with a sense of friendship and brotherhood that we often cannot find even in the families we come from. In short, you feel at home, and you find a home inside your own body.
 >
-> — *Fabio Malizia, student of the training*
+> — *[Fabio Malizia](/board-members/#fabio-malizia), student of the training*
 
 ## What happens on a weekend
 
