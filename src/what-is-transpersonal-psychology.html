@@ -2,10 +2,18 @@
 layout: base.njk
 title: "What is Transpersonal Psychology? Definition, History & Methods"
 description: "What is transpersonal psychology? A clear definition, its history and founders (Maslow, Grof, Jung), key methods, the evidence, and how to become a therapist."
-# Fill in once confirmed, e.g. { name: "Manal Al-Hammadi", url: "/teachers/manal-al-hammadi/" }.
-# Shown under the introduction and used in the Article structured data.
-pageAuthor:
-pageReviewer:
+# Shown under the introduction and used in the structured data (Article.author,
+# WebPage.reviewedBy). `url` is optional: Fabio and Georgia get one once the
+# board members section exists. A section can name its own reviewers with
+# `reviewedBy` in its Markdown front matter (see 08-evidence.md).
+pageAuthors:
+  - { name: "Manal Al-Hammadi", url: "/teachers/manal-al-hammadi/" }
+  - { name: "Fabio Malizia" }
+pageReviewers:
+  - { name: "Kati Wortelkamp", url: "/teachers/kati-wortelkamp/" }
+  - { name: "Lyudmila Skartsesku", url: "/teachers/lyudmila-skartsesku/" }
+  - { name: "Georgia Pownall" }
+  - { name: "Fabio Malizia" }
 ---
 
 {#- Every section is a Markdown file in src/content/what-is-transpersonal-psychology/,
@@ -13,6 +21,12 @@ pageReviewer:
     also feed the FAQPage JSON-LD in what-is-transpersonal-psychology.11tydata.js).
     Links in the Markdown are written as site-root paths (/lectures/…); the
     path prefix is added by lib/prefix-markdown-links.js, so nothing to do here. #}
+{%- macro people(list) -%}
+{%- for p in list -%}
+{%- if not loop.first %}{% if loop.last %} and {% else %}, {% endif %}{% endif -%}
+{%- if p.url %}<a href="{{ p.url | url }}" class="text-[color:var(--c-link)] underline underline-offset-4">{{ p.name }}</a>{% else %}{{ p.name }}{% endif -%}
+{%- endfor -%}
+{%- endmacro %}
 {% set sections = 'what-is-transpersonal-psychology' | pageContentDir %}
 
 <header class="hero-clear relative h-[50vh] min-h-[400px] flex items-center justify-center text-[color:var(--c-on-dark-1)] bg-[color:var(--c-deep)] overflow-hidden">
@@ -57,8 +71,8 @@ pageReviewer:
 	<div class="container mx-auto px-6">
 		<div class="max-w-3xl mx-auto text-center text-lg text-[color:var(--c-body-dim)] leading-relaxed">
 			{{ html | safe }}
-			{%- if pageAuthor %}
-			<p class="mt-6 text-sm">Written by <a href="{{ pageAuthor.url | url }}" class="text-[color:var(--c-link)] underline underline-offset-4">{{ pageAuthor.name }}</a>{% if pageReviewer %} · Reviewed by <a href="{{ pageReviewer.url | url }}" class="text-[color:var(--c-link)] underline underline-offset-4">{{ pageReviewer.name }}</a>{% endif %}</p>
+			{%- if pageAuthors %}
+			<p class="mt-6 text-sm">Written by {{ people(pageAuthors) }}{% if pageReviewers %} · Reviewed by {{ people(pageReviewers) }}{% endif %}</p>
 			{%- endif %}
 		</div>
 	</div>
@@ -75,6 +89,9 @@ pageReviewer:
 					{{ s.data.blockquote }}
 				</blockquote>
 				<p class="text-sm text-[color:var(--c-body-dim)]">{{ s.data.blockquote_source }}</p>
+				{%- endif %}
+				{%- if s.data.reviewedBy %}
+				<p class="text-sm text-[color:var(--c-body-dim)]">This section was reviewed by {{ people(s.data.reviewedBy) }}.</p>
 				{%- endif %}
 				{%- if s.data.faq %}
 				<div class="divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">

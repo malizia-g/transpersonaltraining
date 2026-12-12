@@ -9,6 +9,10 @@ const matter = require('gray-matter');
 const SITE = 'https://transpersonal-training.com';
 const URL = `${SITE}/what-is-transpersonal-psychology/`;
 
+function person(p) {
+  return { '@type': 'Person', name: p.name, ...(p.url ? { url: `${SITE}${p.url}` } : {}) };
+}
+
 function faq() {
   try {
     const raw = fs.readFileSync(path.join(__dirname, 'content/what-is-transpersonal-psychology/11-faq.md'), 'utf-8');
@@ -42,17 +46,20 @@ module.exports = {
           { '@type': 'Thing', name: 'Holotropic Breathwork', sameAs: 'https://en.wikipedia.org/wiki/Holotropic_Breathwork' },
         ],
         publisher,
-        // Author and reviewer are set in the page front matter once the faculty
-        // member who signs the page is confirmed. Until then, the school is the author.
-        author: data.pageAuthor
-          ? { '@type': 'Person', name: data.pageAuthor.name, ...(data.pageAuthor.url ? { url: `${SITE}${data.pageAuthor.url}` } : {}) }
-          : publisher,
+        // Authors come from the page front matter; without them the school is the author.
+        author: (data.pageAuthors && data.pageAuthors.length) ? data.pageAuthors.map(person) : publisher,
       };
-      if (data.pageReviewer) {
-        article.reviewedBy = { '@type': 'Person', name: data.pageReviewer.name, ...(data.pageReviewer.url ? { url: `${SITE}${data.pageReviewer.url}` } : {}) };
-      }
+      // reviewedBy is a WebPage property in schema.org, not an Article one.
+      const webPage = {
+        '@type': 'WebPage',
+        '@id': URL,
+        url: URL,
+        name: data.title,
+        mainEntity: { '@id': `${URL}#article` },
+        ...((data.pageReviewers && data.pageReviewers.length) ? { reviewedBy: data.pageReviewers.map(person) } : {}),
+      };
       const items = faq();
-      const graph = [article];
+      const graph = [webPage, article];
       if (items.length) {
         graph.push({
           '@type': 'FAQPage',
