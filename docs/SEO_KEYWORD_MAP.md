@@ -76,7 +76,7 @@ sheet.
 
 | Page | Primary keyword | Secondary | Front-matter title — **as live, verified 2026-08-31** |
 |---|---|---|---|
-| `/` | transpersonal psychotherapy training | transpersonal psychology training, counselling courses online, hero journey | `Transpersonal Psychotherapy & Holotropic Breathwork Training \| EUROTAS Accredited` ⚠️ 81 chars, truncated in results |
+| `/` | transpersonal psychology training | transpersonal psychotherapy training, brand (EastWest Transpersonal Training) | `Transpersonal Psychology Training in Europe \| EastWest` (54 chars, Dec 2026; brand shown as site name via WebSite JSON-LD). Holotropic Breathing/Breathwork belongs to its own page, not the home title |
 | `/training-overview/` | transpersonal training for therapists | self development, shadow work, spiritual crisis, **transpersonal psychology degree europe, eurotas accreditation** | `Transpersonal Training for Therapists and Self-Development` |
 | `/curriculum/` | transpersonal psychotherapy curriculum | counselling skills, psychotherapy skills, holotropic breathwork | `Transpersonal Psychotherapy Curriculum` |
 | `/teachers/` ⭐ | transpersonal psychotherapy teachers | **the teachers' own names** — 64% of all clicks | `Transpersonal Psychotherapy Teachers` |
