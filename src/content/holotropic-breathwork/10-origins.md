@@ -10,6 +10,6 @@ Stanislav Grof, a Czech psychiatrist, spent the 1950s and 1960s researching non-
 
 Breathing to change consciousness is far older than the method: pranayama in yoga, shamanic drumming and chanting, and rhythmic breathing in many spiritual traditions all use it. What the Grofs added was a clinical map of what can emerge, and a structured, non-directive setting to hold it.
 
-Today the Grofs' own organisation, Grof Transpersonal Training, certifies Holotropic Breathwork facilitators. Several of our teachers are certified practitioners.
+Today the Grofs' own organisation, Grof Transpersonal Training, certifies Holotropic Breathwork facilitators. Among our teachers, [Kati Wortelkamp](/teachers/kati-wortelkamp/), [Lyudmila Skartsesku](/teachers/lyudmila-skartsesku/), [Manal Al-Hammadi](/teachers/manal-al-hammadi/), [Lilian Gscheidel](/teachers/lilian-gscheidel/) and [Stefan Dressler](/teachers/stefan-dressler/) are certified Holotropic Breathwork practitioners.
 
 → [Stanislav Grof's map of the psyche](/lectures/stanislav-grof-s-map-of-the-psyche/) · [Holotropic states of consciousness and their healing potential](/lectures/holotropic-states-of-consciousness/)
