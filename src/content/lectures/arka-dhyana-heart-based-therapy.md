@@ -24,7 +24,7 @@ source: >-
 ---
 Modern education and psychology spend decades sharpening the analytical intellect while neglecting one of the body's oldest perceptual centres: the heart. Beginners who try meditation are often told to observe their thoughts or force the mind into stillness, an effort that frequently leaves them restless or convinced they cannot meditate. Heart-based practice offers another doorway. By guiding attention downward across the fifteen centimetres separating the forehead from the upper chest, practitioners step out of mental noise and enter a measurable physiological state known as heart consciousness.
 
-Within transpersonal psychotherapy, **Arka Dhyana** (Intuitive Meditation) serves as both a contemplative discipline and a clinical methodology. Developed by the Indian yogi and philosopher Srinivas Arka, this heart-centred approach treats the thinking mind as a narrow, late-arriving slice of awareness. For clinicians accompanying clients through trauma, grief, or non-ordinary states, returning to the heart turns therapy from a purely cognitive exchange into a regulated, relational field of embodied listening.
+Within [transpersonal psychotherapy](/lectures/foundations-of-transpersonal-psychotherapy/), **Arka Dhyana** (Intuitive Meditation) serves as both a contemplative discipline and a clinical methodology. Developed by the Indian yogi and philosopher Srinivas Arka, this heart-centred approach treats the thinking mind as a narrow, late-arriving slice of awareness. For clinicians accompanying clients through trauma, grief, or non-ordinary states, returning to the heart turns therapy from a purely cognitive exchange into a regulated, relational field of embodied listening.
 
 ## 1\. What Is Arka Dhyana (Intuitive Meditation)?
 
@@ -139,7 +139,7 @@ In yogic physiology, lateral channels *Ida* (lunar, receptive) and *Pingala* (so
 
 ### Supporting Spontaneous Awakenings Safely
 
-Intense breathwork, shock, or even medical anaesthetics can trigger **spontaneous Kundalini awakenings** marked by sudden heat, involuntary movements (*kriyas*), or rapid perceptual shifts. Without informed support, this upheaval becomes what Stanislav and Christina Grof termed a **spiritual emergency**, easily misdiagnosed as psychosis. Body-based grounding, including craniosacral listening and physical touch orientation, anchors the person back into somatic stability.
+Intense [breathwork](/holotropic-breathwork-weekends/), shock, or even medical anaesthetics can trigger **spontaneous Kundalini awakenings** marked by sudden heat, involuntary movements (*kriyas*), or rapid perceptual shifts. Without informed support, this upheaval becomes what Stanislav and Christina [Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) termed a **[spiritual emergency](/lectures/spiritual-emergency/)**, easily misdiagnosed as psychosis. Body-based grounding, including craniosacral listening and physical touch orientation, anchors the person back into somatic stability.
 
 ### Spiritual Maturation as a Spiral
 

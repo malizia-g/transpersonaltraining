@@ -19,7 +19,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1nJEQ3c6WPaxb-veW8PMnJCrBEZYB9WGAg82ch262DR0/edit
 ---
-Stepping from theory into live facilitation changes how every psychological concept feels. Holding space for expanded states sounds simple on paper: trust the breath, stay present, and avoid interfering. Inside an active Holotropic Breathwork room or a transpersonal regression session, however, practitioners quickly face grey zones no textbook settles in advance. One breather feels an invisible constriction around the throat, another starts to undress mid-session, or a therapy client insists on leaving feeling confused rather than resolved.
+Stepping from theory into live facilitation changes how every psychological concept feels. Holding space for expanded states sounds simple on paper: trust the breath, stay present, and avoid interfering. Inside an active [Holotropic Breathwork](/holotropic-breathwork-weekends/) room or a transpersonal regression session, however, practitioners quickly face grey zones no textbook settles in advance. One breather feels an invisible constriction around the throat, another starts to undress mid-session, or a therapy client insists on leaving feeling confused rather than resolved.
 
 Clinical supervision prepares practitioners for these thresholds, pairing structured method with embodied ethical restraint. Across bodywork protocols, boundary dilemmas, countertransference traps, emotional diagnostics, and state checks, one rule anchors the work: the practitioner supports the client's inner healer without acting as rescuer or aggressor.
 
@@ -29,7 +29,7 @@ When intense somatic tension surfaces during non-ordinary states, untrained help
 
 ### Introjected Trauma and Working with the Throat
 
-During deep breathwork, participants often encounter psycho-spiritual death (ego death) and perinatal constriction linked to Stanislav Grof's second matrix, where the organism feels trapped or helpless. Psycho-spiritual death is rarely a one-time event; it can recur across sessions as deeper layers loosen.
+During deep breathwork, participants often encounter psycho-spiritual death (ego death) and perinatal constriction linked to [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/)'s second matrix, where the organism feels trapped or helpless. Psycho-spiritual death is rarely a one-time event; it can recur across sessions as deeper layers loosen.
 
 A common somatic expression appears as tightness or suffocation in the throat and chest. When early trauma occurs externally, the unconscious absorbs it and begins reproducing the event internally, a dynamic called **introjected trauma**. In that moment, the participant lives two temporal layers at once, playing both victim and aggressor against their own body.
 
@@ -80,7 +80,7 @@ When facilitators act out unresolved issues, sessions can create **facilitator-i
 
 ## Session Pacing, Emotion Mapping, and Structured Therapy
 
-Alongside group breathwork, practitioners frequently guide individual counselling, hypnotherapy, and parts work, connecting spontaneous states with structured clinical pacing.
+Alongside group breathwork, practitioners frequently guide individual counselling, [hypnotherapy](/lectures/hypnotherapy-and-the-inner-child/), and parts work, connecting spontaneous states with structured clinical pacing.
 
 ### The Seven-Stage Session Management Arc
 

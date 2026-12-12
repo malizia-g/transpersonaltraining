@@ -23,7 +23,7 @@ source: >-
 ---
 Listen closely to people caught in painful conflict, whether inside a marriage, a workplace, or a psychiatric clinic, and one pattern surfaces consistently: everyone involved feels like the victim. Each side points to the cruelty or blindness of the other, convinced of its own innocence.
 
-Viewing psychopathology from a transpersonal point of view exposes this stalemate as more than poor communication. Beneath everyday relational distress, borderline splitting, narcissistic shame, and severe clinical aggression lies a foundational psychodynamic pattern: the **perpetrator-victim structure**. Built in childhood to survive separation and relational trauma, this internal architecture shapes perception until heart-centred awareness dissolves it.
+Viewing psychopathology from a transpersonal point of view exposes this stalemate as more than poor communication. Beneath everyday relational distress, borderline splitting, narcissistic shame, and severe clinical aggression lies a foundational psychodynamic pattern: the **perpetrator-victim structure**. Built in childhood to survive separation and [relational trauma](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/), this internal architecture shapes perception until heart-centred awareness dissolves it.
 
 ## 1\. Developmental Separation and Early Trauma
 
@@ -47,7 +47,7 @@ Conventional psychology often calls this defensive shell the "false self". A sha
 
 Children assemble this drama for three reasons: to **feel safe and regain control**, to **compensate for missed love and broken trust in life**, and to **confirm identity**. Every central drama organises itself around two opposing poles and two internal roles:
 
-The inner critic grows harsher in direct proportion to early trauma and missing warmth. In calm moments, it operates as a background "storyteller", spinning repetitive thoughts from morning until night that sever awareness from body and heart. Under stress, it turns abusive, speaking in absolutes (*"you are stupid"*, *"you will never get there"*, *"no one will love you"*). Many people also push their own body into the "little me" role, letting the critic judge their weight, shape, or appearance.
+The [inner critic](/lectures/psychosynthesis/) grows harsher in direct proportion to early trauma and missing warmth. In calm moments, it operates as a background "storyteller", spinning repetitive thoughts from morning until night that sever awareness from body and heart. Under stress, it turns abusive, speaking in absolutes (*"you are stupid"*, *"you will never get there"*, *"no one will love you"*). Many people also push their own body into the "little me" role, letting the critic judge their weight, shape, or appearance.
 
 > "The inner critic is always telling lies. The inner critic is always exaggerating, is always abstract... And the point is we believe the inner critic, but it's a lie."
 >

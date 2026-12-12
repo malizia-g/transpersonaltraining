@@ -23,7 +23,7 @@ source: >-
 ---
 Most people spend their lives chasing happiness as if it were an external destination just out of reach. Yet moments of quiet, unmistakable joy, when life feels deeply trustworthy and alive, tend to arrive rarely and depart quickly. Across contemplative lineages and depth psychotherapy alike, a striking diagnosis appears: ordinary waking life is largely lived inside a dream of happiness, and genuine vitality only begins when we wake up from it.
 
-In transpersonal psychology, waking up is rarely a purely intellectual insight. It frequently passes through the **perinatal experience of death and rebirth**, a turbulent threshold where biological birth memory, existential mortality, and ego dissolution converge. Understanding how this threshold operates clarifies why endless self-improvement often stalls, what happens when protective ego structures collapse, and how practitioners can hold space safely through intense psychological constriction.
+In [transpersonal psychology](/what-is-transpersonal-psychology/), waking up is rarely a purely intellectual insight. It frequently passes through the **perinatal experience of death and rebirth**, a turbulent threshold where biological birth memory, existential mortality, and ego dissolution converge. Understanding how this threshold operates clarifies why endless self-improvement often stalls, what happens when protective ego structures collapse, and how practitioners can hold space safely through intense psychological constriction.
 
 ## Why the "Dream of Happiness" Keeps Failing
 
@@ -47,7 +47,7 @@ Once a person stops demanding that partner, family, or status deliver endless bl
 
 ## The Perinatal Domain: Biological Memory Meets Symbolic Rebirth
 
-Psychiatrist Stanislav Grof mapped how non-ordinary states of awareness, accessed through Holotropic Breathwork or psychedelic therapy, reliably open a layer of the psyche situated between personal biography and the wider transpersonal field. He termed this the **perinatal domain**, structured around four Basic Perinatal Matrices (BPM I to IV) corresponding to pregnancy, the onset of labour, passage through the birth canal, and delivery.
+Psychiatrist [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) mapped how non-ordinary states of awareness, accessed through [Holotropic Breathwork](/holotropic-breathwork-weekends/) or psychedelic therapy, reliably open a layer of the psyche situated between personal biography and the wider transpersonal field. He termed this the **perinatal domain**, structured around four Basic Perinatal Matrices (BPM I to IV) corresponding to pregnancy, the onset of labour, passage through the birth canal, and delivery.
 
 Crucially, perinatal states are not mere mechanical replays of obstetrical events. While somatic memory from gestation and birth supplies the energetic blueprint, these experiences unfold inside the psyche's self-healing intelligence. Each matrix carries distinct emotional themes, illusions, and existential tests.
 

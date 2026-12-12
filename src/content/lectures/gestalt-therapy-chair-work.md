@@ -78,7 +78,7 @@ Following Arnold Beisser's paradoxical theory of change, summarized simply in Ge
 Chair work handles two broad territories effectively:
 
 - **External relationships:** A living or deceased parent, partner, ex-spouse, friend, or employer with whom communication remains tangled or unspoken.
-- **Internal parts and somatic symptoms:** An inner child, a terrified protector, a harsh critic, an attitude such as chronic contempt, or even a physical symptom or organ (drawing from body-part constellation work, where a tight diaphragm or persistent pain often behaves with surprising, wordless urgency once given a seat).
+- **Internal parts and somatic symptoms:** An [inner child](/lectures/hypnotherapy-and-the-inner-child/), a terrified protector, a harsh critic, an attitude such as chronic contempt, or even a physical symptom or organ (drawing from body-part constellation work, where a tight diaphragm or persistent pain often behaves with surprising, wordless urgency once given a seat).
 
 One structural discipline keeps sessions clean: **always keep the "I" sitting in one chair speaking directly to one person or one part in the other chair.** Having two isolated inner parts debate each other removes the grounded self from the room and quickly tangles into endless stalemate. Likewise, mixing two unrelated topics or people onto one chair muddies the emotional current.
 
@@ -114,7 +114,7 @@ Practitioners stay far sharper around **contempt**. Unlike sadness, fear, anger,
 
 ## Why Breakthroughs Fade and How Change Lasts
 
-Anyone who works deeply with experiential methods eventually confronts a humbling puzzle: a client can undergo a volcanic emotional breakthrough on the chair or breathwork mat, radiate freedom afterward, and walk back in three months later wearing the exact same rigid armour.
+Anyone who works deeply with experiential methods eventually confronts a humbling puzzle: a client can undergo a volcanic emotional breakthrough on the chair or [breathwork](/holotropic-breathwork-weekends/) mat, radiate freedom afterward, and walk back in three months later wearing the exact same rigid armour.
 
 Insight alone cannot rewrite a life without free will and steady real-world support. Returning straight into a rigid, loveless relationship or fearful family role tempts people to quietly undo their own progress so nothing familiar has to be risked. Conversely, trying to trap a moving experience inside a rigid ten-step spreadsheet reduces living change into mechanical self-improvement.
 

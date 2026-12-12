@@ -57,7 +57,7 @@ When a person tries to suppress anger entirely, one of two things happens: it ei
 
 Beneath personal memories lies what Jung called the **collective unconscious**: a shared ocean in which every individual consciousness floats. Evidence appears across cultures that had no historical contact with one another. Shamanic drums beat across Siberia, the Americas, and Africa; pyramids rise in Egypt, Mexico, Peru, Indonesia, India, and China; death masks and prayer beads repeat remarkably similar forms. Even language carries traces of this layer: almost every language on earth includes the letter *m* in its word for mother.
 
-The inhabitants of this deeper stratum are **archetypes**. Jung described archetypes as inherited forms without fixed content, representing latent capacities for perception and action. When an archetype activates, it shapes stories, dreams, and impulses across whole civilisations.
+The inhabitants of this deeper stratum are **[archetypes](/lectures/archetypes/)**. Jung described archetypes as inherited forms without fixed content, representing latent capacities for perception and action. When an archetype activates, it shapes stories, dreams, and impulses across whole civilisations.
 
 ### Key Archetypes in Analytical Psychology
 
@@ -82,7 +82,7 @@ Opposites power existence: electricity requires positive and negative poles, spe
 
 Jung recorded his own confrontation with the unconscious in *The Red Book*, filling handwritten pages with visionary dialogues and vivid mandalas before locking the manuscript away for decades. His work also reaches across generations: just as the Iroquois perspective asks each generation to consider seven generations back and seven forward, and the Russian word for family (*semya*) literally evokes "seven me," individuation asks a person to cut the emotional umbilical cord so inherited patterns are not passed blindly to children.
 
-Late in life, asked at a British conference what he thought of the Jungian Society, Jung replied dryly: *"Thank God I am not a Jungian."* Analytical psychology was never meant to be a rigid church. It remains an open, experiential invitation into the depths of the psyche, laying the symbolic and spiritual groundwork for modern transpersonal psychology.
+Late in life, asked at a British conference what he thought of the Jungian Society, Jung replied dryly: *"Thank God I am not a Jungian."* Analytical psychology was never meant to be a rigid church. It remains an open, experiential invitation into the depths of the psyche, laying the symbolic and spiritual groundwork for modern [transpersonal psychology](/what-is-transpersonal-psychology/).
 
 ## Frequently Asked Questions
 

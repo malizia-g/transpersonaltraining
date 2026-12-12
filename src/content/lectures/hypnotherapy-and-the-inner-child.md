@@ -26,7 +26,7 @@ Working with **hypnotherapy and the inner child** addresses this split directly.
 
 In clinical practice, a presenting complaint acts less like an isolated malfunction and more like an entry point. A somatic tightening in the chest before a difficult conversation, a wave of irrational shame when setting a boundary, or a sudden mental blank under pressure all carry the emotional signature of earlier life.
 
-To move from surface story into trance-accessible memory, practitioners rely on the **affect bridge**: staying with the exact physical sensation and naming the core emotion underneath it, then asking quickly when that feeling first appeared.
+To move from surface story into [trance](/lectures/regression-therapy/)-accessible memory, practitioners rely on the **affect bridge**: staying with the exact physical sensation and naming the core emotion underneath it, then asking quickly when that feeling first appeared.
 
 > "Somebody presents you a symptom. When was the first time in your life when it started, and what happened in your life around that time? And then you are there. It's a shortcut to the real core, to the real roots."
 >
@@ -84,7 +84,7 @@ Although childhood regression opens deep relief, diving straight into the past i
 A balanced approach moves flexibly across three time horizons depending on what the nervous system can integrate:
 
 - **Starting in the present:** When a looming confrontation awaits at work or home tomorrow morning, grounding the session in real-world choices respects what the person brought through the door.
-- **Working through the past:** Once trust and somatic safety are established, connecting present triggers to their earliest relational memory unhooks the automatic reflex of complying, freezing, or rescuing.
+- **Working through the past:** Once trust and [somatic safety](/lectures/resource-based-systemic-therapy/) are established, connecting present triggers to their earliest relational memory unhooks the automatic reflex of complying, freezing, or rescuing.
 - **Projecting into the future:** Asking a stalled client to imagine life ten years ahead clarifies desire, purpose, and self-belief that no amount of backward digging can manufacture. Rehearsing difficult upcoming conversations aloud in the safety of a session (including assertive tools such as the **broken-record technique**, calmly repeating a concise final decision without getting dragged into guilt trips or arguments) turns inner-child insight into practical adult boundaries.
 
 Equal care applies to **working with polarities**. Growth rarely means trading one extreme for another. Clients who pride themselves on flawless performance or rigid self-sufficiency often recover ease when invited to hold both sides at once: becoming *perfectly imperfect and imperfectly perfect*, or strong enough to admit ordinary human need.

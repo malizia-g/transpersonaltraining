@@ -21,7 +21,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1e9url9gQWhQXnDwuvROhxKSFMdNg_FJP0ziiEdOArYc/edit
 ---
-Long before transpersonal psychology became an academic discipline, Italian psychiatrist and early psychoanalyst Roberto Assagioli (1888–1974) sensed that mainstream depth psychology was mapping only half the human house. Having studied under Sigmund Freud and helped bring psychoanalysis to Italy, Assagioli remained convinced that reducing human motives strictly to biological drives and repressed trauma left people stranded in the cellar of their own psyche.
+Long before [transpersonal psychology](/what-is-transpersonal-psychology/) became an academic discipline, Italian psychiatrist and early psychoanalyst Roberto Assagioli (1888–1974) sensed that mainstream depth psychology was mapping only half the human house. Having studied under Sigmund Freud and helped bring psychoanalysis to Italy, Assagioli remained convinced that reducing human motives strictly to biological drives and repressed trauma left people stranded in the cellar of their own psyche.
 
 > "Psychosynthesis is interested in the whole building. We try to build an elevator which will allow a person access to every level of his personality. After all, a building with only a basement is very limited. We want to open up the terrace where you can sunbathe or look at the stars."
 >
@@ -37,7 +37,7 @@ Trainees entering a traditional psychosynthesis programme often see a single sen
 >
 > *— Charlotte Kihl*
 
-Equally important is its **eclectic practicality**. Practitioners work comfortably with inner-child dialogue, Gestalt chair work, attachment theory, breathwork, mindfulness, and guided imagery, adapting moment by moment to whatever serves the living person sitting opposite them rather than following a fixed script. Assagioli kept a single rose on his clinic desk as a quiet emblem of unfolding organic growth, captured in his note: *"From the eternal, out of the past, in the present, for the future."*
+Equally important is its **eclectic practicality**. Practitioners work comfortably with inner-child dialogue, Gestalt chair work, attachment theory, [breathwork](/holotropic-breathwork-weekends/), mindfulness, and guided imagery, adapting moment by moment to whatever serves the living person sitting opposite them rather than following a fixed script. Assagioli kept a single rose on his clinic desk as a quiet emblem of unfolding organic growth, captured in his note: *"From the eternal, out of the past, in the present, for the future."*
 
 ## 2\. The Egg Diagram: Mapping Conscious and Unconscious Territory
 
@@ -49,7 +49,7 @@ At the heart of Psychosynthesis sits Assagioli's **Egg Diagram**, viewed not as 
 4. **The Field of Consciousness (4):** Everything experienced right now, including sensations, images, passing moods, desires, and judgements. Therapy aims to widen this central circle through mindful presence.  
 5. **The Conscious Self or "I" (5):** The pure, contentless point of awareness and will standing quietly at the centre of the field. It observes, chooses, and coordinates without being swallowed by passing storms.  
 6. **The Higher or Transpersonal Self (6):** Perched at the apex where personal meets universal, untouched by trauma, serving as the immortal source of wisdom and love from which the personal "I" reflects into daily personality.  
-7. **The Collective Unconscious (7):** Surrounding the entire egg, holding humanity's shared cultural heritage, archetypes, collective wisdom, and collective shadow.
+7. **The Collective Unconscious (7):** Surrounding the entire egg, holding humanity's shared cultural heritage, [archetypes](/lectures/archetypes/), collective wisdom, and collective shadow.
 
 In clinical reflection, tracking where a session moves inside the egg keeps therapy balanced: preventing people from bypassing childhood trauma in chase of superconscious highs, while remembering that unresolved symptom stories also carry a soul's longing for wider meaning.
 
@@ -63,12 +63,12 @@ Everyday suffering intensifies because awareness glues itself completely to temp
 
 Psychosynthesis distinguishes three identities: the **false self** (conditioned masks and defensive roles), the **actual self** (an honest sense of current capacities and limits), and the **future self** or **Ideal Model** (an inspiring, realistic vision guiding growth).
 
-To loosen hypnotic fusion with passing roles, Assagioli designed his classic morning meditation (intended as a daily symbolic "second awakening") moving in two clear steps:
+To loosen hypnotic fusion with passing roles, Assagioli designed his classic morning [meditation](/lectures/meditation-and-heart-based-therapy/) (intended as a daily symbolic "second awakening") moving in two clear steps:
 
 1. **Disidentification (*"I have..., I am not..."*):** Slowly affirming in turn: *"I have a body, but I am not my body"* (honouring the body as an instrument of action without equating worth with sickness or fatigue); *"I have emotions, but I am not my emotions"* (watching anger or sorrow rise and pass like weather); and *"I have a mind, but I am not my mind"* (recognising thoughts as shifting tools that often refuse to obey).  
 2. **Self-Identification (*"I am a centre of pure self-consciousness and of will"*):** Resting in what remains after every passing content steps aside: an unshakeable witness capable of observing, harmonising, and choosing freely, often anchored through a personal inner symbol or image.
 
-Experienced facilitators keep one subtle clinical safeguard in mind: for clients prone to trauma dissociation, saying *"I am not my body"* casually can trigger defensive detachment unless paired carefully with somatic grounding, slow breathing, and clear bodily presence. Properly grounded, disidentification is the exact opposite of numbness; it opens loving, spacious clarity inside lived experience.
+Experienced facilitators keep one subtle clinical safeguard in mind: for clients prone to trauma [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/), saying *"I am not my body"* casually can trigger defensive detachment unless paired carefully with somatic grounding, slow breathing, and clear bodily presence. Properly grounded, disidentification is the exact opposite of numbness; it opens loving, spacious clarity inside lived experience.
 
 ## 4\. The Will: From Coercion to the Orchestra Conductor
 

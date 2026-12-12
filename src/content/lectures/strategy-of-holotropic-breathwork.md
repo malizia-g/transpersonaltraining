@@ -21,7 +21,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1LNzb3XzNsQgocWQBpEf8TkLGBOO2Ox0HwqGRxLbjPKk/edit
 ---
-Facilitating a Holotropic Breathwork session looks deceptively simple from the outside: participants lie on mats, breathe deeply to evocative music, and work in breather-sitter pairs until it is time to draw a mandala and share. Beneath that spare structure lies a rigorous clinical strategy. When sustained breathing lowers ordinary ego defences, biographical memories, perinatal imprints, and transpersonal experiences can surface with sudden intensity. Without clear protocols for screening, pacing, physical safety, and non-interference, a facilitator can easily overwhelm a vulnerable participant or drift into the role of rescuer.
+Facilitating a [Holotropic Breathwork](/holotropic-breathwork-weekends/) session looks deceptively simple from the outside: participants lie on mats, breathe deeply to evocative music, and work in breather-sitter pairs until it is time to draw a mandala and share. Beneath that spare structure lies a rigorous clinical strategy. When sustained breathing lowers ordinary ego defences, biographical memories, perinatal imprints, and transpersonal experiences can surface with sudden intensity. Without clear protocols for screening, pacing, physical safety, and non-interference, a facilitator can easily overwhelm a vulnerable participant or drift into the role of rescuer.
 
 Effective facilitation rests on holding firm structural and ethical boundaries precisely so the participant's own healing intelligence can take the lead. Every tactical choice, from pre-session screening and sitter agreements to bodywork pressure and crisis containment, serves that central principle.
 
@@ -48,7 +48,7 @@ Breathing bypasses deliberate willpower and allows tension to peak and discharge
 
 If the breath mobilises psychic material, the facilitator's main task is to maintain an atmosphere in which the breather can safely surrender to what arises. That stance is summed up in a simple clinical compass known as the **3S diamond**: **Support, Support, Support**, expressed through unhurried presence, genuine respect, and warm care.
 
-In *Beyond the Brain*, Stanislav Grof emphasised that practitioners must give up the illusion of being the "perfect therapist" or all-knowing specialist. Nobody can know the contents of another person's psyche in advance, nor dictate which memory or state ought to emerge next. Attempting to direct the process from clinical authority takes agency away from the breather.
+In *Beyond the Brain*, [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) emphasised that practitioners must give up the illusion of being the "perfect therapist" or all-knowing specialist. Nobody can know the contents of another person's psyche in advance, nor dictate which memory or state ought to emerge next. Attempting to direct the process from clinical authority takes agency away from the breather.
 
 > "You are not trying to fix a person. You are just going together. This is the main strategy."
 >
@@ -60,7 +60,7 @@ This non-directive posture reflects what ancient traditions, including shamanism
 
 Strategic care begins long before anyone steps into a group breathing room. Thorough intake and diagnostic screening check for acute clinical red flags, including suicidal thoughts or plans, self-harm, severe depression, panic attacks, mania, and acute hallucinations, delusions, or disorganised thinking. A transpersonal practitioner also learns to distinguish acute psychiatric crises from spiritual emergencies, where intense upheaval signals a transitional reorganisation of consciousness rather than ordinary pathology.
 
-Assessing emotional readiness for group work is equally vital. For people carrying severe early trauma or entrenched dissociation, entering a large breathwork weekend straight away can feel threatening and counterproductive. Many need months, or even a full year, of individual counselling, diagnostic groundwork, and relational trust-building before group breathwork feels safe.
+Assessing emotional readiness for group work is equally vital. For people carrying severe early trauma or entrenched [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/), entering a large breathwork weekend straight away can feel threatening and counterproductive. Many need months, or even a full year, of individual counselling, diagnostic groundwork, and relational trust-building before group breathwork feels safe.
 
 Recognising how distinct trauma patterns behave during breathwork helps facilitators calibrate support:
 
@@ -76,7 +76,7 @@ Once breathing deepens, facilitators regularly meet states that test both patien
 
 ### The Second Perinatal Matrix (BPM II)
 
-In Grof's cartography, the second basic perinatal matrix corresponds to the "dark night of the soul": feelings of helplessness, entrapment, worthlessness, loneliness, and despair. Breathers deep in BPM II often appear unreachable, avoid eye contact, and later insist that *"nothing happened"* or *"it is not working."*
+In Grof's cartography, the second basic [perinatal matrix](/lectures/perinatal-matrices-death-and-rebirth/) corresponds to the "dark night of the soul": feelings of helplessness, entrapment, worthlessness, loneliness, and despair. Breathers deep in BPM II often appear unreachable, avoid eye contact, and later insist that *"nothing happened"* or *"it is not working."*
 
 Direct commands fail here because the breather perceives everything through helplessness. The facilitator offers a gentle invitation without insistence: *"Would you like to try something?"* Slowly returning attention to the breath, reminding them that healing amplifies current discomfort, and offering calm human solidarity softens isolation. In moments of deep despair, inviting the breather to trust a healing force larger than either facilitator or client helps restore hope when personal willpower feels depleted.
 

@@ -22,7 +22,7 @@ source: >-
 ---
 Conventional Western psychology largely maps the mind around two landmarks: everything remembered after biological birth, and everything forgotten or repressed from childhood. For psychiatrist Stanislav Grof, more than sixty years of observing thousands of non-ordinary consciousness sessions showed that map was far too narrow. People repeatedly relived vivid physiological imprints of their own birth alongside ancestral dramas, collective historical terror, animal identification, and mystical unity.
 
-Together with his late wife Christina Grof, he co-created **Holotropic Breathwork** and built an expanded cartography of the human psyche, linking personal trauma, biological birth, cultural mythologies, and deep transpersonal awareness into a single coherent framework.
+Together with his late wife Christina Grof, he co-created **[Holotropic Breathwork](/holotropic-breathwork-weekends/)** and built an expanded cartography of the human psyche, linking personal trauma, biological birth, cultural mythologies, and deep transpersonal awareness into a single coherent framework.
 
 ## 1\. The Life Behind the Map: Prague, Maryland, Esalen, and Holotropic Breathwork
 
@@ -52,7 +52,7 @@ Traditional cosmologies preserved meticulous roadmaps across cultures:
 >
 > *— Kati Wortelkamp (citing Stanislav Grof)*
 
-Modern near-death experiences show the same therapeutic pattern: people who "die before dying" routinely lose their paralysing terror of death and return deeply grateful for ordinary life. Western depth psychology only gradually widened its own lens, moving from Carl Gustav Carus's nineteenth-century philosophy linking human consciousness to living nature, to Sigmund Freud's mechanical *tabula rasa* biographical iceberg (repressing childhood fears and desires), and finally to C. G. Jung's personal versus collective unconscious populated by universal archetypes.
+Modern near-death experiences show the same therapeutic pattern: people who "die before dying" routinely lose their paralysing terror of death and return deeply grateful for ordinary life. Western depth psychology only gradually widened its own lens, moving from Carl Gustav Carus's nineteenth-century philosophy linking human consciousness to living nature, to Sigmund Freud's mechanical *tabula rasa* biographical iceberg (repressing childhood fears and desires), and finally to C. G. [Jung](/lectures/analytical-psychology-c-g-jung/)'s personal versus collective unconscious populated by universal [archetypes](/lectures/archetypes/).
 
 ## 3\. Grof's Three-Domain Cartography of the Psyche
 
@@ -83,7 +83,7 @@ Acting as the bridge between personal biography and collective transpersonal mem
 
 ### The Transpersonal Domain
 
-Crossing boundaries of space, skin, and linear time, consciousness opens into ancestral family patterns, collective historical trauma (sometimes relived from cultures completely outside one's own heritage), karmic dramas, **phylogenetic consciousness** (physically sensing the gait and shoulder power of a hunting lion or cellular memory), universal myths, deities, and **archetypal astrology** (developed with Richard Tarnas, reading planetary cycles of Neptune, Saturn, Pluto, and Uranus as synchronicities echoing the four perinatal matrices within *Anima Mundi*, rather than mechanical physical causes).
+Crossing boundaries of space, skin, and linear time, consciousness opens into ancestral family patterns, collective historical trauma (sometimes relived from cultures completely outside one's own heritage), karmic dramas, **phylogenetic consciousness** (physically sensing the gait and shoulder power of a hunting lion or cellular memory), universal myths, deities, and **archetypal astrology** (developed with Richard Tarnas, reading planetary cycles of Neptune, Saturn, Pluto, and Uranus as synchronicities echoing the four [perinatal matrices](/lectures/perinatal-matrices-death-and-rebirth/) within *Anima Mundi*, rather than mechanical physical causes).
 
 ## 4\. COEX Systems: Why One Emotional Thread Runs Through a Whole Life
 

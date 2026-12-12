@@ -27,7 +27,7 @@ For tens of thousands of years, healing traditions turned toward **holotropic st
 
 ## What Makes a State of Consciousness "Holotropic"?
 
-Stanislav Grof coined the term *holotropic* from the Greek roots *holos* (whole) and *trepein* (moving toward). Rather than treating non-ordinary awareness as pathological distortion, the holotropic framework starts from a clinical observation: when ordinary ego defences relax inside a safe container, the psyche displays an intrinsic self-healing intelligence.
+[Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) coined the term *holotropic* from the Greek roots *holos* (whole) and *trepein* (moving toward). Rather than treating non-ordinary awareness as pathological distortion, the holotropic framework starts from a clinical observation: when ordinary ego defences relax inside a safe container, the psyche displays an intrinsic self-healing intelligence.
 
 > "Transpersonal Psychology is a transformative psychology of the whole person, embedded within a diverse, interconnected, and evolving world that pays particular attention to states of consciousness and development models, reflecting expansion beyond conventional notions of self."
 >
@@ -67,7 +67,7 @@ Mainstream materialistic medicine moved in the opposite direction. Observing rap
 >
 > *— Kati Wortelkamp*
 
-Stanislav and Christina Grof noticed the same physiological response in animals shaking and hyperventilating after surviving a lethal threat, and recognized it as a discharge reflex rather than a defect. Stripping away rigid formulas from earlier breath schools, they simplified Holotropic Breathwork down to five essentials: faster and deeper connected breathing, evocative music, focused bodywork when tension blocks release, expressive mandala drawing, and non-intrusive group sharing supported by an attentive sitter.
+Stanislav and Christina Grof noticed the same physiological response in animals shaking and hyperventilating after surviving a lethal threat, and recognized it as a discharge reflex rather than a defect. Stripping away rigid formulas from earlier breath schools, they simplified [Holotropic Breathwork](/holotropic-breathwork-weekends/) down to five essentials: faster and deeper connected breathing, evocative music, focused bodywork when tension blocks release, expressive mandala drawing, and non-intrusive group sharing supported by an attentive sitter.
 
 Physiologically, sustained deep breathing alters blood chemistry and cerebral blood flow in ways comparable to entering high mountain altitude, loosening cortical inhibition while keeping the breather grounded in the body. No external substance is required; the shift comes strictly from oxygen, carbon dioxide balance, music, and a trustworthy human holding space.
 
@@ -101,11 +101,11 @@ Trying to argue a deeply ingrained fear out of existence rarely alters the nervo
 
 ## Debates, Pitfalls, and the Art of Integration
 
-As transpersonal psychology matured beyond its pioneering decades, thinkers within the field sharply debated how to interpret non-ordinary states without falling into grandiosity or confusion.
+As [transpersonal psychology](/what-is-transpersonal-psychology/) matured beyond its pioneering decades, thinkers within the field sharply debated how to interpret non-ordinary states without falling into grandiosity or confusion.
 
 ### Pre-Personal, Personal, and Transpersonal: Wilber, Grof, and Ferrer
 
-One of the sharpest contributions came from Ken Wilber in his **pre/trans fallacy**. Because both *pre-personal* states (infantile fusion, undifferentiated impulse, lack of ego boundaries) and *transpersonal* states (mystical unity, mature ego-transcendence) look "non-rational" compared with adult analytical logic, observers constantly mistake one for the other. Materialist psychiatry reduces authentic mystical insight to infantile regression; conversely, romantic spirituality elevates fragmented, pre-egoic states into false enlightenment. As meditation teacher Jack Engler famously warned, you must become somebody before you can genuinely become nobody.
+One of the sharpest contributions came from [Ken Wilber](/lectures/ken-wilber-integral-theory/) in his **pre/trans fallacy**. Because both *pre-personal* states (infantile fusion, undifferentiated impulse, lack of ego boundaries) and *transpersonal* states (mystical unity, mature ego-transcendence) look "non-rational" compared with adult analytical logic, observers constantly mistake one for the other. Materialist psychiatry reduces authentic mystical insight to infantile regression; conversely, romantic spirituality elevates fragmented, pre-egoic states into false enlightenment. As meditation teacher Jack Engler famously warned, you must become somebody before you can genuinely become nobody.
 
 Wilber also emphasized a crucial clinical distinction: **a peak state is not a stable developmental stage**. A single weekend of deep breathwork may open extraordinary clarity, yet lasting growth requires sustained practice, honest shadow work, and ethical reflection.
 
@@ -123,7 +123,7 @@ Across contemporary transpersonal psychotherapy, non-ordinary work sits within f
 4. **Existential:** confronting mortality, meaning, and human responsibility directly.  
 5. **Somatic:** working directly through posture, fascia, diaphragm, and autonomic nervous tone.
 
-Even with all five pillars in place, one shadow stalks every community drawn to expanded states: **spiritual bypassing**, a term coined by psychologist John Welwood to describe using spiritual ideas, retreats, or peak experiences to sidestep unresolved developmental wounds, grief, anger, or relational intimacy.
+Even with all five pillars in place, one shadow stalks every community drawn to expanded states: **[spiritual bypassing](/lectures/spiritual-emergency/)**, a term coined by psychologist John Welwood to describe using spiritual ideas, retreats, or peak experiences to sidestep unresolved developmental wounds, grief, anger, or relational intimacy.
 
 Practitioners watch for five clear warning signs:
 

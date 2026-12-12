@@ -30,16 +30,16 @@ The answer lies in understanding how the "fourth force" in psychology emerged, w
 
 Twentieth-century academic psychology grew through three dominant currents: **behaviourism** (studying observable animal and conditioned human habits), **psychoanalysis** (mapping unconscious conflicts and psychopathology), and **humanistic psychology** (championed by Abraham Maslow and Carl Rogers to study human potential rather than neurosis alone).
 
-Even after launching humanistic psychology in the 1960s, Maslow noticed something decisive missing. Defining mental health solely as the absence of neurosis leaves out what gives existence depth, joy, and meaning. What conventional culture celebrates as "normal", Maslow argued, often amounts to a widespread *"psychopathology of the average"*: adapted people living far below their deepest capacities. Adding **self-transcendence** at the summit of his hierarchy of needs, Maslow, Stanislav Grof, and colleagues established **transpersonal psychology** as the fourth force.
+Even after launching humanistic psychology in the 1960s, Maslow noticed something decisive missing. Defining mental health solely as the absence of neurosis leaves out what gives existence depth, joy, and meaning. What conventional culture celebrates as "normal", Maslow argued, often amounts to a widespread *"psychopathology of the average"*: adapted people living far below their deepest capacities. Adding **self-transcendence** at the summit of his hierarchy of needs, Maslow, [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/), and colleagues established **[transpersonal psychology](/what-is-transpersonal-psychology/)** as the fourth force.
 
 Crucially, transpersonal theory shifts the view of the unconscious. Whereas classical psychoanalysis treated the unconscious largely as a storage bin of repressed impulses and forbidden memories, observation of peak experiences, near-death accounts, and breathwork revealed an equally vast reservoir of creativity, humour, compassion, and restorative wisdom.
 
 Across six decades, seven major currents have shaped the field:
 
-* **Jungian and Psychosynthesis Models:** Carl Gustav Jung and Roberto Assagioli centring therapy on individuation and the transpersonal Self.  
+* **Jungian and [Psychosynthesis](/lectures/psychosynthesis/) Models:** [Carl Gustav Jung](/lectures/analytical-psychology-c-g-jung/) and Roberto Assagioli centring therapy on individuation and the transpersonal Self.  
 * **Holotropic Perspective:** Stanislav and Christina Grof's non-ordinary state cartography linking biographical, perinatal, and transpersonal levels.  
 * **Dynamic Dialectical Spirals:** Michael Washburn's developmental model tracing how ego separates from dynamic ground before reintegrating cleanly.  
-* **Perennialist Models:** Developmental hierarchies mapped by Ken Wilber and Steve Taylor.  
+* **Perennialist Models:** Developmental hierarchies mapped by [Ken Wilber](/lectures/ken-wilber-integral-theory/) and Steve Taylor.  
 * **Feminist Critiques:** Scholars such as Marion Woodman, Peggy Wright, and Christine Brooks challenging early male-centred spiritual models.  
 * **Empirical Psychometrics:** Harris Friedman and Douglas MacDonald advancing measurable clinical scales.  
 * **Participatory Perspective:** Jorge Ferrer's view of spiritual knowing as co-created and embodied rather than pre-packaged inside one rigid metaphysical ladder.
@@ -71,7 +71,7 @@ Using expanded states without psychological structure defines shamanic ceremony 
 >
 > *— Gabriel Fernandez-Borsot*
 
-1. **Non-Pathologising Assessment Models:** Tools such as the Enneagram, expanded biographical-perinatal-transpersonal maps, and transgenerational dynamics help practitioners avoid misreading spiritual emergencies, grief visions, or near-death awakenings as automatic psychosis, while remaining trained in mainstream psychopathology so true medical contraindications and psychiatric emergencies are recognised responsibly.  
+1. **Non-Pathologising Assessment Models:** Tools such as the Enneagram, expanded biographical-perinatal-transpersonal maps, and [transgenerational](/lectures/collective-and-transgenerational-trauma/) dynamics help practitioners avoid misreading spiritual emergencies, grief visions, or near-death awakenings as automatic psychosis, while remaining trained in mainstream psychopathology so true medical contraindications and psychiatric emergencies are recognised responsibly.  
 2. **Strict Ethical Boundaries:** Clients in non-ordinary states become acutely vulnerable, amplifying transference and early attachment wounds. Clear boundaries around physical touch, emotional projection, and practitioner qualification remain non-negotiable. Clinicians must be willing to step off any idealised pedestal, showing ordinary human limits rather than encouraging dependency. Nor are therapists parapsychology detectives investigating whether an ancestor vision is literally verifiable outside the room; the clinical focus always stays on psychological integration.
 
 Alongside these two essentials sit three flexible components: choosing among dozens of transpersonal techniques, welcoming explicit spiritual or existential themes without forcing religion on secular clients, and matching **clinical suitability**. People wanting rapid symptom suppression while avoiding deeper inner exploration may be served better elsewhere; transpersonal work thrives with existential crises, grief, trauma with preverbal roots, spiritual integration difficulties, and longstanding pain resistant to surface talk.

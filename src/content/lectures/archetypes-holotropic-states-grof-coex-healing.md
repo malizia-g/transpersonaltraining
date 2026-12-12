@@ -21,13 +21,13 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1ZEzRYu4XXDjGNjJArr1G0c8T6t4sKOqxVGIOmrvmNUA/edit
 ---
-In everyday life, recurring fears or intense emotional themes often seem strictly personal, tied to childhood events or current stress. Yet across thousands of non-ordinary and holotropic sessions, remarkably consistent mythological, cosmic, and somatic dramas emerge in people of completely different backgrounds. **Archetypes**, first formulated in depth psychology by Carl Gustav Jung as universal organising patterns of the collective unconscious, appear not as dry philosophical abstractions, but as living forces that the human psyche actively steps into and lives through.
+In everyday life, recurring fears or intense emotional themes often seem strictly personal, tied to childhood events or current stress. Yet across thousands of non-ordinary and holotropic sessions, remarkably consistent mythological, cosmic, and somatic dramas emerge in people of completely different backgrounds. **Archetypes**, first formulated in depth psychology by [Carl Gustav Jung](/lectures/analytical-psychology-c-g-jung/) as universal organising patterns of the collective unconscious, appear not as dry philosophical abstractions, but as living forces that the human psyche actively steps into and lives through.
 
 > "He saw in thousands of sessions with LSD or holotropic breathwork that always the same patterns appear. Our psyche acts it out."
 >
 > *— Kati Wortelkamp*
 
-Rather than reducing these encounters to hallucinations or purely biographical memories, transpersonal psychology examines archetypes as a deep structural ground linking personal biography, birth imprints, and collective human symbolism.
+Rather than reducing these encounters to hallucinations or purely biographical memories, [transpersonal psychology](/what-is-transpersonal-psychology/) examines archetypes as a deep structural ground linking personal biography, birth imprints, and collective human symbolism.
 
 ## 1\. Governing Principles of the Psyche and COEX Systems
 
@@ -37,7 +37,7 @@ Within Stanislav Grof's cartography of consciousness, ordinary ego awareness sit
 2. **Basic Perinatal Matrices (BPM I–IV):** Embodied emotional and sensory templates rooted in gestation and biological birth.  
 3. **Archetypal Templates of the Collective Unconscious:** Universal mythological motifs and cosmic energies resonating beneath personal history.
 
-A COEX system acts like a magnetic thread running from the surface of conscious life down through forgotten memory into transpersonal depths. Take the theme of suffocation or receiving no air. On a biographical level, someone may remember a frightening childhood incident of nearly drowning in the sea, or rough play where a sibling squeezed their throat. Beneath conscious memory sits a forgotten perinatal imprint, such as an umbilical cord pressed tight during contractions so air could not flow freely with each wave of labour.
+A [COEX system](/lectures/stanislav-grof-s-map-of-the-psyche/) acts like a magnetic thread running from the surface of conscious life down through forgotten memory into transpersonal depths. Take the theme of suffocation or receiving no air. On a biographical level, someone may remember a frightening childhood incident of nearly drowning in the sea, or rough play where a sibling squeezed their throat. Beneath conscious memory sits a forgotten perinatal imprint, such as an umbilical cord pressed tight during contractions so air could not flow freely with each wave of labour.
 
 Further down still, in the transpersonal unconscious, the exact same somatic signature can surface alongside ancestral or collective imagery of choking, siege, or mortal struggle. Every layer of a COEX system shares the same emotional core and physical signature, and beneath all of them rests an archetypal motif holding that pattern together.
 
@@ -60,7 +60,7 @@ Alongside Richard Tarnas, Stanislav Grof conducted empirical comparisons between
 >
 > *— Kati Wortelkamp*
 
-In this framework, planets do not beam physical rays that force events to happen. Instead, planetary cycles act as symbolic indicators mirroring the qualitative texture active in the collective archetypal field at a given moment, closely aligned with the four perinatal matrices:
+In this framework, planets do not beam physical rays that force events to happen. Instead, planetary cycles act as symbolic indicators mirroring the qualitative texture active in the collective archetypal field at a given moment, closely aligned with the four [perinatal matrices](/lectures/perinatal-matrices-death-and-rebirth/):
 
 * **Neptune** corresponds to mystical unity, dissolution of boundaries, and oceanic belonging (resonating with BPM I).  
 * **Saturn** mirrors contraction, limitation, weight, and inescapable pressure (resonating with BPM II).  
@@ -77,7 +77,7 @@ Clinicians repeatedly notice that participants breathing together in a single gr
 
 ## 4\. Meeting Archetypes as Living Healing Allies
 
-Archetypes do not belong only to analysis after an experience; they can also be met directly through embodied attention and active imagination. In transpersonal modalities such as Biotransenergetics, developed by Pier Luigi Lattuada, practitioners intentionally open awareness to invite specific archetypal qualities into posture, movement, and voice. Rather than observing a mythic figure at arm's length, stepping physically into an archetype makes dormant psychological resources palpable in the room.
+Archetypes do not belong only to analysis after an experience; they can also be met directly through embodied attention and active imagination. In transpersonal modalities such as [Biotransenergetics](/lectures/biotransenergetics/), developed by Pier Luigi Lattuada, practitioners intentionally open awareness to invite specific archetypal qualities into posture, movement, and voice. Rather than observing a mythic figure at arm's length, stepping physically into an archetype makes dormant psychological resources palpable in the room.
 
 Equally central is the **healing potential** held inside archetypal figures. Traditional and Indigenous lineages speak of helper spirits, deities, or the intelligence of sacred plants; somatic traditions speak of **Kundalini** energy rising spontaneously to clear and reorganise the psyche. In holotropic work, facilitators rely directly on the **Inner Healer**, an innate organising intelligence that surfaces when ordinary ego control steps back and guides the breath, posture, and emotion toward whatever integration is needed next.
 

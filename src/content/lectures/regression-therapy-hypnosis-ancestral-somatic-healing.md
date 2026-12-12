@@ -20,7 +20,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1gS7locMuhB-LjUV37nR_BdZfeX5KHEUt7XqInXFieYU/edit
 ---
-Mention **regression therapy** and many people picture theatrical stage hypnosis or exotic tales of past lives. In clinical transpersonal practice, however, regression rests on a grounded premise: present-day fears, repeating relational conflicts, and unexplained physical tension often trace back to unprocessed emotional memories held below ordinary analytical thought.
+Mention **regression therapy** and many people picture theatrical [stage hypnosis](/lectures/hypnotherapy-and-the-inner-child/) or exotic tales of past lives. In clinical transpersonal practice, however, regression rests on a grounded premise: present-day fears, repeating relational conflicts, and unexplained physical tension often trace back to unprocessed emotional memories held below ordinary analytical thought.
 
 Derived from the Latin *regressio*, meaning a deliberate movement backward, regression therapy invites the client into a focused, relaxed state of awareness to locate the emotional root behind a current symptom and release the charge frozen inside it.
 
@@ -48,7 +48,7 @@ As therapists used hypnotic regression to recover forgotten childhood trauma, cl
 
 Regression work frequently leads not only to personal infancy or biographical trauma, but into the energetic and biological inheritance of the **family lineage**. Long before conscious beliefs form, DNA and relational atmosphere transmit unresolved emotional reactions across generations. As psychiatrist Mark Wolynn notes in *It Didn't Start with You*, when a grandmother is pregnant with a daughter, the egg cell carrying her future grandchild already exists inside the unborn mother's ovaries: three generations quite literally share a single biological environment.
 
-Unfinished ancestral stress often activates through prenatal hardship (maternal shock, toxicity, prolonged stalled labour, umbilical cord entanglement, or birth hypoxia) and childhood wounds up to age fourteen, registering across basic life domains: physical safety and belonging, partnership and emotional flow, and personal power in the world.
+Unfinished [ancestral](/lectures/family-constellations/) stress often activates through prenatal hardship (maternal shock, toxicity, prolonged stalled labour, umbilical cord entanglement, or birth hypoxia) and childhood wounds up to age fourteen, registering across basic life domains: physical safety and belonging, partnership and emotional flow, and personal power in the world.
 
 Here, sound regression work carries an essential ethical safeguard. Clients sometimes ask for ancestral regression hoping to "cleanse a dirty family line" or redeem ancestors' sins. Clinicians warn against that subtle trap: treating forebears as weak, unclean, or inferior breeds silent arrogance and exhausting self-burdening.
 

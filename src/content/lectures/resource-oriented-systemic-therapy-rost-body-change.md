@@ -39,7 +39,7 @@ Simple physical practices immediately change state without needing elaborate ana
 
 * **Open-mouth breathing and yawning:** Opening the mouth enough to show the teeth and letting a natural yawn arrive releases jaw and chest tension. Unlike forced breathing, a yawn is an authentic, uncontrived inhale that signals the nervous system to soften.  
 * **Weight-shifting on both feet:** Standing with feet shoulder-width apart and rocking slowly from left leg to right without lifting either foot connects physical grounding with natural rhythm.  
-* **Pacemaker support and self-embracing:** Placing a hand gently on an arm or knee and increasing pressure slightly on each inhale and releasing on each exhale supports the body's baseline pacemaker, as if saying yes to the person's life rhythm. Wrapping both arms around oneself and swaying slowly like soothing a child, or lying on the back with knees bent ("legs like a house"), keeps breathwork grounded inside the body instead of letting awareness float away.
+* **Pacemaker support and self-embracing:** Placing a hand gently on an arm or knee and increasing pressure slightly on each inhale and releasing on each exhale supports the body's baseline pacemaker, as if saying yes to the person's life rhythm. Wrapping both arms around oneself and swaying slowly like soothing a child, or lying on the back with knees bent ("legs like a house"), keeps [breathwork](/holotropic-breathwork-weekends/) grounded inside the body instead of letting awareness float away.
 
 This somatic focus builds on Wilhelm Reich's discovery of **muscle armour** (seven bands of chronic muscular tension that mirror character defences and block energy flow) and Lisbeth Marcher's **Bodynamic** system, which recognises that trauma shows up not only in tight, over-armoured muscles, but equally in collapsed, under-toned ones. Across developmental stages, these muscular patterns hold unspoken early decisions, from the *existence structure* (whether I have the right to live and be welcomed here) to the *consumption structure* (whether I am allowed to take in nourishment and ask for what I need).
 
@@ -85,7 +85,7 @@ Inside every person lives a whole "multi-subject field" of distinct inner figure
 
 ROST approaches inner conflict in four steps: notice and feel the separate figures, introduce them to one another, cultivate mutual acceptance, and build **mutual cooperation** so they stop pulling in opposite directions.
 
-Often this requires seeing parents realistically rather than through childhood expectations. A parent who could not offer warmth or safety was frequently trapped in their own emotional regression—still reacting like a frightened child inside an adult body. For the inner child, what matters is receiving steady care, whether from outside or from a cultivated **inner parent** standing reliably behind them.
+Often this requires seeing parents realistically rather than through childhood expectations. A parent who could not offer warmth or safety was frequently trapped in their own emotional regression—still reacting like a frightened child inside an adult body. For the [inner child](/lectures/hypnotherapy-and-the-inner-child/), what matters is receiving steady care, whether from outside or from a cultivated **inner parent** standing reliably behind them.
 
 > "Never curse yourself for your past. You just tried to be happy."
 >
@@ -93,7 +93,7 @@ Often this requires seeing parents realistically rather than through childhood e
 
 At any point in life, people do whatever their current resources allow. When grounding in one's own legs is weak, relationships turn into **compensatory grounding**—clinging to another person like grabbing a handrail on a fast-moving bus so you do not fall. Rebuilding self-support means standing on your own two feet first, then choosing connection from strength rather than helplessness.
 
-Two daily practices reinforce that grounding. One is **slow purposeless walking**: taking five to ten minutes to walk nowhere in particular, noticing left and right footfalls and subtle shifts in muscle tension until tightness dissolves. The other is a **wisdom-figure meditation**: picturing oneself very old and genuinely happy, looking back over life with peace, and consulting that calm future self whenever present-day choices feel tangled.
+Two daily practices reinforce that grounding. One is **slow purposeless walking**: taking five to ten minutes to walk nowhere in particular, noticing left and right footfalls and subtle shifts in muscle tension until tightness dissolves. The other is a **wisdom-figure [meditation](/lectures/meditation-and-heart-based-therapy/)**: picturing oneself very old and genuinely happy, looking back over life with peace, and consulting that calm future self whenever present-day choices feel tangled.
 
 Across modalities, research shows that therapy succeeds not because one theoretical map is magically superior, but because of two human factors: the **quality of trust** between client and therapist, and the **therapist's stable confidence** in their own position.
 

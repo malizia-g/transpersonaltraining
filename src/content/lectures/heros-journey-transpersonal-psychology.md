@@ -24,7 +24,7 @@ Myths survive for thousands of years because they describe what happens inside h
 >
 > *— Joseph Campbell*
 
-In transpersonal psychology and holotropic breathwork, the monomyth works as an inner map. Psychiatrist Stanislav Grof called it a "complex archetypal sequence" because non-ordinary states of consciousness repeatedly carry people through its gates. A person rarely enters all 17 stages in neat order, and a major life crisis can launch a new, deeper cycle at any age.
+In [transpersonal psychology](/what-is-transpersonal-psychology/) and holotropic [breathwork](/holotropic-breathwork-weekends/), the monomyth works as an inner map. Psychiatrist [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) called it a "complex archetypal sequence" because non-ordinary states of consciousness repeatedly carry people through its gates. A person rarely enters all 17 stages in neat order, and a major life crisis can launch a new, deeper cycle at any age.
 
 ## Departure: Hearing and Refusing the Call
 

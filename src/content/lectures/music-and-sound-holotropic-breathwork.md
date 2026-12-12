@@ -20,11 +20,11 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/19iRJZHANz7cloT6Cg6GwikU_W9tIzdd8CFCslBiC2o4/edit
 ---
-Long before language develops, the human body knows rhythm. In the womb, a growing nervous system rests inside the steady pulse of the maternal heartbeat, echoing a cosmos set in motion by vibration. When drums, flutes, and human voices fill a breathwork room, they speak directly to that pre-verbal memory. In Holotropic Breathwork, carefully sequenced sound acts as the primary energetic container, guiding breathers safely through non-ordinary states of consciousness from initial activation to quiet integration.
+Long before language develops, the human body knows rhythm. In the womb, a growing nervous system rests inside the steady pulse of the maternal heartbeat, echoing a cosmos set in motion by vibration. When drums, flutes, and human voices fill a breathwork room, they speak directly to that pre-verbal memory. In [Holotropic Breathwork](/holotropic-breathwork-weekends/), carefully sequenced sound acts as the primary energetic container, guiding breathers safely through non-ordinary states of consciousness from initial activation to quiet integration.
 
 ## Why Rhythm and Sound Induce Non-Ordinary Consciousness
 
-Human brains naturally synchronise their neural oscillations with steady external rhythms. Across millennia, shamans and ceremonial leaders have used this biological responsiveness to induce trance and ecstasy in healing rituals and rites of passage. When Stanislav and Christina Grof created Holotropic Breathwork, they drew on indigenous ceremonial practices worldwide, observing how specific sonic textures steer awareness across inner thresholds. Shipibo healers in the Amazon, for instance, sing *icaros* during ayahuasca ceremonies to guide participants through shifting states of consciousness.
+Human brains naturally synchronise their neural oscillations with steady external rhythms. Across millennia, shamans and ceremonial leaders have used this biological responsiveness to induce trance and ecstasy in healing rituals and rites of passage. When Stanislav and Christina [Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) created Holotropic Breathwork, they drew on indigenous ceremonial practices worldwide, observing how specific sonic textures steer awareness across inner thresholds. Shipibo healers in the Amazon, for instance, sing *icaros* during ayahuasca ceremonies to guide participants through shifting states of consciousness.
 
 Cross-cultural trance traditions converge on similar acoustic instruments:
 

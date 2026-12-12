@@ -21,11 +21,11 @@ source: >-
 ---
 Few subjects generate as many books, films, and silent wounds as love, yet classical clinical psychology spoke remarkably little about it. Even after Sigmund Freud observed that psychoanalysis cures through love, mainstream manuals preferred neutral technical language over the word *love*, nervous of confusing clinical care with romantic sentiment or personal need.
 
-For transpersonal psychotherapy, however, love is neither a sentimental extra nor a private affair left outside the consulting room. Most people enter therapy because something around love has hurt them: abandonment, emotional or physical betrayal, or a childhood marked by scarcity or distorted affection. As basic to human survival as food and water, love shapes both the wounds clients bring into therapy and the relational field in which healing becomes possible.
+For [transpersonal psychotherapy](/lectures/foundations-of-transpersonal-psychotherapy/), however, love is neither a sentimental extra nor a private affair left outside the consulting room. Most people enter therapy because something around love has hurt them: abandonment, emotional or physical betrayal, or a childhood marked by scarcity or distorted affection. As basic to human survival as food and water, love shapes both the wounds clients bring into therapy and the relational field in which healing becomes possible.
 
 ## 1\. Beyond Sentiment: Love as a State of Consciousness
 
-Everyday language uses a single word for wildly different inner realities: desperate craving, fiery passion, polite fondness, and quiet compassion. To clear away that confusion, transpersonal psychology distinguishes passing emotion from **love as a state of consciousness**.
+Everyday language uses a single word for wildly different inner realities: desperate craving, fiery passion, polite fondness, and quiet compassion. To clear away that confusion, [transpersonal psychology](/what-is-transpersonal-psychology/) distinguishes passing emotion from **love as a state of consciousness**.
 
 Using Richard Moss's *Mandala of Being* as an experiential compass, ordinary survival fears circle the outer rim of the mandala, where the mind replays past injuries and rehearses future threats. Landing in the centre, inside the immediate present moment, quiets compulsive judgement and reveals a spacious clarity described across contemplative traditions and near-death testimonies as pure light and love.
 

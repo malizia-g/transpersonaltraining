@@ -20,7 +20,7 @@ source: >-
 ---
 While inanimate matter drifts toward heat death, living organisms build greater internal complexity and coherence. Plants harvest sunlight through photosynthesis, and animals breathe oxygen to charge cellular mitochondria, turning respiration into the engine of movement, perception, and thought.
 
-In 1907, French philosopher Henri Bergson named this current *creative evolution*. Extending Bergson's insight into transpersonal psychology and integral philosophy, **Creative Evolution 2.0** asks a practical question: what "tools of evolution" have carried human awareness this far, and how can people use them deliberately today?
+In 1907, French philosopher Henri Bergson named this current *creative evolution*. Extending Bergson's insight into [transpersonal psychology](/what-is-transpersonal-psychology/) and integral philosophy, **Creative Evolution 2.0** asks a practical question: what "tools of evolution" have carried human awareness this far, and how can people use them deliberately today?
 
 Across twenty million years of hominid development, one law repeats: whenever the body is freed from a mechanical burden, that liberated capacity becomes an organ of awareness and creation. Roughly 1.5 million years ago, *Homo erectus* stood upright, freeing the hands to shape tools, build shelters, and eventually engineer the modern world.
 
@@ -30,9 +30,9 @@ Further revolutions followed. Agriculture expanded small matriarchal bands into 
 
 ## The Reality Editor and the Inner Universe
 
-To map how growth accelerates or stalls, Creative Evolution 2.0 uses Ken Wilber's four-quadrant integral model: the inner singular world of **I**, the relational world of **We**, the objective world of **It**, and the systemic world of **Its**. Across all four, evolution carries one aim: becoming more real.
+To map how growth accelerates or stalls, Creative Evolution 2.0 uses [Ken Wilber](/lectures/ken-wilber-integral-theory/)'s four-quadrant integral model: the inner singular world of **I**, the relational world of **We**, the objective world of **It**, and the systemic world of **Its**. Across all four, evolution carries one aim: becoming more real.
 
-Inside the "I" quadrant, people witness experience through what Gregory Bateson called a "reality editor": an unconscious filter shaped by language, family history, culture, and early trauma. Grammatical gender alone alters how reality feels; in Russian, the sun is neuter and the moon feminine, whereas in Lithuanian the sun is feminine and the moon masculine, inverting childhood archetypes. Stanislav Grof added that birth trauma imprints four Basic Perinatal Matrices onto perception, forming the architecture of psychopathology.
+Inside the "I" quadrant, people witness experience through what Gregory Bateson called a "reality editor": an unconscious filter shaped by language, family history, culture, and early trauma. Grammatical gender alone alters how reality feels; in Russian, the sun is neuter and the moon feminine, whereas in Lithuanian the sun is feminine and the moon masculine, inverting childhood [archetypes](/lectures/archetypes/). [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) added that birth trauma imprints four Basic Perinatal Matrices onto perception, forming the architecture of psychopathology.
 
 Grof also compared the brain to a television set receiving signals. When perception narrows, adults stay stuck on one repetitive channel, watching an endless home-theatre film called *My Life* as simultaneous director, writer, and actor. Childhood days stretch wide with novelty; adult decades collapse into *samsara* or *Groundhog Day*.
 
@@ -86,7 +86,7 @@ Creative Evolution 2.0 joins Western developmental psychology with Eastern spiri
 
 Even the finest map stalls without energy and healing. Like a luxury car missing an ignition key, fuel, driving skill, a navigator, and a road, insight fails while blockages remain. Clearing those obstacles is the work of **Primordial Psychotherapy**, twelve ancient practices of soul care predating Freud and Breuer:
 
-* **Shamanic soul retrieval and rhythm:** Reclaiming split-off vitality through drumming at 120 to 180 beats per minute, echoing the fetal heartbeat of the first perinatal matrix.  
+* **Shamanic soul retrieval and rhythm:** Reclaiming split-off vitality through drumming at 120 to 180 beats per minute, echoing the fetal heartbeat of the first [perinatal matrix](/lectures/perinatal-matrices-death-and-rebirth/).  
 * **Pagan dream temples and archetypes:** Asclepian sleep sanctuaries, myths, and animation speaking directly to the pre-rational soul.  
 * **Presence and Focusing:** Carl Rogers' undivided attention and Eugene Gendlin's finding that felt self-contact outweighs therapeutic school or technique.  
 * **The "All Is Well" state:** Transmitted in Tibetan Dzogchen (*Kuntu Zangpo*) and cosmic humour, loosening anxious fixation on minor crises.  
@@ -100,7 +100,7 @@ What fuels all these tracks? Traditions call this energy *kundalini*, *prana*, *
 Reducing life to Campbell's single formula, however, creates two distortions. First, it feeds **global media slavery**: reality factories such as Hollywood, Disneyland, Las Vegas, and click-driven algorithms flatten complexity into predictable clashes of hero against villain. Second, it obscures three distinct classes of heroic journeys:
 
 1. **The Mythical Journey:** Stepping beyond tribal conformity to forge an individual identity.  
-2. **The Existential Journey:** Confronting choice, doubt, freedom, and responsibility (Kierkegaard, Dostoevsky, Jungian individuation) across six life tracks: the **Champion** (vertical mastery), the **Healer** (clearing trauma), **Relationships**, the **Artist/Creator** (self-expression), the **Realiser** (science, enterprise, and civic building), and the **Tightrope Walker** (dynamic balance).  
+2. **The Existential Journey:** Confronting choice, doubt, freedom, and responsibility (Kierkegaard, Dostoevsky, Jungian [individuation](/lectures/analytical-psychology-c-g-jung/)) across six life tracks: the **Champion** (vertical mastery), the **Healer** (clearing trauma), **Relationships**, the **Artist/Creator** (self-expression), the **Realiser** (science, enterprise, and civic building), and the **Tightrope Walker** (dynamic balance).  
 3. **The Spiritual Journey:** Dissolving ego boundaries into non-dual awakening, charted by Roger Walsh, Grof, Mindell, Wilber, and Michael Murphy.
 
 Practitioners collapse these three classes because all three share one skeleton: Grof's four Basic Perinatal Matrices, from oceanic unity (BPM I) and Saturnian entrapment (BPM II) to Plutonian death-rebirth struggle (BPM III) and luminous emergence (BPM IV). Moving through these archetypes in safe non-ordinary states converts terror into conscious mastery.

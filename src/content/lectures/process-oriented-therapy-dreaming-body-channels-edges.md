@@ -22,7 +22,7 @@ source: >-
 ---
 Most medical and psychological models treat a headache, a sudden argument, or chronic exhaustion as a fault to eliminate. **Process Oriented Therapy**, widely known as **Process Work**, begins from a different premise: everything in human experience is a flowing process rather than a static condition, and even the most stubborn disturbance already carries the seed of its own resolution.
 
-Founded in the late 1960s and early 1970s by Arnold Mindell, a trained physicist who later qualified as a Jungian psychoanalyst in Switzerland, Process Work brings together depth psychology, quantum physics, Taoism, shamanic traditions, and meditation. Where classical analysis often looks backward for causes inside an individual personality structure, Process Oriented Therapy tracks the live flow of signals unfolding moment by moment in a person, a relationship, or a group.
+Founded in the late 1960s and early 1970s by Arnold Mindell, a trained physicist who later qualified as a Jungian psychoanalyst in Switzerland, Process Work brings together depth psychology, quantum physics, Taoism, shamanic traditions, and [meditation](/lectures/meditation-and-heart-based-therapy/). Where classical analysis often looks backward for causes inside an individual personality structure, Process Oriented Therapy tracks the live flow of signals unfolding moment by moment in a person, a relationship, or a group.
 
 In Mindell's writing, particularly in *Quantum Mind*, human connection resembles quantum entanglement: once two particles interact, they remain linked regardless of distance. Applied clinically, this worldview treats inner states, bodily symptoms, night dreams, and collective social tensions as strands of a single informational field.
 
@@ -87,7 +87,7 @@ By stepping carefully across the edge and physically or imaginatively embodying 
 Process Work also distinguishes **acute situational symptoms** from **chronic conditions**:
 
 * **Acute symptoms** respond to an immediate, present-day situation demanding attention now.  
-* **Chronic symptoms**, enduring or recurring across decades, function like **Zen koans**: unsolvable riddles such as *"What is the sound of one hand clapping?"* or *"What did your face look like before your parents were born?"* Analysed strictly through logical fixes, a chronic pattern frustrates every quick remedy. Approached with sustained curiosity, it slowly discloses a deeper personal or family myth driving the course of a life, turning a painful recurrence into part of individuation.
+* **Chronic symptoms**, enduring or recurring across decades, function like **Zen koans**: unsolvable riddles such as *"What is the sound of one hand clapping?"* or *"What did your face look like before your parents were born?"* Analysed strictly through logical fixes, a chronic pattern frustrates every quick remedy. Approached with sustained curiosity, it slowly discloses a deeper personal or family myth driving the course of a life, turning a painful recurrence into part of [individuation](/lectures/analytical-psychology-c-g-jung/).
 
 ## 4\. Sensory-Based Information and the Six Perceptual Channels
 

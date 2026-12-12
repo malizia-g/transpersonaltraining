@@ -25,7 +25,7 @@ Modern diagnostic manuals have grown from a handful of psychiatric disorders in 
 >
 > *— Prof. Jure Biechonski*
 
-Effective transpersonal psychotherapy does not ignore mainstream approaches or rush straight into spiritual language. It understands how behavioural first aid, humanistic holism, and subconscious work fit together like floors of a single building, starting wherever the person actually walks in.
+Effective [transpersonal psychotherapy](/lectures/foundations-of-transpersonal-psychotherapy/) does not ignore mainstream approaches or rush straight into spiritual language. It understands how behavioural first aid, humanistic holism, and subconscious work fit together like floors of a single building, starting wherever the person actually walks in.
 
 ## 1\. Symptoms, Triggers, and Emotional Causes
 
@@ -37,7 +37,7 @@ Beneath depression often sits unexpressed anger that a child was never allowed t
 
 ### Entering at the Ground Floor
 
-If psychotherapy is a multi-storey building, cognitive-behavioural work sits on the ground floor and transpersonal psychology is the penthouse. To reach the penthouse, you enter through the ground floor. A distressed client seeking "McDonald's therapy" for panic attacks does not need talk of spirits or incense; they need a therapist willing to enter their belief system first rather than imposing a spiritual worldview on them.
+If psychotherapy is a multi-storey building, cognitive-behavioural work sits on the ground floor and [transpersonal psychology](/what-is-transpersonal-psychology/) is the penthouse. To reach the penthouse, you enter through the ground floor. A distressed client seeking "McDonald's therapy" for panic attacks does not need talk of spirits or incense; they need a therapist willing to enter their belief system first rather than imposing a spiritual worldview on them.
 
 > "The aim of therapy is to give the person permission to feel. To do a therapy session without feelings is like trying to make an omelette without an egg."
 >

@@ -19,7 +19,7 @@ source: >-
 ---
 Public debate around **psychedelics, expanded states, and therapy** frequently swings between extremes: outright criminalization on one side, and breathless promises of overnight cures on the other. Clinical observation points to something far steadier and more demanding. Substances alone do not repair psychological trauma or rewrite a human life. What determines whether an expanded state opens genuine insight or causes destabilization is the container holding it: preparation, dosage, setting, harm reduction, therapeutic alliance, and unhurried integration afterward.
 
-For clinicians and practitioners working with transpersonal maps of the psyche, psychedelic experiences sit beside Holotropic Breathwork, deep meditation, and spontaneous spiritual crises as varieties of non-ordinary consciousness. Understanding both their ancient lineage and their acute clinical risks is essential for working ethically in this territory.
+For clinicians and practitioners working with transpersonal maps of the psyche, psychedelic experiences sit beside [Holotropic Breathwork](/holotropic-breathwork-weekends/), deep [meditation](/lectures/meditation-and-heart-based-therapy/), and spontaneous spiritual crises as varieties of non-ordinary consciousness. Understanding both their ancient lineage and their acute clinical risks is essential for working ethically in this territory.
 
 ## Prohibition, Entheogens, and the Forgotten Lineage
 
@@ -31,7 +31,7 @@ Vocabulary clarifies the stakes. Psychiatric researcher Humphry Osmond coined **
 
 Sixteenth-century physician Paracelsus stated the rule that modern toxicology still confirms: the dose makes the poison. Across multi-criteria comparative harm assessments weighing mortality, organ damage, addiction, injury, and social cost, classic psychedelics such as psilocybin and LSD consistently rank far below alcohol and stimulants, while modern clinical imaging suggests they act not by supercharging cortical chatter, but by temporarily dampening the brain's everyday perceptual filters so wider psychic material surfaces.
 
-When mid-twentieth-century pioneers entered the field (Albert Hofmann isolating LSD, Stanislav Grof documenting thousands of sessions in Prague before creating Holotropic Breathwork in 1970, and Walter Pahnke's 1962 Good Friday Experiment showing mystical openness persisting thirty years later), they also uncovered the shadow side. The collapse of Timothy Leary and Richard Alpert's unstructured commune at Millbrook demonstrated starkly that repeated unsupervised tripping without disciplined ethical containers leads rapidly to grandiosity, chaos, and social rupture.
+When mid-twentieth-century pioneers entered the field (Albert Hofmann isolating LSD, [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) documenting thousands of sessions in Prague before creating Holotropic Breathwork in 1970, and Walter Pahnke's 1962 Good Friday Experiment showing mystical openness persisting thirty years later), they also uncovered the shadow side. The collapse of Timothy Leary and Richard Alpert's unstructured commune at Millbrook demonstrated starkly that repeated unsupervised tripping without disciplined ethical containers leads rapidly to grandiosity, chaos, and social rupture.
 
 ## Why Context Decides Everything: Recreational, Shamanic, and Clinical Containers
 
@@ -106,7 +106,7 @@ For clients carrying unintegrated sessions from years earlier (sometimes burdene
 
 ## Spiritual Bypassing, Ego Inflation, and Distinguishing Psychosis
 
-Expanded states carry distinct psychological hazards. The most pervasive is **spiritual bypassing** paired with **ego inflation**: returning from cosmic unity convinced one has outgrown ordinary accountability, emotional repair, or humility. Paradoxically, someone may proclaim universal oneness while remaining cold, grandiose, or unwilling to repair strained family ties. Practitioners also watch closely for *ontological shock*, where an abrupt shattering of lifelong religious or strictly materialist beliefs leaves identity temporarily untethered.
+Expanded states carry distinct psychological hazards. The most pervasive is **[spiritual bypassing](/lectures/spiritual-emergency/)** paired with **ego inflation**: returning from cosmic unity convinced one has outgrown ordinary accountability, emotional repair, or humility. Paradoxically, someone may proclaim universal oneness while remaining cold, grandiose, or unwilling to repair strained family ties. Practitioners also watch closely for *ontological shock*, where an abrupt shattering of lifelong religious or strictly materialist beliefs leaves identity temporarily untethered.
 
 Finally, clinicians working across expanded states must know how to distinguish three distinct presentations that conventional medicine often lumps indiscriminately into a single label:
 

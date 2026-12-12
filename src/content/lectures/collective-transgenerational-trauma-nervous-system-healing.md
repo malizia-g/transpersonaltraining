@@ -37,7 +37,7 @@ Drawing on Stephen Porges's **polyvagal theory**, clinicians map these survival 
 * **Sympathetic Hyperactivation (Stuck On):** Above the balanced window, the nervous system stays braced for threat, manifesting as chronic anxiety, restlessness, hyper-productivity, or sleeplessness. Doing fifty things an hour often serves to outrun frozen pain underneath.  
 * **Dorsal Parasympathetic Shutdown (Stuck Off):** Below the window, when fighting or fleeing fails, the organism collapses into conservation, showing up as numbness, flatness, brain fog, digestive sluggishness, or immobilising depression.
 
-As Gabor Maté stresses, these responses are never random defects; they are intelligent adaptations that once kept a younger self alive. The difficulty arises later in adulthood, when protective shutdown continues running long after the danger has ended, blocking both feeling and **post-traumatic learning**: the maturity that arrives only once a wound has actually been digested.
+As Gabor Maté stresses, these responses are never random defects; they are intelligent adaptations that once kept a younger self alive. The difficulty arises later in adulthood, when protective shutdown continues running long after the danger has ended, blocking both feeling and **[post-traumatic learning](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/)**: the maturity that arrives only once a wound has actually been digested.
 
 ## 2\. Personal, Ancestral, and Collective Fields
 
@@ -51,7 +51,7 @@ Bert Hellinger's systemic work views consciousness not as something trapped sole
 
 Children enter a family and culture as loyal members long before they can think critically. Every society quietly encodes survival lessons in unwritten rules: cultures where suffering and heavy burdens are worn as badges of honour while wealth brings shame; cultures where complaining is encouraged and blame falls on external authorities; or stoic societies where pain must never be named aloud.
 
-Because loyalty keeps a child safe inside the tribe, people instinctively absorb unresolved parental burdens and historical scripts as if they were personal fate. Someone raised around a volatile yet deeply loved parent can spend adulthood trying to reconcile warmth and danger, unable to separate affection from harm. When couples marry across formerly warring nations or sharply contrasting cultural traditions, invisible ancestral programmes often collide beneath their personal love.
+Because loyalty keeps a child safe inside the tribe, people instinctively absorb unresolved parental burdens and historical scripts as if they were personal fate. Someone raised around a volatile yet deeply loved parent can spend adulthood trying to reconcile warmth and danger, unable to separate affection from harm. When couples marry across formerly warring nations or sharply contrasting cultural traditions, invisible [ancestral programmes](/lectures/family-constellations/) often collide beneath their personal love.
 
 ## 3\. Absences, Cultural Silence, and Historical Repetition
 

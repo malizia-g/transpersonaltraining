@@ -18,7 +18,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1cyzActeicb9PtGF-S4DrTsOc6FCNy1w5b52RTajYci0/edit
 ---
-Biotransenergetics (BTE) is an integral transpersonal psychology and therapeutic methodology built on a clear observation: human beings are always in a trance. Here, a trance is not a theatrical altered state; it is the total pattern of posture, breath, emotion, thought, and relational field inhabited at any moment. Someone locked in resentment or self-doubt occupies a contracted trance, whereas someone open to stillness or curiosity occupies an expanded one. Practising Biotransenergetics means recognising your current trance and shifting consciously from contraction toward harmony.
+Biotransenergetics (BTE) is an integral [transpersonal psychology](/what-is-transpersonal-psychology/) and therapeutic methodology built on a clear observation: human beings are always in a trance. Here, a trance is not a theatrical altered state; it is the total pattern of posture, breath, emotion, thought, and relational field inhabited at any moment. Someone locked in resentment or self-doubt occupies a contracted trance, whereas someone open to stillness or curiosity occupies an expanded one. Practising Biotransenergetics means recognising your current trance and shifting consciously from contraction toward harmony.
 
 The name encodes three foundational commitments:
 
@@ -57,7 +57,7 @@ Human experience unfolds across five interconnected levels, each acting as a doo
 4. **Mental Body**: Divided into the *lower mind* (memories, beliefs, judgements, paradigms, conditioned ideas) and the *higher mind* (insights, intuitions, symbolic visions).  
 5. **Spiritual Level**: The centre or inner "home" characterised by a sense of unity, interconnectedness, and transpersonal presence.
 
-A practical tool built on this map is the **Organismic Constellation**. Practitioners draw five concentric circles and record what is present at each level before and after breathwork, meditation, or daily activity. By noting *"I am watching my tension, my emotion, my thought, so I am not them,"* a person disidentifies from contracted states while staying rooted in sensation.
+A practical tool built on this map is the **Organismic Constellation**. Practitioners draw five concentric circles and record what is present at each level before and after [breathwork](/holotropic-breathwork-weekends/), [meditation](/lectures/meditation-and-heart-based-therapy/), or daily activity. By noting *"I am watching my tension, my emotion, my thought, so I am not them,"* a person disidentifies from contracted states while staying rooted in sensation.
 
 ### The Threefold Circuit: Doer, Feeler, and Knower
 
@@ -119,7 +119,7 @@ From that ground, the therapeutic process unfolds through the **Secondary Circle
 
 ### Shadow Integration Without Spiritual Bypassing
 
-Biotransenergetics guards explicitly against **spiritual bypassing**, where meditation or lofty concepts are used to rise above pain while leaving personal trauma untouched. Instead of moving only upward into transcendent stillness, BTE moves *both ways, up and down*, bringing awareness directly into the shadow.
+Biotransenergetics guards explicitly against **[spiritual bypassing](/lectures/spiritual-emergency/)**, where meditation or lofty concepts are used to rise above pain while leaving personal trauma untouched. Instead of moving only upward into transcendent stillness, BTE moves *both ways, up and down*, bringing awareness directly into the shadow.
 
 Moving beyond the analytical question *"Why do I feel this way?"* (which traps the mind in circular storytelling), the practitioner invites the client to ask *"Who is feeling this?"* Tracing a somatic contraction or fear back along the breath brings an excluded subpersonality or wounded child onto the stage. Through direct, present-tense dialogue, the client expresses what was silenced, closes the unfinished emotional circle, and then calls upon broader transpersonal qualities (such as the Great Mother, the Warrior, or the Wise Elder) to anchor a renewed sense of dignity.
 
@@ -128,7 +128,7 @@ Moving beyond the analytical question *"Why do I feel this way?"* (which traps t
 To place individual healing inside a wider cosmos, Biotransenergetics maps three concentric spheres:
 
 * **Microcosm**: The fivefold Organismic Self of the individual.  
-* **Mesocosm**: The shared relational *we-space* ("me, you, and the field"), populated by personal subpersonalities (*stereotypes*, or chronic ego-identifications such as the victim or rebel) alongside universal **archetypes**.  
+* **Mesocosm**: The shared relational *we-space* ("me, you, and the field"), populated by personal subpersonalities (*stereotypes*, or chronic ego-identifications such as the victim or rebel) alongside universal **[archetypes](/lectures/archetypes/)**.  
 * **Macrocosm**: The Essential Matrices, or the Self as the unifying totality.
 
 Archetypes are **forms without content**, organising fields comparable to a magnetic field that arranges iron filings while remaining invisible itself. In lived experience they manifest as **archetypal images** and elemental currents of spiritual power (*Axé*): the endurance of Earth, the regenerative tide of Salt Water, the upright justice of Fire and Mountain, the vitality of the Forest, the creative flow of Fresh Water, the freedom of Air, the clarity of Child and Elder, and the unifying light of the Sun.

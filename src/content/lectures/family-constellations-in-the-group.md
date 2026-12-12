@@ -19,7 +19,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1qEvQ6i5Q2WbTae0zLK7Tf8HQ16OS4v0MlYh2qM55q3A/edit
 ---
-People often enter psychotherapy having already worked hard on their personal history through talk therapy, meditation, or breathwork, only to find certain anxieties, relational blocks, or bodily symptoms stubbornly unchanged. When a pattern resists individual resolution, it is frequently because the person is not holding that weight for themselves alone. Out of unconscious loyalty and love, descendants carry unprocessed grief, fear, or guilt on behalf of parents, grandparents, or excluded ancestors.
+People often enter psychotherapy having already worked hard on their personal history through talk therapy, [meditation](/lectures/meditation-and-heart-based-therapy/), or [breathwork](/holotropic-breathwork-weekends/), only to find certain anxieties, relational blocks, or bodily symptoms stubbornly unchanged. When a pattern resists individual resolution, it is frequently because the person is not holding that weight for themselves alone. Out of unconscious loyalty and love, descendants carry unprocessed grief, fear, or guilt on behalf of parents, grandparents, or excluded ancestors.
 
 Family Constellations work addresses this hidden architecture directly. By externalising a family or personal system in physical space, through group representatives or mapped floor markers, systemic dynamics that normally operate outside conscious awareness become visible and tangible. What was frozen in silence can be acknowledged, placed back where it belongs, and allowed to move again so that life force flows forward rather than remaining bound to the past.
 
@@ -47,7 +47,7 @@ At the heart of group constellations is a phenomenon early practitioner Albrecht
 
 In a group constellation, a client briefly outlines factual family events and chooses peers to stand in for themselves, family members, ancestors, or abstract elements such as a symptom, a destabilising event, or an emotion. Facilitators often work "blind," withholding identities from representatives so that conscious stereotypes about how a mother, father, or soldier ought to feel do not interfere. Stripped of narrative expectations, representatives use their own bodies as precision instruments.
 
-Drawing on transpersonal psychology and Rosemary Anderson's typology of intuition, representative perception unfolds across several distinct channels:
+Drawing on [transpersonal psychology](/what-is-transpersonal-psychology/) and Rosemary Anderson's typology of intuition, representative perception unfolds across several distinct channels:
 
 * **Sensory, kinesthetic, and visceral awareness**: Representatives notice sudden heaviness, nausea, tightness in the throat, cold hands, an urge to crouch, turn away, or collapse, and involuntary shifts in breath.  
 * **Systemic spatial awareness**: Where one stands in relation to others carries immediate diagnostic weight. Looking at the floor can signal an unspoken connection to the dead; standing between parents signals triangular entanglement; standing in front of a parent places the child in a caretaker role.  
@@ -55,7 +55,7 @@ Drawing on transpersonal psychology and Rosemary Anderson's typology of intuitio
 * **Resonance through personal wounds**: Representatives are frequently drawn into roles that echo patterns in their own lineages, much like one cello string vibrating in sympathetic resonance when another string sounds the same note.  
 * **Direct knowing, imagery, and spiritual stillness (*ruach*)**: Fragments of visual imagery, spontaneous sentences, songs, or a spacious soul-level stillness (described in Kabbalistic terms as *ruach*, or wind and spirit) emerge without logical deduction.
 
-Crucially, even feeling nothing, blankness, or disconnection is valuable systemic data. In families marked by war, shock, or taboo, numbness is precisely how survival was maintained. When a representative or observer feels spaced out or unable to connect, they are often registering dissociation embedded in the system itself.
+Crucially, even feeling nothing, blankness, or disconnection is valuable systemic data. In families marked by war, shock, or taboo, numbness is precisely how survival was maintained. When a representative or observer feels spaced out or unable to connect, they are often registering [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) embedded in the system itself.
 
 ## The Orders of Love: Natural Laws of Systemic Balance
 
