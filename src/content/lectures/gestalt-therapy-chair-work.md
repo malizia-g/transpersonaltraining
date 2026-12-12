@@ -1,10 +1,8 @@
 ---
 topic: 'Gestalt Therapy: Chair Work'
 title: 'Gestalt Therapy and Chair Work: Contact, Impasse, and Real-Time Change'
-seoTitle: 'Gestalt Therapy and Chair Work: Contact, Impasse & Change'
-description: >-
-  Discover how Gestalt therapy and chair work turn unfinished emotions, somatic
-  blocks, and internal conflicts into real contact and lasting personal change.
+seoTitle: 'Gestalt Therapy & the Empty Chair Technique'
+description: 'How Gestalt therapy and the empty chair technique turn unfinished emotions, somatic blocks and inner conflicts into real contact and lasting change.'
 keywords:
   - gestalt therapy chair work
   - empty chair technique

@@ -3,7 +3,7 @@ topic: Holotropic States of Consciousness and their Healing Potential
 title: >-
   Holotropic States of Consciousness: Breath, Brain Filters, and Healing
   Potential
-seoTitle: 'Holotropic States of Consciousness: Breath & Healing'
+seoTitle: 'Altered States of Consciousness: Holotropic Healing'
 description: >-
   Explore how holotropic states of consciousness, breath physiology, neural
   filter reduction, and transpersonal integration support lasting psychological

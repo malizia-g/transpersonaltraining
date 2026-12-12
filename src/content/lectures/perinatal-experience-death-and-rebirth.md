@@ -3,7 +3,7 @@ topic: 'Perinatal Experience, Death and Rebirth'
 title: >-
   Perinatal Experience, Death, and Rebirth: Waking Up from the Dream of
   Happiness
-seoTitle: 'Perinatal Experience, Death and Rebirth in Psychotherapy'
+seoTitle: 'Ego Death, Perinatal Experience and Rebirth'
 description: >-
   Explore how perinatal experience, death and rebirth shape ego death,
   non-ordinary states, holding space through constriction, and lasting

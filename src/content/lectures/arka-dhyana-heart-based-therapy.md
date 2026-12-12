@@ -3,7 +3,7 @@ topic: Meditation and Heart-Based Therapy (Arka Dhyana)
 title: >-
   Arka Dhyana and Heart-Based Therapy: Shifting from Thinking Mind to Heart
   Consciousness
-seoTitle: 'Arka Dhyana & Heart-Based Therapy: Intuitive Meditation'
+seoTitle: 'Arka Dhyana, Heart Coherence & Heart-Based Therapy'
 description: >-
   Explore Arka Dhyana intuitive meditation, Srinivas Arka's six levels of
   consciousness, heart coherence, somatic emotional release, and Kundalini in

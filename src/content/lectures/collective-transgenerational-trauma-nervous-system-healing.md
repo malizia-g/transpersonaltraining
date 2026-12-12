@@ -3,11 +3,8 @@ topic: Collective and Transgenerational Trauma
 title: >-
   Collective and Transgenerational Trauma: Nervous Systems, Cultural Silence,
   and Systemic Healing
-seoTitle: 'Collective & Transgenerational Trauma: How It Heals'
-description: >-
-  How wars, migration, and cultural silence pass trauma across generations, why
-  nervous systems freeze, and how witnessed group containers support real
-  healing.
+seoTitle: 'Intergenerational & Collective Trauma: How It Heals'
+description: 'How wars, migration and cultural silence pass intergenerational trauma down the line, why nervous systems freeze, and how group containers support healing.'
 keywords:
   - Collective and Transgenerational Trauma
   - generational trauma healing
@@ -48,7 +45,7 @@ Bert Hellinger's systemic work views consciousness not as something trapped sole
 
 1. **The Individual Field:** Experiences lived directly in one's own body and biography.  
 2. **The Group Field:** Immediate communities whose nervous systems co-regulate or dysregulate together.  
-3. **The Ancestral Field:** The transgenerational family memory of parents, grandparents, and great-grandparents.  
+3. **The Ancestral Field:** The transgenerational family memory of parents, grandparents, and great-grandparents, where intergenerational trauma is carried.  
 4. **The Cultural and Religious Field:** Shared national, linguistic, or faith norms dictating what feels normal, noble, or taboo.  
 5. **The Wider Field of Nature and Unity Consciousness:** Ecological and spiritual belonging larger than any human division.
 

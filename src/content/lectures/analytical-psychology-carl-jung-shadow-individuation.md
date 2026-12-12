@@ -3,10 +3,8 @@ topic: Analytical Psychology (C. G. Jung)
 title: >-
   Analytical Psychology (C. G. Jung): Persona, Shadow, Archetypes, and
   Individuation
-seoTitle: 'Carl Jung''s Analytical Psychology: Shadow & Individuation'
-description: >-
-  Explore Carl Jung's analytical psychology: the four functions of the mind,
-  introversion and extraversion, persona, shadow, archetypes, and individuation.
+seoTitle: 'Jungian Psychology: Shadow, Archetypes & Individuation'
+description: 'Jungian psychology explained: Carl Jung''s four functions, introversion and extraversion, persona, shadow, archetypes and individuation.'
 keywords:
   - Carl Jung analytical psychology
   - persona and shadow
