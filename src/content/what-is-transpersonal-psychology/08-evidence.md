@@ -1,7 +1,8 @@
 ---
 heading: Is Transpersonal Psychology Evidence-Based?
-blockquote: "Transpersonal psychology was the first field within psychology to publish research on mindfulness and Eastern spiritual practices, the first to pioneer studies on the potential value of psychedelics, and the first to conceptualize spirituality as a human capacity separate from religion."
-blockquote_source: International Journal of Transpersonal Studies, Aims & Scope
+quotes:
+  - text: "Transpersonal psychology was the first field within psychology to publish research on mindfulness and Eastern spiritual practices, the first to pioneer studies on the potential value of psychedelics, and the first to conceptualize spirituality as a human capacity separate from religion."
+    by: International Journal of Transpersonal Studies, Aims & Scope
 reviewedBy:
   - { name: "Manal Al-Hammadi", url: "/teachers/manal-al-hammadi/" }
   - { name: "Fabio Malizia" }

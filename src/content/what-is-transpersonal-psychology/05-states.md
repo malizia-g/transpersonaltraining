@@ -1,5 +1,9 @@
 ---
 heading: "Non-Ordinary and Altered States of Consciousness"
+quotes:
+  - text: "Before we fly to the spirits, let's make sure that our feet are firmly on the ground."
+    by: Prof. Jure Biechonski
+    url: /teachers/jure-biechonski/
 ---
 
 Much of what makes transpersonal psychology distinctive comes from its interest in **altered or non-ordinary states of consciousness**: the states reached in deep meditation, prayer, ritual, intense breathing, rhythmic music, near-death experiences or spontaneous spiritual crises.

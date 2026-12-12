@@ -1,5 +1,9 @@
 ---
 heading: How to Become a Transpersonal Therapist
+quotes:
+  - text: "It is not our knowledge, our intelligence, or our expertise that will be the most helpful thing to our clients, but our ability to be honest, true, and to express the finest qualities of love in the relationship with them."
+    by: Bernadette Blin
+    url: /teachers/bernadette-blin/
 ---
 
 There is no single route, but most serious trainings share three ingredients: **personal work** (you cannot guide others through experiences you have not explored yourself), **theory and clinical skills**, and **supervised practice**.

@@ -13,6 +13,11 @@ function person(p) {
   return { '@type': 'Person', name: p.name, ...(p.url ? { url: `${SITE}${p.url}` } : {}) };
 }
 
+// FAQ answers may hold Markdown links for the page; the JSON-LD gets plain text.
+function plain(md) {
+  return String(md || '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_]/g, '');
+}
+
 function faq() {
   try {
     const raw = fs.readFileSync(path.join(__dirname, 'content/what-is-transpersonal-psychology/11-faq.md'), 'utf-8');
@@ -67,7 +72,7 @@ module.exports = {
           mainEntity: items.map((i) => ({
             '@type': 'Question',
             name: i.q,
-            acceptedAnswer: { '@type': 'Answer', text: i.a },
+            acceptedAnswer: { '@type': 'Answer', text: plain(i.a) },
           })),
         });
       }

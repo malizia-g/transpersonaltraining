@@ -17,10 +17,43 @@ pageReviewers:
 ---
 
 {#- Every section is a Markdown file in src/content/what-is-transpersonal-psychology/,
-    rendered in filename order. 00 is the introduction, 11 the FAQ (its questions
-    also feed the FAQPage JSON-LD in what-is-transpersonal-psychology.11tydata.js).
+    rendered in filename order. 00 is the introduction and 01 the definition, both
+    always visible; every later section is a collapsible <details> (Google indexes
+    collapsed content like visible content). Each section's id is its filename
+    without number and extension (08-evidence.md -> #evidence), and a link to that
+    id opens it. 11 is the FAQ, whose questions also feed the FAQPage JSON-LD in
+    what-is-transpersonal-psychology.11tydata.js. A section may list `quotes`
+    (text, by, url) and `reviewedBy` (name, url) in its front matter.
     Links in the Markdown are written as site-root paths (/lectures/…); the
     path prefix is added by lib/prefix-markdown-links.js, so nothing to do here. #}
+{%- macro quotes(list) -%}
+{%- for q in list %}
+<blockquote>
+	<p>&ldquo;{{ q.text }}&rdquo;</p>
+	<p><em>— {% if q.url %}<a href="{{ q.url | url }}">{{ q.by }}</a>{% else %}{{ q.by }}{% endif %}</em></p>
+</blockquote>
+{%- endfor %}
+{%- endmacro %}
+{%- macro sectionBody(s) -%}
+{{ s.html | safe }}
+{%- if s.data.quotes %}{{ quotes(s.data.quotes) }}{% endif %}
+{%- if s.data.faq %}
+<div class="divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
+	{%- for item in s.data.faq %}
+	<details class="group py-5">
+		<summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+			<h3 style="margin:0" class="text-lg font-serif font-bold text-[color:var(--c-heading)]">{{ item.q }}</h3>
+			<i data-lucide="plus" class="w-5 h-5 mt-1 shrink-0 text-[color:var(--c-acc)] group-open:rotate-45 transition-transform"></i>
+		</summary>
+		<div class="mt-3">{{ item.a | markdown | safe }}</div>
+	</details>
+	{%- endfor %}
+</div>
+{%- endif %}
+{%- if s.data.reviewedBy %}
+<p class="text-sm text-[color:var(--c-body-dim)]">This section was reviewed by {{ people(s.data.reviewedBy) }}.</p>
+{%- endif %}
+{%- endmacro %}
 {%- macro people(list) -%}
 {%- for p in list -%}
 {%- if not loop.first %}{% if loop.last %} and {% else %}, {% endif %}{% endif -%}
@@ -64,61 +97,66 @@ pageReviewers:
 	</div>
 </div>
 
-{% for s in sections %}
-{%- set html = s.html %}
-{%- if loop.first %}
+{%- set intro = sections[0] %}
+{%- set definition = sections[1] %}
 <section class="py-12 bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
 	<div class="container mx-auto px-6">
 		<div class="max-w-3xl mx-auto text-center text-lg text-[color:var(--c-body-dim)] leading-relaxed">
-			{{ html | safe }}
+			{{ intro.html | safe }}
 			{%- if pageAuthors %}
 			<p class="mt-6 text-sm">Written by {{ people(pageAuthors) }}{% if pageReviewers %} · Reviewed by {{ people(pageReviewers) }}{% endif %}</p>
 			{%- endif %}
 		</div>
 	</div>
 </section>
-{%- else %}
-<section class="py-16 {{ 'bg-[color:var(--c-paper-hi)]' if loop.index is even else 'bg-[color:var(--c-paper)]' }}">
+
+<section id="{{ definition.filename.slice(3, -3) }}" class="scroll-mt-24 py-16 bg-[color:var(--c-paper-hi)]">
 	<div class="container mx-auto px-6">
 		<div class="max-w-4xl mx-auto">
-			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ s.data.heading }}</h2>
-			<div class="detail-prose">
-				{{ html | safe }}
-				{%- if s.data.blockquote %}
-				<blockquote class="border-l-4 border-[color:var(--c-acc)] pl-6 italic text-[color:var(--c-heading)] p4-display text-xl">
-					{{ s.data.blockquote }}
-				</blockquote>
-				<p class="text-sm text-[color:var(--c-body-dim)]">{{ s.data.blockquote_source }}</p>
-				{%- endif %}
-				{%- if s.data.reviewedBy %}
-				<p class="text-sm text-[color:var(--c-body-dim)]">This section was reviewed by {{ people(s.data.reviewedBy) }}.</p>
-				{%- endif %}
-				{%- if s.data.faq %}
-				<div class="divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
-					{%- for item in s.data.faq %}
-					<details class="group py-5">
-						<summary class="cursor-pointer list-none flex items-start justify-between gap-4">
-							<h3 style="margin:0" class="text-lg font-serif font-bold text-[color:var(--c-heading)]">{{ item.q }}</h3>
-							<i data-lucide="plus" class="w-5 h-5 mt-1 shrink-0 text-[color:var(--c-acc)] group-open:rotate-45 transition-transform"></i>
-						</summary>
-						<p class="mt-3">{{ item.a }}</p>
-					</details>
-					{%- endfor %}
-				</div>
-				{%- endif %}
-			</div>
-			{%- if loop.last %}
-			<div class="mt-10 flex flex-col sm:flex-row gap-4">
-				<a href="{{ '/training-overview/' | url }}" class="bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-heading)] px-6 py-3 font-medium tracking-wide transition-all text-center shadow-lg hover:shadow-xl">
-					Explore the Training Overview
-				</a>
-				<a href="{{ '/sample-lesson/' | url }}" class="border border-[color:var(--c-deep-40)] hover:border-[color:var(--c-sec)] text-[color:var(--c-heading)] hover:text-[color:var(--c-sec)] px-6 py-3 font-medium tracking-wide transition-all text-center">
-					Watch a Free Sample Lesson
-				</a>
-			</div>
-			{%- endif %}
+			<h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-8">{{ definition.data.heading }}</h2>
+			<div class="detail-prose">{{ sectionBody(definition) }}</div>
 		</div>
 	</div>
 </section>
-{%- endif %}
-{% endfor %}
+
+<section class="py-16 bg-[color:var(--c-paper)]">
+	<div class="container mx-auto px-6">
+		<div class="max-w-4xl mx-auto">
+			<div class="wtp-sections divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
+				{%- for s in sections %}{% if loop.index > 2 %}
+				<details id="{{ s.filename.slice(3, -3) }}" class="group scroll-mt-24">
+					<summary class="cursor-pointer list-none flex items-center justify-between gap-6 py-6">
+						<h2 class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)]">{{ s.data.heading }}</h2>
+						<i data-lucide="plus" class="w-6 h-6 shrink-0 text-[color:var(--c-acc)] group-open:rotate-45 transition-transform"></i>
+					</summary>
+					<div class="detail-prose pb-10">{{ sectionBody(s) }}</div>
+				</details>
+				{%- endif %}{% endfor %}
+			</div>
+
+			<div class="mt-12 flex flex-col sm:flex-row gap-4">
+				<a href="{{ '/training-overview/' | url }}" class="bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-heading)] px-6 py-3 font-medium tracking-wide transition-all text-center shadow-lg hover:shadow-xl">
+					Explore the Training Overview
+				</a>
+				<a href="{{ '/#contact' | url }}" class="border border-[color:var(--c-deep-40)] hover:border-[color:var(--c-sec)] text-[color:var(--c-heading)] hover:text-[color:var(--c-sec)] px-6 py-3 font-medium tracking-wide transition-all text-center">
+					Ask Us a Question
+				</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<script>
+	// Open the section a link points to (#evidence, #states…), on load and on
+	// in-page clicks, then scroll it into view.
+	(function () {
+		function openFromHash() {
+			var id = decodeURIComponent(location.hash.slice(1));
+			if (!id) return;
+			var el = document.getElementById(id);
+			if (el && el.tagName === 'DETAILS' && !el.open) { el.open = true; el.scrollIntoView(); }
+		}
+		window.addEventListener('hashchange', openFromHash);
+		openFromHash();
+	})();
+</script>

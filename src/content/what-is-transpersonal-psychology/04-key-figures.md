@@ -1,5 +1,9 @@
 ---
 heading: "Key Figures and Core Ideas"
+quotes:
+  - text: "The map is the menu and not the food itself. That means you cannot only read about it; you have to experience these states of consciousness."
+    by: Kati Wortelkamp
+    url: /teachers/kati-wortelkamp/
 ---
 
 Transpersonal psychology is not a single school but a family of approaches. These are the thinkers whose ideas shape it most, and where you can go deeper.

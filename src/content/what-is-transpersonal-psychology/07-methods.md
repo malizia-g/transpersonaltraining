@@ -1,5 +1,9 @@
 ---
 heading: "Transpersonal Therapy in Practice: Methods and Techniques"
+quotes:
+  - text: "In my view, transpersonal psychotherapy is the psychotherapeutic approach that uses states of consciousness purposefully in a therapeutic framework which should be transpersonal."
+    by: Gabriel Fernandez-Borsot, PhD
+    url: /teachers/gabriel-fernandez-borsot/
 ---
 
 **Transpersonal therapy** — also called transpersonal psychotherapy or, in a lighter form, transpersonal counselling — is not one technique but a constellation of methods held together by a shared view of the human being. A session might look like quiet conversation, guided imagery, bodywork, a dialogue between inner parts or a deep breathing process. What matters is the therapeutic relationship and how the experience is integrated afterwards.
