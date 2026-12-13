@@ -1,21 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://transpersonal-training.com/blog/how-transpersonal-psychology-differs/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/blog/the-history-of-transpersonal-psychology/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/blog/the-heros-journey-in-transpersonal-work/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://transpersonal-training.com/apply/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -24,11 +9,6 @@
     <loc>https://transpersonal-training.com/become-a-practice-client/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/blog/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://transpersonal-training.com/board-members/</loc>
@@ -76,16 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://transpersonal-training.com/lectures/art-therapy/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/aspects-of-trauma/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://transpersonal-training.com/lectures/biotransenergetics/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -96,22 +66,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://transpersonal-training.com/lectures/consciousness-self-and-ego/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://transpersonal-training.com/lectures/creative-evolution-2-0/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://transpersonal-training.com/lectures/emotions-shame-fear-guilt/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/ethics-holotropic-states/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -131,7 +91,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://transpersonal-training.com/lectures/heart-and-spiritual-activism-in-psychotherapy/</loc>
+    <loc>https://transpersonal-training.com/lectures/history-of-transpersonal-psychology/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -142,21 +102,6 @@
   </url>
   <url>
     <loc>https://transpersonal-training.com/lectures/hypnotherapy-and-the-inner-child/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/integral-education-for-inner-and-social-transformation/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/integration/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/ken-wilber-integral-theory/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -186,22 +131,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://transpersonal-training.com/lectures/preparation-and-integration-in-psychedelic-assisted-therapy/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://transpersonal-training.com/lectures/process-oriented-therapy/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/protection-and-self-care-in-healing-sessions/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/psychedelic-assisted-therapy-science-and-practice/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -236,11 +166,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://transpersonal-training.com/lectures/shamanism/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://transpersonal-training.com/lectures/spiritual-emergency/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -256,27 +181,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://transpersonal-training.com/lectures/supervision-in-psychedelic-assisted-therapy/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://transpersonal-training.com/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://transpersonal-training.com/lectures/the-enneagram-in-personality-psychopathology-and-psychotherapy/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://transpersonal-training.com/lectures/the-hero-s-journey/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/the-law-of-origin/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -38,6 +38,25 @@ ErrorDocument 410 /404.html
 RewriteEngine On
 
 
+# Lecture topics merged into the page of the subject they belong to (Dec 2026,
+# Topic column of the sheet), and the blog folded into the lecture pages.
+RewriteRule ^lectures/aspects-of-trauma/?$ https://transpersonal-training.com/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/ [R=301,L]
+RewriteRule ^lectures/preparation-and-integration-in-psychedelic-assisted-therapy/?$ https://transpersonal-training.com/lectures/psychedelics-in-therapy/ [R=301,L]
+RewriteRule ^lectures/supervision-in-psychedelic-assisted-therapy/?$ https://transpersonal-training.com/lectures/psychedelics-in-therapy/ [R=301,L]
+RewriteRule ^lectures/psychedelic-assisted-therapy-science-and-practice/?$ https://transpersonal-training.com/lectures/psychedelics-in-therapy/ [R=301,L]
+RewriteRule ^lectures/protection-and-self-care-in-healing-sessions/?$ https://transpersonal-training.com/lectures/practice-and-supervision/ [R=301,L]
+RewriteRule ^lectures/ethics-holotropic-states/?$ https://transpersonal-training.com/lectures/practice-and-supervision/ [R=301,L]
+RewriteRule ^lectures/consciousness-self-and-ego/?$ https://transpersonal-training.com/lectures/foundations-of-transpersonal-psychotherapy/ [R=301,L]
+RewriteRule ^lectures/integration/?$ https://transpersonal-training.com/lectures/holotropic-states-of-consciousness/ [R=301,L]
+RewriteRule ^lectures/heart-and-spiritual-activism-in-psychotherapy/?$ https://transpersonal-training.com/lectures/love-in-the-context-of-psychotherapy/ [R=301,L]
+RewriteRule ^lectures/the-law-of-origin/?$ https://transpersonal-training.com/lectures/shamanism/ [R=301,L]
+RewriteRule ^lectures/integral-education-for-inner-and-social-transformation/?$ https://transpersonal-training.com/lectures/ken-wilber-integral-theory/ [R=301,L]
+RewriteRule ^blog/the-history-of-transpersonal-psychology/?$ https://transpersonal-training.com/lectures/history-of-transpersonal-psychology/ [R=301,L]
+RewriteRule ^blog/the-heros-journey-in-transpersonal-work/?$ https://transpersonal-training.com/lectures/the-hero-s-journey/ [R=301,L]
+RewriteRule ^blog/how-transpersonal-psychology-differs/?$ https://transpersonal-training.com/what-is-transpersonal-psychology/#differs [R=301,NE,L]
+RewriteRule ^blog/the-medicine-wheel-and-the-cartography-of-the-shamanic-universe/?$ https://transpersonal-training.com/lectures/shamanism/ [R=301,L]
+RewriteRule ^blog/?$ https://transpersonal-training.com/resources/ [R=301,L]
+
 # ── §1 Public pages ──────────────────────────────────────────────
 # `/` → `/`, `/schedule/` → `/schedule/`, `/apply/` → `/apply/`: same path
 # on both sites, so no rule — nothing to redirect.
