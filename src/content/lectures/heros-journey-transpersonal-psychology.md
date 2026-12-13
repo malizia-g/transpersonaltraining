@@ -14,7 +14,7 @@ keywords:
   - crossing the return threshold
 credit: >-
   Based on lectures by Kati Wortelkamp and Lyudmila Skartsesku (Module 1,
-  06/02/2024), EastWest Transpersonal Training.
+  06/02/2024), with sections by Fabio Malizia, EastWest Transpersonal Training.
 source: >-
   https://docs.google.com/document/d/1SGUzmAqbl0gPS9oMEOmlyX4fJILqeT6jEGbln7kqI-Y/edit
 ---
@@ -86,6 +86,24 @@ The goal is becoming a master of two worlds, moving seamlessly between spiritual
 > "When you follow your bliss, and with bliss I mean the deep sense of being in it and doing what pushes out of your own existence, doors will open where you never thought there were gonna be doors."
 >
 > *— Joseph Campbell*
+
+## Nested Spirals: the Journey at Every Scale
+
+The monomyth is not a single map drawn once and put away. It repeats at every scale a life operates on, often several at once. The widest spiral is life-long: the kind of call that shows up as a lasting question about meaning or soul rather than a single event. Medium-sized spirals follow the passages everyone crosses whether they notice or not: birth, puberty, adult responsibility, parenthood, the midlife turn, old age, each with its own refusal, its own tests, its own return. Smaller still are the spirals set off by a single crisis, such as a diagnosis, a divorce or a bereavement, which run the whole cycle in months or years.
+
+And then there is the smallest scale: a single [Holotropic Breathing](/holotropic-breathwork-weekends/) session can compress the entire pattern (call, threshold, ordeal, return) into three or four hours. It is not a watered-down version of the "real" journey but the same structure, at a scale the nervous system can complete in an afternoon. This is why breathwork and other [non-ordinary-state practices](/lectures/holotropic-states-of-consciousness/) can accelerate developmental work rather than merely represent it. Jung, working the same territory, called this repeating cycle **individuation**: a spiral the psyche returns to again and again, each time at a deeper layer.
+
+## Why the Map Matters in Transpersonal Work
+
+For a therapist or facilitator, the map is a working tool, and arguably an ethical one. Most people in a genuine crisis of transformation do not experience it as a hero's journey; they experience it as something breaking. Without a map this reads as pathology or personal failure. With it, the same material becomes recognisable: this is the call, and what feels like falling apart is often an old structure loosening its grip so that something larger can take shape. That reframe gives a person leave to be where they are without rushing to fix it or being ashamed of it.
+
+The mentor's role deserves the same care. Campbell's mentors do not fight the hero's battles: they equip, they witness, and then they step back. A therapist who reassures too quickly, interprets too fast or steers away from what is difficult quietly denies the person their own death and rebirth. Breathwork, meditation and body-based work exist precisely so that the ordeal can be entered safely rather than avoided, like the ordeal-structures traditional cultures built into their initiation rites.
+
+This is also where the danger sits. John Welwood's term [spiritual bypassing](/lectures/spiritual-emergency/) describes taking the return without having gone through the death: the language of transcendence without the descent. It looks like arrival, but it tends to be brittle, and the avoided material resurfaces later.
+
+## The Training as a Hero's Journey
+
+The [four-year training](/training-overview/) is built on this arc. **Level 1, Self-Development**, is the call and the refusal made explicit: it can be taken on its own, a real threshold where a person decides whether to cross or turn back. **Level 2, Counselling Skills & Professional Facilitation**, is the tests and the ordeal: students learn to hold space for others while their own shadow material is most active. **Level 3, Psychotherapy & Breathwork Facilitator**, is the return: having gone through their own descent, students carry the "elixir" back into service. Teachers act as mentors further along a path that does not end, and the cohort becomes the companions who cannot fight your battles for you, but without whom the road would be unbearable.
 
 ## Frequently Asked Questions
 

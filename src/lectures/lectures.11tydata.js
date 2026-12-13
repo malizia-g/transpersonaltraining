@@ -7,6 +7,35 @@ const { lectureTopics } = require('../../lib/site-model');
 const { articleFor } = require('../../lib/lecture-articles');
 const SITE = 'https://transpersonal-training.com';
 
+const teachersData = require('../_data/teachers.js');
+
+// The article credit ("Based on lectures by Dr. Tina Lindhard (Module 5…)")
+// names the teachers whose lectures the text comes from: they are its real
+// authors. Each name that has a teacher page becomes a link to it, and the
+// same people are the Article's `author` in the structured data. Names
+// without a page stay plain text.
+let roster = null;
+function creditPeople(credit) {
+  if (!credit) return [];
+  if (!roster) {
+    roster = teachersData().all.map((t) => {
+      const bare = String(t.name).split(',')[0].replace(/^(Dr|Prof)\.?\s+/i, '').trim();
+      const esc = bare.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
+      return { t, re: new RegExp(`(?:(?:Dr|Prof)\\.\\s+)?${esc}(?:,\\s*PhD)?`) };
+    });
+  }
+  const found = [];
+  for (const { t, re } of roster) {
+    const m = credit.match(re);
+    if (m) found.push({ text: m[0], index: m.index, name: t.name, url: `/teachers/${t.id}/` });
+  }
+  return found.sort((a, b) => a.index - b.index);
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
 // '18:00' + '20:30' -> 'PT2H30M' (ISO 8601 duration); null when unknown.
 function duration(start, finish) {
   const m = (v) => { const x = String(v || '').match(/(\d{1,2})[:.h](\d{2})/); return x ? (+x[1]) * 60 + (+x[2]) : null; };
@@ -23,6 +52,17 @@ function clip(text, max) {
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.]$/, '') + '…';
 }
 
+// Topic pages with no article whose subject no other article covers (Fabio,
+// Dec 2026): kept for visitors, kept out of Google until they get an article.
+// Topics whose subject IS covered elsewhere are merged in the sheet instead
+// (Topic column), with a 301 in src/.htaccess.
+const NOINDEX_TOPICS = new Set([
+  'art-therapy',
+  'ken-wilber-integral-theory',
+  'shamanism',
+  'the-enneagram-in-personality-psychopathology-and-psychotherapy',
+]);
+
 module.exports = {
   layout: 'base.njk',
   pagination: {
@@ -35,6 +75,20 @@ module.exports = {
   breadcrumbParent: { name: 'Lecture topics', url: '/lectures/' },
   eleventyComputed: {
     article: (data) => articleFor(data.topic),
+    noindex: (data) => NOINDEX_TOPICS.has(data.topic.slug) && !articleFor(data.topic),
+    // Credit line as HTML, with each teacher's name linked to their page.
+    creditHtml: (data) => {
+      const a = articleFor(data.topic);
+      if (!a || !a.credit) return '';
+      const prefix = (process.env.PATH_PREFIX || '/').replace(/\/$/, '');
+      let out = '', pos = 0;
+      for (const p of creditPeople(a.credit)) {
+        if (p.index < pos) continue;
+        out += escapeHtml(a.credit.slice(pos, p.index)) + `<a href="${prefix}${p.url}">${escapeHtml(p.text)}</a>`;
+        pos = p.index + p.text.length;
+      }
+      return out + escapeHtml(a.credit.slice(pos));
+    },
     crumbName: (data) => data.topic.title,
     permalink: (data) => data.topic.url,
     title: (data) => {
@@ -91,6 +145,10 @@ module.exports = {
         url,
         inLanguage: 'en',
         ...(a.keywords && a.keywords.length ? { keywords: a.keywords.join(', ') } : {}),
+        ...(() => {
+          const people = creditPeople(a.credit);
+          return people.length ? { author: people.map((p) => ({ '@type': 'Person', name: p.name, url: SITE + p.url })) } : {};
+        })(),
         publisher: ORG.ref,
         about: { '@id': `${url}#course` },
       }];

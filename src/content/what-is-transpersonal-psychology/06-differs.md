@@ -14,4 +14,4 @@ Transpersonal psychology does not reject mainstream approaches; it builds on the
 - **Symptoms** are explored as doorways to deeper patterns, not only as problems to suppress.
 - **The goal** is not just a return to "normal" functioning, but growth, integration and meaning.
 
-→ [Psychotherapeutic approaches: from CBT and humanism to transpersonal tools](/lectures/psychotherapeutic-approaches/) · [How transpersonal psychology differs from other approaches](/blog/how-transpersonal-psychology-differs/)
+→ [Psychotherapeutic approaches: from CBT and humanism to transpersonal tools](/lectures/psychotherapeutic-approaches/)

@@ -8,7 +8,7 @@
     <title>{% pageTitle "" %}</title>
 
     <meta name="description" content="{% pageDescription "" %}">
-    <meta name="robots" content="{% metaRobots "" %}">
+    <meta name="robots" content="{% if noindex %}noindex, follow{% else %}{% metaRobots "" %}{% endif %}">
     <meta name="author" content="{% metaAuthor "" %}">
 
     {# Syndicated blog posts set sourceUrl to the original article. Canonical then
