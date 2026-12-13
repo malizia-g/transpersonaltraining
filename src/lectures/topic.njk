@@ -14,7 +14,7 @@
                 {% if article %}
                 <article class="detail-prose lecture-article">
                     {{ article.body | markdown | safe }}
-                    {% if article.credit %}<p class="lecture-article-credit">{{ article.credit }}</p>{% endif %}
+                    {% if article.credit %}<p class="lecture-article-credit">{{ creditHtml | safe }}</p>{% endif %}
                 </article>
                 {% elif topic.descriptions.length %}
                 <div class="detail-prose">
