@@ -52,6 +52,17 @@ function clip(text, max) {
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.]$/, '') + '…';
 }
 
+// Topic pages with no article whose subject no other article covers (Fabio,
+// Dec 2026): kept for visitors, kept out of Google until they get an article.
+// Topics whose subject IS covered elsewhere are merged in the sheet instead
+// (Topic column), with a 301 in src/.htaccess.
+const NOINDEX_TOPICS = new Set([
+  'art-therapy',
+  'ken-wilber-integral-theory',
+  'shamanism',
+  'the-enneagram-in-personality-psychopathology-and-psychotherapy',
+]);
+
 module.exports = {
   layout: 'base.njk',
   pagination: {
@@ -64,6 +75,7 @@ module.exports = {
   breadcrumbParent: { name: 'Lecture topics', url: '/lectures/' },
   eleventyComputed: {
     article: (data) => articleFor(data.topic),
+    noindex: (data) => NOINDEX_TOPICS.has(data.topic.slug) && !articleFor(data.topic),
     // Credit line as HTML, with each teacher's name linked to their page.
     creditHtml: (data) => {
       const a = articleFor(data.topic);
