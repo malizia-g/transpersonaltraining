@@ -61,7 +61,7 @@ page must carry its own brand signal if it wants one. Two consequences worth rem
 | Techniques/Skills | `/techniques/` |
 | **Is transpersonal psychology for me?** | **no page yet** — real content (clinical indications and contraindications). Best home: a section of `/what-is-transpersonal-psychology/` |
 | 🤓 Blog *(group heading)* | `/blog/` |
-| The History of Transpersonal Psychology | `/lectures/history-of-transpersonal-psychology/` (was a blog post until Dec 2026) |
+| The History of Transpersonal Psychology | `/blog/the-history-of-transpersonal-psychology/` |
 | How Transpersonal Psychology Differs | `/blog/how-transpersonal-psychology-differs/` |
 
 **Site pages the doc never mentions:** `/venues/`, `/resources/`, `/collaborations/`, `/apply/`,
