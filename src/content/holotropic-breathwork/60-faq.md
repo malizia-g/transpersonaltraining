@@ -14,7 +14,7 @@ faq:
   - q: "Is Holotropic Breathwork evidence-based?"
     a: "Research is still limited. A 2007 review in the Journal of Alternative and Complementary Medicine found preliminary evidence and called for more rigorous studies. See [is transpersonal psychology evidence-based?](/what-is-transpersonal-psychology/#evidence)"
   - q: "How do I become a breathwork facilitator?"
-    a: "Through long personal experience, theory and supervised practice. The Grof Legacy Training runs facilitator trainings ([Grof Legacy Training Deutschland](https://www.grof-legacy.de/) in Germany); in our [four-year training](/training-overview/) Holotropic Breathing is a core practice from the start."
+    a: "Through long personal experience, theory and supervised practice. In our [four-year training](/training-overview/) Holotropic Breathing is a core practice from the start."
   - q: "Where are the weekends held?"
     a: "Mostly in a seminar house in Todtmoos, in the Black Forest (Germany), and in other places in Europe. See the next dates on this page or the [in-person seminars](/schedule/)."
 ---
