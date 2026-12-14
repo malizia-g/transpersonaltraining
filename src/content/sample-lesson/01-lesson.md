@@ -12,21 +12,23 @@
 # uploadDate   ISO 8601 date. Required by the VideoObject schema.
 # thumbnail    Optional. Falls back to YouTube's own hqdefault image.
 # ─────────────────────────────────────────────────────────────────────────────
-kicker: "Watch a full lesson"
+kicker: "Watch a lesson"
 heading: "See how we teach, before you decide anything"
-videoUrl: "https://www.youtube.com/watch?v=JMpEaiyV0AI"
-videoTitle: "Maps of the Psyche: an introduction to the transpersonal model"
-teacher: ""
+videoUrl: "https://youtu.be/wFWgt4Ah15Y"
+videoTitle: "Healing the Ego, Revealing the Being"
+teacher: "Bernadette Blin"
 module: ""
-duration: ""
-uploadDate: ""
+duration: "PT1H7M36S"
+uploadDate: "2026-12-14"
 thumbnail: ""
 ---
 
-This is a complete lesson from the training, not a trailer. It is one of the
-shared online lectures that students on both the Western and Eastern tracks
-attend together — the same recording, the same teacher, the same hour.
+An hour with Bernadette Blin, psychologist, former President of EUROTAS and
+one of the teachers of the training. She starts from her own path to the
+transpersonal and goes to the questions every therapist meets: who is
+suffering when a client comes in, why the ego is not the enemy, and what this
+work asks of the person who does it.
 
-We publish it in full, without asking for anything, because the honest way to
-find out whether four years of this work is right for you is to sit through an
+We publish it without asking for anything, because the honest way to find
+out whether four years of this work is right for you is to sit through an
 hour of it first.

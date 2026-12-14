@@ -55,7 +55,7 @@ it — see [How a page loads its content](#how-a-page-loads-its-content) below.
 - [**sample-lesson/**](../src/content/sample-lesson/) → [`src/sample-lesson.html`](../src/sample-lesson.html)
   - [01-lesson.md](../src/content/sample-lesson/01-lesson.md) — everything about the video, so swapping
     the recording is a one-file edit. The file documents its own fields in comments; read those first
-  - [02-transcript.md](../src/content/sample-lesson/02-transcript.md)
+  - [02-article.md](../src/content/sample-lesson/02-article.md)
 
 <a id="how-a-page-loads-its-content"></a>
 

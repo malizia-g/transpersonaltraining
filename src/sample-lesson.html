@@ -5,12 +5,12 @@ navSolid: true
 # seo.js sets titleStyle: 'minimalistic', so this IS the whole <title> — nothing
 # is appended. Budget ~60 chars. See docs/SEO_KEYWORD_MAP.md.
 title: "Free Transpersonal Psychology Lesson"
-description: "Watch a full lesson from our EUROTAS-accredited transpersonal psychotherapy training — free, no signup, full transcript included."
+description: "Watch Bernadette Blin on healing the ego and revealing the being: a free lesson from our EUROTAS-accredited transpersonal training, written up below."
 ogType: website
 ---
 
 {% set lesson = 'sample-lesson/01-lesson.md' | pageContent %}
-{% set transcript = 'sample-lesson/02-transcript.md' | pageContent %}
+{% set article = 'sample-lesson/02-article.md' | pageContent %}
 {% set ytid = lesson.data.videoUrl | youtubeId %}
 {# sddefault, not maxresdefault: YouTube only makes maxres for HD uploads and
    404s it otherwise, which left a black box with a broken-image icon here.
@@ -85,37 +85,25 @@ ogType: website
     </div>
 </section>
 
-<!-- ═══════════ TRANSCRIPT ═══════════ -->
+<!-- ═══════════ THE LESSON, WRITTEN UP ═══════════ -->
 <!-- The video is opaque to search engines; this text is what carries the
-     lesson's vocabulary. It is also how anyone who would rather read than watch
-     gets the same content. -->
+     lesson's vocabulary. It is the teacher's own words from the recording,
+     edited for reading, so it is shown open rather than tucked away. -->
 <section class="bg-[color:var(--c-paper)] py-20 md:py-28 border-t border-[color:var(--c-acc-40)]">
     <div class="container mx-auto px-6">
-        <div class="max-w-3xl mx-auto">
+        <article class="max-w-3xl mx-auto">
             <p class="p4-kicker text-[color:var(--c-sec)] mb-6 flex items-center gap-4">
                 <span class="p4-hairline"></span> Read it instead
             </p>
             <h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-heading)] mb-4">
-                {{ transcript.data.heading }}
+                {{ article.data.heading }}
             </h2>
-            <p class="text-[color:var(--c-body-dim)] text-lg mb-10">{{ transcript.data.intro }}</p>
+            <p class="text-[color:var(--c-body-dim)] text-lg mb-10">{{ article.data.intro }}</p>
 
-            {# Collapsed by default: this is several thousand words, and most
-               visitors came to watch, not read. Native <details>, so it works
-               without JavaScript and stays keyboard- and screen-reader-operable
-               — same pattern as the accordions on /training-overview/. #}
-            <details class="p4-reveal border border-[color:var(--c-line)] bg-[color:var(--c-paper-card)] shadow-sm">
-                <summary class="flex items-center justify-between gap-6 px-6 py-5 cursor-pointer hover:bg-[color:var(--c-paper-2)] transition-colors">
-                    <span class="font-serif text-xl font-semibold text-[color:var(--c-heading)]">Read the full transcript</span>
-                    <i data-lucide="chevron-down" class="p4-reveal-chevron w-5 h-5 shrink-0 text-[color:var(--c-sec)] transition-transform duration-300" aria-hidden="true"></i>
-                </summary>
-                <div class="border-t border-[color:var(--c-line)] px-6 md:px-10 pt-8 pb-10">
-                    <div class="p4-prose text-[color:var(--c-heading)] leading-relaxed">
-                        {{ transcript.html | safe }}
-                    </div>
-                </div>
-            </details>
-        </div>
+            <div class="detail-prose lecture-article">
+                {{ article.html | safe }}
+            </div>
+        </article>
     </div>
 </section>
 
