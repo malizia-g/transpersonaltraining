@@ -53,7 +53,9 @@ function clip(text, max) {
 }
 
 // Topic pages with no article whose subject no other article covers (Fabio,
-// Dec 2026): kept for visitors, kept out of Google until they get an article.
+// Dec 2026): kept for visitors and left out of the sitemap until they get an
+// article. A robots noindex is not set yet: the production deploy check
+// refuses any noindex page, and changing that check is pending Fabio's call.
 // Topics whose subject IS covered elsewhere are merged in the sheet instead
 // (Topic column), with a 301 in src/.htaccess.
 const NOINDEX_TOPICS = new Set([
@@ -75,7 +77,7 @@ module.exports = {
   breadcrumbParent: { name: 'Lecture topics', url: '/lectures/' },
   eleventyComputed: {
     article: (data) => articleFor(data.topic),
-    noindex: (data) => NOINDEX_TOPICS.has(data.topic.slug) && !articleFor(data.topic),
+    noSitemap: (data) => NOINDEX_TOPICS.has(data.topic.slug) && !articleFor(data.topic),
     // Credit line as HTML, with each teacher's name linked to their page.
     creditHtml: (data) => {
       const a = articleFor(data.topic);

@@ -7,7 +7,7 @@ eleventyExcludeFromCollections: true
   {%- for page in collections.all %}
   {#- Syndicated posts (sourceUrl) canonicalise to the original article, so
       they are not ours to submit: listing them is a sitemap error. #}
-  {%- if not page.data.eleventyExcludeFromCollections and not page.data.sourceUrl and not page.data.noindex %}
+  {%- if not page.data.eleventyExcludeFromCollections and not page.data.sourceUrl and not page.data.noindex and not page.data.noSitemap %}
   <url>
     <loc>https://transpersonal-training.com{{ page.url }}</loc>
     {#-
