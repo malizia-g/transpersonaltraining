@@ -30,7 +30,7 @@ One facilitator holds eight to ten breathers. The sitters give the basic care, a
 
 ## Why in a house, and never online
 
-The place matters more than it seems. It has to allow loud music and loud people: neighbours have called the police on breathwork seminars more than once, convinced that someone was being hurt. It has to be apart from ordinary life, without hotel staff in the corridor or phones ringing. Around two square metres for every mat, a room that can be darkened, toilets close by.
+The place matters more than it seems. It has to allow loud music and loud people. It has to be apart from ordinary life, without hotel staff in the corridor or phones ringing. Around two square metres for every mat, a room that can be darkened, toilets close by.
 
 We stay overnight, so that between sessions nobody goes home to cook dinner or answer email. After a session colours, sounds and smells are sharper, and many people need to walk outside, touch the ground, put their feet in a stream. The house in Todtmoos has the forest right outside. It cannot even be properly darkened, and it still works. Meals are flexible, because a process does not always end on time.
 
