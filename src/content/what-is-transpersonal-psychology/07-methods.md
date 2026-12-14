@@ -6,6 +6,8 @@ quotes:
     url: /teachers/gabriel-fernandez-borsot/
 ---
 
+In the model Gabriel Fernandez-Borsot proposed in 2024 in the *International Journal of Transpersonal Studies*, two elements are essential, and both must be present. The first is the **purposeful use of states of consciousness**: not only intense states, such as those of Holotropic Breathwork or psychedelic substances, but also subtle ones, starting with the therapist's own presence. The second is a **transpersonal therapeutic framework**: a set of theoretical models and practical guidelines used to interpret what emerges and to guide the intervention, which is what distinguishes therapy from spiritual guidance and from healing practices. Using states of consciousness without such a framework is not transpersonal therapy; having the framework but working only cognitively is not either. The other three elements of the model (transpersonal techniques, attention to spirituality or existential meaning, and the client's kind of experiences and goals) vary from one approach to another. → [Foundations of transpersonal psychotherapy](/lectures/foundations-of-transpersonal-psychotherapy/)
+
 **Transpersonal therapy** — also called transpersonal psychotherapy or, in a lighter form, transpersonal counselling — is not one technique but a constellation of methods held together by a shared view of the human being. A session might look like quiet conversation, guided imagery, bodywork, a dialogue between inner parts or a deep breathing process. What matters is the therapeutic relationship and how the experience is integrated afterwards.
 
 The methods taught in our training include:
