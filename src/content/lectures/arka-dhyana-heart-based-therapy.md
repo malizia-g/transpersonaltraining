@@ -1,5 +1,5 @@
 ---
-topic: Meditation and Heart-Based Therapy (Arka Dhyana)
+topic: Meditation (Arka Dhyana) and Heart-Centered Therapy
 title: >-
   Arka Dhyana and Heart-Based Therapy: Shifting from Thinking Mind to Heart
   Consciousness
