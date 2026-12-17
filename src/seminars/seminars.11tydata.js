@@ -10,7 +10,8 @@ function clip(text, max) {
   text = String(text || '').replace(/\s+/g, ' ').trim();
   if (text.length <= max) return text;
   const cut = text.slice(0, max);
-  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.]$/, '') + '…';
+  // Drop a dangling joiner ("&", "and", "with", "-") so a cut title never ends "Breathwork &…".
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/(\s+(&|and|with|of|the|in|-|–))+$/i, '').replace(/[,;:.]$/, '') + '…';
 }
 
 function where(s) {
