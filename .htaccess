@@ -56,6 +56,8 @@ RewriteRule ^blog/the-heros-journey-in-transpersonal-work/?$ https://transperson
 RewriteRule ^blog/how-transpersonal-psychology-differs/?$ https://transpersonal-training.com/what-is-transpersonal-psychology/#differs [R=301,NE,L]
 RewriteRule ^blog/the-medicine-wheel-and-the-cartography-of-the-shamanic-universe/?$ https://transpersonal-training.com/lectures/shamanism/ [R=301,L]
 RewriteRule ^blog/?$ https://transpersonal-training.com/resources/ [R=301,L]
+# freiburger-freelancer.de links "transpersonal-training.com/)" — a stray bracket in their listing.
+RewriteRule ^\)$ https://transpersonal-training.com/ [R=301,L]
 
 # ── §1 Public pages ──────────────────────────────────────────────
 # `/` → `/`, `/schedule/` → `/schedule/`, `/apply/` → `/apply/`: same path
