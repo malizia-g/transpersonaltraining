@@ -40,7 +40,14 @@ module.exports = {
       const s = data.seminar;
       // The full start date, not only the year: the same weekend repeated in
       // one city (four Chisinau dates in 2027) otherwise gets identical titles.
-      return [s.cleanTitle, where(s), s.range ? shortDate(s.range.start) : ''].filter(Boolean).join(' · ');
+      const date = s.range ? shortDate(s.range.start) : '';
+      const full = [s.cleanTitle, where(s), date].filter(Boolean).join(' · ');
+      if (full.length <= 60) return full;
+      // Too long for Google's ~60-character title: keep only the first place
+      // name (venue or city), then shorten the seminar name at a word break.
+      const tail = [where(s).split(', ')[0], date].filter(Boolean).join(' · ');
+      const room = 60 - (tail ? tail.length + 3 : 0);
+      return [clip(s.cleanTitle, Math.max(room, 25)), tail].filter(Boolean).join(' · ');
     },
     description: (data) => {
       const s = data.seminar;
