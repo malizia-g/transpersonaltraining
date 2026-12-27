@@ -36,6 +36,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/it/psicologia-transpersonale/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/respirazione-olotropica/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures-schedule/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
