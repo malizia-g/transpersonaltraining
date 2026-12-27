@@ -1,0 +1,24 @@
+# Pages in other languages
+
+The site is in English. A few pages also exist in another language, only as entry points for
+people who search in that language: they say at the top that the rest of the site is in English,
+link to the English pages, and end with an invitation to write through the contact form.
+(Fabio, December 2026.)
+
+| Page | English original | Text |
+|---|---|---|
+| `/it/respirazione-olotropica/` | `/holotropic-breathwork-weekends/` | `src/content/it/respirazione-olotropica.md` |
+| `/it/psicologia-transpersonale/` | `/what-is-transpersonal-psychology/` | `src/content/it/psicologia-transpersonale.md` |
+
+To add a page:
+
+1. Put the text in `src/content/<lang>/<name>.md`. The front matter says which headings become
+   collapsible sections and which one holds the FAQ (see `lib/translated-article.js`).
+2. Add `src/<lang>/<name>.njk`, copying one of the existing ones. `translationOf` names the
+   English page: the hreflang tags of both pages come from it, and a wrong URL stops the build.
+
+To add a language, also add its block to `src/_data/i18n.js` and a `src/<lang>/<lang>.11tydata.js`.
+
+The closing text and the notice at the top are in `src/_data/i18n.js`, once per language.
+There is no redirect based on the browser's language: Google advises against it.
+The privacy policy and the contact form are in English only.
