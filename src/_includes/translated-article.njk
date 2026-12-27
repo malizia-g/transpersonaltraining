@@ -1,5 +1,5 @@
-{# Body of a translated page (src/<lang>/): hero, a line saying the rest of the
-   site is in English, the text, and the closing invitation every translated
+{# Body of a translated page (src/<lang>/): hero, a note on the languages
+   of the school, the text, and the closing invitation every translated
    page ends with. Page fields come from its front matter; the text from
    src/content/<article>; the fixed strings from src/_data/i18n.js. #}
 {% set L = i18n[lang] %}
@@ -7,9 +7,9 @@
 {% include "detail-hero.njk" %}
 
 <div class="bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
-    <div class="container mx-auto px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-sm text-[color:var(--c-body-dim)]">
-        <p>{{ L.notice }}</p>
-        <a href="{{ translationOf | url }}" hreflang="en" class="font-medium text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.readInEnglish }}</a>
+    <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-10 text-sm text-[color:var(--c-body-dim)]">
+        <p class="max-w-3xl leading-relaxed">{{ L.notice.translated }} <a href="{{ '/lectures-schedule/' | url }}" hreflang="en" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.notice.lectures }}</a> {{ L.notice.live }} {{ L.notice.seminars }}</p>
+        <a href="{{ translationOf | url }}" hreflang="en" class="shrink-0 font-medium text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.readInEnglish }}</a>
     </div>
 </div>
 
