@@ -601,6 +601,7 @@ body.mobile-menu-open { overflow: hidden; }
 }
 /* Drawings are on white paper: a light veil keeps the menu and the thin gold line readable */
 .hero-drawing .hero-clear-scrim { background-color: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .32); }
+.hero-drawing-busy .hero-clear-scrim { background-color: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .5); }
 .hero-clear h1 {
     text-shadow: 0 1px 2px rgb(0 0 0 / .55), 0 2px 16px rgb(0 0 0 / .45);
 }
