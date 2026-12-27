@@ -1,11 +1,14 @@
 {# Dark band the fixed, light-text navigation can sit on. Pass:
    heroImage (path without extension, .jpg + .webp must exist), heroAlt,
-   kicker, heading, subheading. #}
-<header class="hero-clear relative min-h-[340px] md:min-h-[400px] flex items-end overflow-hidden bg-[color:var(--c-deep)]">
+   kicker, heading, subheading.
+   A page listed in src/_data/articleImages.js shows its drawing instead of
+   heroImage. #}
+{% set heroArt = articleImages[translationOf or page.url] %}
+<header class="hero-clear {{ 'hero-drawing ' if heroArt }}relative min-h-[340px] md:min-h-[400px] flex items-end overflow-hidden bg-[color:var(--c-deep)]">
     <div class="absolute inset-0 z-0">
         <picture>
-            <source srcset="{{ (heroImage + '.webp') | url }}" type="image/webp">
-            <img src="{{ (heroImage + '.jpg') | url }}" alt="{{ heroAlt }}" class="w-full h-full object-cover {{ heroPosition or 'object-center' }}">
+            <source srcset="{{ ((heroArt.src or heroImage) + '.webp') | url }}" type="image/webp">
+            <img src="{{ ((heroArt.src or heroImage) + '.jpg') | url }}" alt="{{ (heroArt.alt[lang] or heroArt.alt.en) if heroArt else heroAlt }}" class="w-full h-full object-cover {{ heroPosition or 'object-center' if not heroArt }}"{% if heroArt %} style="object-position: {{ heroArt.position }}"{% endif %}>
         </picture>
         <div class="absolute inset-0 hero-clear-scrim"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-[var(--c-deep)] via-transparent to-transparent opacity-80"></div>
