@@ -49,6 +49,47 @@ module.exports = function(eleventyConfig) {
     return str.startsWith(prefix);
   });
 
+  // ── Languages ──────────────────────────────────────────────────────────
+  // English lives at the root. A few pages also exist in another language under
+  // /<lang>/, as entry points from search engines (docs/i18n/README.md). Each
+  // names its English page with `translationOf` in its front matter, and the
+  // hreflang tags of both are derived from that.
+  const i18n = require('./src/_data/i18n');
+  const translatedArticle = require('./lib/translated-article');
+  let translations = {};
+  eleventyConfig.addCollection('translations', function(collectionApi) {
+    const pages = collectionApi.getAll();
+    const urls = new Set(pages.map((p) => p.url));
+    translations = {};
+    for (const p of pages) {
+      const original = p.data.translationOf;
+      if (!original) continue;
+      // A typo would silently leave the page without hreflang.
+      if (!urls.has(original)) throw new Error(`${p.inputPath}: translationOf "${original}" is not a page on the site`);
+      translations[original] = translations[original] || [{ lang: 'en', url: original }, { lang: 'x-default', url: original }];
+      translations[original].push({ lang: p.data.lang, url: p.url });
+    }
+    return translations;
+  });
+  eleventyConfig.addFilter('translationsOf', (url) => translations[url] || []);
+  eleventyConfig.addFilter('t', (text, lang) => {
+    if (!lang || lang === 'en') return text;
+    const translated = i18n[lang] && i18n[lang].ui[text];
+    if (!translated) throw new Error(`src/_data/i18n.js: no "${lang}" translation for "${text}"`);
+    return translated;
+  });
+  eleventyConfig.addFilter('translatedArticle', (file, lang) => translatedArticle.render(file, lang, md));
+  // { start, end } → "28–31 gennaio 2027"
+  eleventyConfig.addFilter('localRange', (range, lang) => {
+    const { months } = i18n[lang];
+    const [y1, m1, d1] = range.start.split('-').map(Number);
+    const [y2, m2, d2] = range.end.split('-').map(Number);
+    const last = `${d2} ${months[m2 - 1]} ${y2}`;
+    if (range.start === range.end) return last;
+    if (y1 !== y2) return `${d1} ${months[m1 - 1]} ${y1} – ${last}`;
+    return m1 === m2 ? `${d1}–${last}` : `${d1} ${months[m1 - 1]} – ${last}`;
+  });
+
   // Extract the YouTube video id from any common YouTube URL form
   // (watch?v=, youtu.be/, embed/). Returns '' if not a YouTube URL.
   eleventyConfig.addFilter('youtubeId', function(url) {
