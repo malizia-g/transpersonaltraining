@@ -1,8 +1,8 @@
 # Pages in other languages
 
 The site is in English. A few pages also exist in another language, only as entry points for
-people who search in that language: they say at the top that the rest of the site is in English,
-link to the English pages, and end with an invitation to write through the contact form.
+people who search in that language: a note at the top says the page is a translation and which
+languages lectures and seminars are held in, the links lead to the English pages, and end with an invitation to write through the contact form.
 (Fabio, December 2026.)
 
 | Page | English original | Text |

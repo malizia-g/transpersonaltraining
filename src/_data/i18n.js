@@ -10,7 +10,14 @@ module.exports = {
   it: {
     ogLocale: 'it_IT',
     months: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
-    notice: 'Questa pagina è in italiano, il resto del sito è in inglese.',
+    // Fabio's wording (Dec 2026), the same on every language. `lectures` is
+    // the linked part of the second sentence.
+    notice: {
+      translated: 'Questa pagina è stata tradotta in italiano.',
+      lectures: 'Le lezioni e i webinar',
+      live: 'possono essere tradotti in tempo reale.',
+      seminars: 'I seminari sono in inglese per la parte West e in russo per la parte Est della scuola.',
+    },
     readInEnglish: 'Leggi questa pagina in inglese',
     closing: {
       kicker: 'Il nostro corso',
