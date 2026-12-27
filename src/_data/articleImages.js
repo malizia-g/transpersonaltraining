@@ -1,10 +1,10 @@
 // The drawing in the hero of an article, keyed by the URL of its English page. Every
 // language of the same article shows the same picture (Fabio, December 2026):
 // a translated page looks it up with its `translationOf`. Shown by detail-hero.njk.
-// Drawings by Fabio Malizia. Files: src/assets/images/Artwork/, .jpg + .webp.
+// Drawings by Fabio Malizia. Files: src/assets/images/breathwork-art/, .jpg + .webp.
 // `position`: the part of the drawing the wide band shows (CSS object-position).
 // `busy`: lines all over the drawing, so the title needs a darker veil.
-const DIR = '/assets/images/Artwork/';
+const DIR = '/assets/images/breathwork-art/';
 
 module.exports = {
   '/holotropic-breathwork-weekends/': {
