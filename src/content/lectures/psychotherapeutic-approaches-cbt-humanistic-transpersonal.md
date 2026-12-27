@@ -19,7 +19,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1a2JGVaTNyc4R5bBF3aBNw_qymKDCrAdiEyDJPL_6FJ4/edit
 ---
-Modern diagnostic manuals have grown from a handful of psychiatric disorders in 1950 to more than seven thousand today, yet people are neither freer nor noticeably happier. Across clinical psychology and medicine, treatment routinely focuses on silencing visible discomfort while leaving the soil around it untouched.
+Modern diagnostic manuals have grown from about a hundred diagnoses in 1952 to around three hundred today, yet people are neither freer nor noticeably happier. Across clinical psychology and medicine, treatment routinely focuses on silencing visible discomfort while leaving the soil around it untouched.
 
 > "To remove the weeds in the garden, you need to dig a hole and dig out the roots. What psychology and medicine are doing today, they're just cutting the symptoms. And they're sending us back to the environment that has caused those symptoms."
 >
