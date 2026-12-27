@@ -599,9 +599,13 @@ body.mobile-menu-open { overflow: hidden; }
                 transparent 24%);
     }
 }
-/* Drawings are on white paper: a light veil keeps the menu and the thin gold line readable */
-.hero-drawing .hero-clear-scrim { background-color: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .32); }
-.hero-drawing-busy .hero-clear-scrim { background-color: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .5); }
+/* Hero with a drawing (src/_data/articleImages.js): whole, beside the title */
+.hero-drawing-grid { display: grid; gap: 2rem; align-items: center; }
+.hero-drawing-grid img { display: block; width: auto; height: auto; max-width: 100%; max-height: 24rem; margin: 0 auto; }
+@media (min-width: 768px) {
+    .hero-drawing-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; }
+    .hero-drawing-grid img { max-height: 27rem; margin-right: 0; }
+}
 .hero-clear h1 {
     text-shadow: 0 1px 2px rgb(0 0 0 / .55), 0 2px 16px rgb(0 0 0 / .45);
 }
