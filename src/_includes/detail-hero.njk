@@ -2,30 +2,13 @@
    heroImage (path without extension, .jpg + .webp must exist), heroAlt,
    kicker, heading, subheading.
    A page listed in src/_data/articleImages.js shows its drawing instead of
-   heroImage: whole, never cropped, beside the title (below it on phones). #}
+   heroImage. #}
 {% set heroArt = articleImages[translationOf or page.url] %}
-{% if heroArt %}
-<header class="hero-drawing bg-[color:var(--c-deep)]">
-    <div class="hero-drawing-grid container mx-auto px-6 pt-28 pb-10 md:pt-28 md:pb-12">
-        <div>
-            <p class="p4-kicker text-[color:var(--c-acc)] mb-4 flex items-center gap-4">
-                <span class="p4-hairline"></span>{{ kicker }}
-            </p>
-            <h1 class="p4-display text-3xl md:text-4xl lg:text-5xl font-medium text-[color:var(--c-paper-hi)] leading-tight mb-4">{{ heading }}</h1>
-            {% if subheading %}<p class="text-lg md:text-xl text-[color:var(--c-on-dark-2)] font-light">{{ subheading | safe }}</p>{% endif %}
-        </div>
-        <picture>
-            <source srcset="{{ (heroArt.src + '.webp') | url }}" type="image/webp">
-            <img src="{{ (heroArt.src + '.jpg') | url }}" alt="{{ heroArt.alt[lang] or heroArt.alt.en }}" width="{{ heroArt.width }}" height="{{ heroArt.height }}">
-        </picture>
-    </div>
-</header>
-{% else %}
-<header class="hero-clear relative min-h-[340px] md:min-h-[400px] flex items-end overflow-hidden bg-[color:var(--c-deep)]">
+<header class="hero-clear {{ 'hero-drawing ' if heroArt }}{{ 'hero-drawing-busy ' if heroArt.busy }}relative min-h-[340px] md:min-h-[400px] flex items-end overflow-hidden bg-[color:var(--c-deep)]">
     <div class="absolute inset-0 z-0">
         <picture>
-            <source srcset="{{ (heroImage + '.webp') | url }}" type="image/webp">
-            <img src="{{ (heroImage + '.jpg') | url }}" alt="{{ heroAlt }}" class="w-full h-full object-cover {{ heroPosition or 'object-center' }}">
+            <source srcset="{{ ((heroArt.src or heroImage) + '.webp') | url }}" type="image/webp">
+            <img src="{{ ((heroArt.src or heroImage) + '.jpg') | url }}" alt="{{ (heroArt.alt[lang] or heroArt.alt.en) if heroArt else heroAlt }}" class="w-full h-full object-cover {{ heroPosition or 'object-center' if not heroArt }}"{% if heroArt %} style="object-position: {{ heroArt.position }}"{% endif %}>
         </picture>
         <div class="absolute inset-0 hero-clear-scrim"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-[var(--c-deep)] via-transparent to-transparent opacity-80"></div>
@@ -40,4 +23,3 @@
         </div>
     </div>
 </header>
-{% endif %}
