@@ -8,7 +8,7 @@
 
 <div class="bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
     <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-10 text-sm text-[color:var(--c-body-dim)]">
-        <p class="max-w-3xl leading-relaxed">{{ L.notice.translated }} <a href="{{ '/lectures-schedule/' | url }}" hreflang="en" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.notice.lectures }}</a> {{ L.notice.live }} {{ L.notice.seminars }}</p>
+        <p class="max-w-3xl leading-relaxed">{{ L.notice.translated }} <a href="{{ '/lectures-schedule/' | url }}" hreflang="en" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.notice.lectures }}</a> {{ L.notice.live }} <a href="{{ '/schedule/' | url }}" hreflang="en" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.notice.seminars }}</a> {{ L.notice.languages }}</p>
         <a href="{{ translationOf | url }}" hreflang="en" class="shrink-0 font-medium text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.readInEnglish }}</a>
     </div>
 </div>
