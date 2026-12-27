@@ -2,6 +2,7 @@
 // The FAQ lives in src/content/what-is-transpersonal-psychology/11-faq.md and is
 // rendered on the page from the same file, so the FAQPage markup and the visible
 // questions can never drift apart (Google requires them to match).
+const articleImages = require('./_data/articleImages');
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
@@ -42,7 +43,7 @@ module.exports = {
         url: URL,
         mainEntityOfPage: URL,
         inLanguage: 'en',
-        image: `${SITE}/assets/images/Headers/hero-what-is-tp-window-forest.jpg`,
+        image: `${SITE}${articleImages['/what-is-transpersonal-psychology/'].src}.jpg`,
         about: [
           { '@type': 'Thing', name: 'Transpersonal psychology', sameAs: 'https://en.wikipedia.org/wiki/Transpersonal_psychology' },
           { '@type': 'Thing', name: 'Holotropic Breathwork', sameAs: 'https://en.wikipedia.org/wiki/Holotropic_Breathwork' },
