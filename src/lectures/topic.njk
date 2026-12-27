@@ -12,6 +12,8 @@
         <div class="max-w-6xl mx-auto grid lg:grid-cols-[1fr_minmax(0,320px)] gap-10 lg:gap-14 items-start">
             <div class="min-w-0">
                 {% if article %}
+                {% set articleImage = articleImages[page.url] %}
+                {% include "article-image.njk" %}
                 <article class="detail-prose lecture-article">
                     {{ article.body | markdown | safe }}
                     {% if article.credit %}<p class="lecture-article-credit">{{ creditHtml | safe }}</p>{% endif %}

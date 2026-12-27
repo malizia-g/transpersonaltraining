@@ -1,0 +1,10 @@
+{# The picture of an article, whole and uncropped. Pass articleImage: an entry
+   of src/_data/articleImages.js. Nothing is shown when there is none. #}
+{% if articleImage %}
+<figure class="article-image">
+    <picture>
+        <source srcset="{{ (articleImage.src + '.webp') | url }}" type="image/webp">
+        <img src="{{ (articleImage.src + '.jpg') | url }}" alt="{{ articleImage.alt[lang] or articleImage.alt.en }}" width="{{ articleImage.width }}" height="{{ articleImage.height }}">
+    </picture>
+</figure>
+{% endif %}

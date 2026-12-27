@@ -6,6 +6,7 @@ const ORG = require('../_data/org');
 const { lectureTopics } = require('../../lib/site-model');
 const { articleFor } = require('../../lib/lecture-articles');
 const SITE = 'https://transpersonal-training.com';
+const articleImages = require('../_data/articleImages');
 
 const teachersData = require('../_data/teachers.js');
 
@@ -146,6 +147,7 @@ module.exports = {
         description: a.description,
         url,
         inLanguage: 'en',
+        ...(articleImages[t.url] ? { image: `${SITE}${articleImages[t.url].src}.jpg` } : {}),
         ...(a.keywords && a.keywords.length ? { keywords: a.keywords.join(', ') } : {}),
         ...(() => {
           const people = creditPeople(a.credit);

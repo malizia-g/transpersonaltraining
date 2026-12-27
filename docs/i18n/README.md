@@ -17,6 +17,9 @@ To add a page:
 2. Add `src/<lang>/<name>.njk`, copying one of the existing ones. `translationOf` names the
    English page: the hreflang tags of both pages come from it, and a wrong URL stops the build.
 
+An article shows the same picture in every language: it is set once, by the URL of the English
+page, in `src/_data/articleImages.js` (add the alt text in the new language there).
+
 To add a language, also add its block to `src/_data/i18n.js` and a `src/<lang>/<lang>.11tydata.js`.
 
 The closing text and the notice at the top are in `src/_data/i18n.js`, once per language.

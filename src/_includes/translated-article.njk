@@ -17,6 +17,8 @@
     <div class="container mx-auto px-6">
         <div class="{% if showWeekends %}max-w-6xl grid lg:grid-cols-[1fr_minmax(0,320px)] gap-10 lg:gap-14 items-start{% else %}max-w-4xl{% endif %} mx-auto">
             <article class="min-w-0 detail-prose weekend-prose">
+                {% set articleImage = articleImages[translationOf] %}
+                {% include "article-image.njk" %}
                 {{ doc.openHtml | safe }}
                 {% if doc.foldTitle %}<h2>{{ doc.foldTitle }}</h2>{% endif %}
                 <div class="mt-10 divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
