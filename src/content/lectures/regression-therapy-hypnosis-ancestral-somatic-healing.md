@@ -46,7 +46,7 @@ As therapists used hypnotic regression to recover forgotten childhood trauma, cl
 
 ## 2\. Ancestral Systems, Epigenetics, and the Myth of "Cleansing"
 
-Regression work frequently leads not only to personal infancy or biographical trauma, but into the energetic and biological inheritance of the **family lineage**. Long before conscious beliefs form, DNA and relational atmosphere transmit unresolved emotional reactions across generations. As psychiatrist Mark Wolynn notes in *It Didn't Start with You*, when a grandmother is pregnant with a daughter, the egg cell carrying her future grandchild already exists inside the unborn mother's ovaries: three generations quite literally share a single biological environment.
+Regression work frequently leads not only to personal infancy or biographical trauma, but into the energetic and biological inheritance of the **family lineage**. Long before conscious beliefs form, DNA and relational atmosphere transmit unresolved emotional reactions across generations. As Mark Wolynn, director of The Family Constellation Institute in San Francisco, notes in *It Didn't Start with You*, when a grandmother is pregnant with a daughter, the egg cell carrying her future grandchild already exists inside the unborn mother's ovaries: three generations quite literally share a single biological environment.
 
 Unfinished [ancestral](/lectures/family-constellations/) stress often activates through prenatal hardship (maternal shock, toxicity, prolonged stalled labour, umbilical cord entanglement, or birth hypoxia) and childhood wounds up to age fourteen, registering across basic life domains: physical safety and belonging, partnership and emotional flow, and personal power in the world.
 
