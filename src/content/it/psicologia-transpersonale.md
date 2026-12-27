@@ -155,7 +155,7 @@ Dipende, e non è un modo per evitare la domanda. Come ogni modalità terapeutic
 
 Se vuoi provare il lavoro transpersonale come cliente, i nostri studenti in formazione, sotto supervisione, offrono sessioni gratuite e a prezzo ridotto: vedi [diventa cliente per la pratica](/become-a-practice-client/).
 
-## Come diventare terapeuta transpersonale
+## Come diventare counselor transpersonale
 
 > «Non sono le nostre conoscenze, la nostra intelligenza o la nostra competenza ad aiutare di più i nostri clienti, ma la nostra capacità di essere onesti, autentici e di esprimere le qualità più belle dell'amore nella relazione con loro.»
 >
@@ -181,7 +181,7 @@ Un'avvertenza: titoli professionali come «psicologo» e «psicoterapeuta» sono
 
 **Che differenza c'è tra psicologia transpersonale e psicologia umanistica?** La psicologia umanistica, fondata da Abraham Maslow e Carl Rogers, si concentra sulla crescita personale e sull'autorealizzazione. La psicologia transpersonale è nata da lei e aggiunge ciò che sta oltre il sé personale: l'autotrascendenza, l'esperienza spirituale e gli [stati di coscienza espansi](/it/psicologia-transpersonale/#stati-di-coscienza-non-ordinari-e-alterati). Vedi anche [approcci psicoterapeutici: dalla CBT e dall'umanismo agli strumenti transpersonali](/lectures/psychotherapeutic-approaches/).
 
-**Quanto tempo serve per diventare terapeuta transpersonale?** Le formazioni professionali durano di solito da tre a cinque anni e uniscono lavoro personale, teoria e pratica supervisionata. Il nostro [programma](/training-overview/) dura quattro anni, in tre livelli.
+**Quanto tempo serve per diventare counselor transpersonale?** Le formazioni professionali durano di solito da tre a cinque anni e uniscono lavoro personale, teoria e pratica supervisionata. Il nostro [programma](/training-overview/) dura quattro anni, in tre livelli.
 
 ## La formazione: in inglese o in russo
 
