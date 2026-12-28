@@ -24,6 +24,9 @@
                 </p>
                 {% endif %}
 
+                {% if s.dateNote %}
+                <p class="mb-4 text-lg font-medium text-[color:var(--c-heading)]">{{ s.dateText }}: {{ s.dateNote }}</p>
+                {% endif %}
                 {% if s.description %}
                 <div class="detail-prose">
                     <p>{{ s.description }}</p>
@@ -137,6 +140,7 @@
                         <dt class="p4-kicker text-[color:var(--c-sec)] mb-1">Dates</dt>
                         <dd class="text-[color:var(--c-heading)] font-medium">
                             {% if s.range %}<time datetime="{{ s.range.start }}">{{ s.dateText }}</time>{% else %}{{ s.dateText or 'To be defined' }}{% endif %}
+                            {% if s.dateNote %}<span class="block mt-1 font-normal text-[color:var(--c-body)]">{{ s.dateNote }}</span>{% endif %}
                         </dd>
                     </div>
                     {% if s.placeName or s.city %}
