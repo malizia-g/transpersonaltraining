@@ -73,9 +73,7 @@ The same idea explains why intensive breathwork works when ordinary conversation
 
 Altered states and dramatic insights are only half the work. ROST draws a sharp line between **understanding** and **living through** an experience in the body:
 
-> "During a breathing session, a person can feel like Christ one minute and kick a neighbour lying in their path to the toilet the next. That is the difference between a passing vision and really living through a process in the body."
->
-> *— Lev Belogorodskii*
+Lev Belogorodskii illustrates it with an episode from a breathing session: a person felt like Christ one minute and the next kicked a neighbour who was lying in their path to the toilet. That, he says, is the difference between a passing vision and really living through a process in the body.
 
 Insight alone fades in minutes or hours because only one part of the psyche understood it. Real **integration** means *naturalising* a new pattern until it becomes an ordinary, effortless habit: checking physical stability with deep breaths before standing up after breathwork, drawing mandalas, and repeating small choices. The therapist acts inside Lev Vygotsky's **zone of proximal development** and uses two balanced meta-skills (**leading** and **following**) to help the client do with steady support what they could not yet do alone.
 
@@ -97,7 +95,7 @@ Two daily practices reinforce that grounding. One is **slow purposeless walking*
 
 Across modalities, [research shows](https://doi.org/10.1002/wps.20238) that no theoretical map is magically superior. Therapy succeeds because of two human factors: the **quality of trust** between client and therapist, and the **therapist's stable confidence** in their own position.
 
-> "If we want the train to go, first of all, we should build a bridge. Without a bridge, no train can go. It is not theory or models that work—it is communication between therapist and client."
+> "If we want the train to go, first of all, we should build a bridge. Without a bridge, no train can go. […] It is not theory or models that work—it is communication between therapist and client."
 >
 > *— Lev Belogorodskii*
 

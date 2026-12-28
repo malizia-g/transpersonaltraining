@@ -89,7 +89,7 @@ In actual counselling practice, clients rarely walk through the door asking abou
 
 Rational debate with the conscious mind rarely dissolves deep patterns. Lasting change requires speaking to the subconscious, and the natural bridge into the subconscious is **trance**.
 
-> "No one ever puts anyone into trance. A person puts themselves there. It is how we connect or communicate with our soul."
+> "No one ever puts anyone into trance. A person puts themselves there. […] It is how we connect or communicate with our soul."
 >
 > *— Lyudmila Skartsesku*
 
