@@ -8,16 +8,15 @@ from our own domain.
 > Eleventy input directory: a `.md` file left in `src/assets/` gets rendered as
 > a page and lands in the sitemap.
 
-## `transpersonal-training-brochure.pdf` — not yet added
+## `transpersonal-training-brochure.pdf`
 
-*Tracked as [TODO task 44](TODO.md#task-44).*
+"The Training in One Page – Year 1 (2027–2028)": modules, seminar dates,
+commitment and fees. Published on /sample-lesson/. It is **designed by hand**
+and committed here; it is not generated from the spreadsheet the way the
+curriculum PDF is. To update it, replace the file under the same name.
 
-The programme brochure is **designed by hand** and committed here; it is not
-generated from the spreadsheet the way the curriculum PDF is.
-
-Until the file exists, `src/_data/brochure.js` reports it as unavailable and
-every download CTA hides itself, so nothing links to a 404. Drop the PDF in
-with exactly this filename and rebuild — no template changes needed.
+If the file is missing, `src/_data/brochure.js` reports it as unavailable and
+the download card hides itself, so nothing links to a 404.
 
 ### Two things to get right in the PDF itself
 

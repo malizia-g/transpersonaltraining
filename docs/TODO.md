@@ -460,8 +460,8 @@ Until `src/assets/documents/transpersonal-training-brochure.pdf` exists, `src/_d
 reports it unavailable and every download CTA hides itself — so nothing links to a 404. Drop the file
 in with exactly that filename and rebuild; no template changes needed.
 
-- [ ] Design and add the PDF
-- [ ] Put the site URL on page 1 — someone arriving from a search result needs a way back
+- [x] Design and add the PDF
+- [x] Put the site URL on page 1 — someone arriving from a search result needs a way back
 - [ ] Do **not** title it with the exact primary keyword of an HTML page — title it
       "Programme Brochure 2027–2030", not as a landing page
 
