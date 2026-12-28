@@ -33,7 +33,7 @@ description: "Live online lectures in transpersonal psychotherapy: counselling s
                 <li>
                     <a href="{{ t.url | url }}" class="group block h-full p-5 bg-[color:var(--c-paper-card)] border border-[color:var(--c-line)] hover:border-[color:var(--c-acc)] hover:shadow-md transition-all">
                         <span class="block text-lg font-serif font-bold text-[color:var(--c-heading)] group-hover:text-[color:var(--c-link)]">{{ t.title }}</span>
-                        <span class="block text-xs text-[color:var(--c-body-dim)] mt-1">{{ t.sessions.length }} session{{ 's' if t.sessions.length != 1 }}{% if t.teachers.length %} · {{ t.teachers | names }}{% endif %}</span>
+                        <span class="block text-xs text-[color:var(--c-body-dim)] mt-1">{% if t.sessions.length %}{{ t.sessions.length }} session{{ 's' if t.sessions.length != 1 }}{% if t.teachers.length %} · {% endif %}{% endif %}{% if t.teachers.length %}{{ t.teachers | names }}{% endif %}</span>
                     </a>
                 </li>
                 {% endfor %}
