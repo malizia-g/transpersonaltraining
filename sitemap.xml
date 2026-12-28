@@ -346,12 +346,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/lectures/holding-space/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/lectures/holotropic-states-of-consciousness/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://transpersonal-training.com/lectures/hypnotherapy-and-the-inner-child/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/lectures/kundalini-awakening/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
