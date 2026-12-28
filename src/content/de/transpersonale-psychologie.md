@@ -171,7 +171,7 @@ Wenn Sie transpersonale Arbeit als Klientin oder Klient erleben möchten: Unsere
 
 Es gibt nicht den einen Weg, aber die meisten ernsthaften Ausbildungen haben drei Bestandteile: **eigene Arbeit** (man kann andere nicht durch Erfahrungen führen, die man selbst nicht erkundet hat), **Theorie und klinische Fähigkeiten** und **supervidierte Praxis**.
 
-Unser vierjähriges Programm folgt diesem Weg in drei Stufen. Das erste Jahr ist der Selbsterfahrung gewidmet und offen für alle. Ab dem zweiten Jahr, nach einem Gespräch mit den Lehrenden, bauen die Studierenden Beratungskompetenz auf, lernen die oben beschriebenen transpersonalen Methoden und üben unter Supervision. Sie erwerben zuerst ein Zertifikat in transpersonalem Counseling und danach eines in fortgeschrittenem transpersonalem Counseling und Begleitung von Atemarbeit. Auf Wunsch ist auch der Weg zur EUROTAS-Zertifizierung möglich.
+Unser vierjähriges Programm folgt diesem Weg in drei Stufen. Das erste Jahr ist der Selbsterfahrung gewidmet und offen für alle. Ab dem zweiten Jahr, nach einem Gespräch mit den Lehrenden, bauen die Studierenden Beratungskompetenz auf, lernen die oben beschriebenen transpersonalen Methoden und üben unter Supervision. Im dritten Jahr erwerben sie ein Zertifikat in transpersonalem Counseling und im vierten eines in fortgeschrittenem transpersonalem Counseling (Psychotherapie, wo gesetzlich zulässig) und Begleitung von Atemarbeit. Auf Wunsch ist auch der Weg zur EUROTAS-Zertifizierung möglich.
 
 Bitte beachten Sie: Berufsbezeichnungen wie „Psychologe“ und „Psychotherapeut“ sind in vielen Ländern gesetzlich geschützt, und die Anforderungen unterscheiden sich je nach Land. Lesen Sie unseren [rechtlichen Hinweis](/legal-notice/) zur Verwendung der Bezeichnung.
 

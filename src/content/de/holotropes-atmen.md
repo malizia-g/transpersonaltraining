@@ -121,7 +121,7 @@ Körperarbeit wird nur eingesetzt, wenn der Prozess danach verlangt, und mit Ein
 
 Andere durch intensive Zustände zu begleiten, erfordert weit mehr als eine Technik: jahrelange eigene Erfahrung auf der Matte, Verständnis von Trauma und Psychopathologie, eine sorgfältige Abklärung vor der Teilnahme, eine klare Ethik der Körperarbeit und Praxis unter Supervision.
 
-In unserer vierjährigen Ausbildung ist **Holotropes Atmen** (Holotropic Breathing) eine der zentralen Praktiken. Die Studierenden atmen und sitzen während des gesamten Programms an den Wochenenden, lernen die Strategie der Sitzungen, Musik, Körperarbeit und Integration und assistieren erfahrenen Begleitenden unter Supervision. Die letzte Stufe führt zu einem Zertifikat in fortgeschrittenem transpersonalem Counseling und Begleitung von Atemarbeit. So ist unsere Holotropes Atmen Ausbildung aufgebaut.
+In unserer vierjährigen Ausbildung ist **Holotropes Atmen** (Holotropic Breathing) eine der zentralen Praktiken. Die Studierenden atmen und sitzen während des gesamten Programms an den Wochenenden, lernen die Strategie der Sitzungen, Musik, Körperarbeit und Integration und assistieren erfahrenen Begleitenden unter Supervision. Die letzte Stufe führt zu einem Zertifikat in fortgeschrittenem transpersonalem Counseling (Psychotherapie, wo gesetzlich zulässig) und Begleitung von Atemarbeit. So ist unsere Holotropes Atmen Ausbildung aufgebaut.
 
 → [Überblick über die Ausbildung](/training-overview/) · [Lehrplan](/curriculum/) · [Strategie von Sitzungen des Holotropen Atmens](/lectures/strategy-of-holotropic-breathwork-sessions/)
 

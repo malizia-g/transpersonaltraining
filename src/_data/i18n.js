@@ -75,8 +75,9 @@ module.exports = {
       languages: 'finden im West-Programm der Schule auf Englisch und im Ost-Programm auf Russisch statt.',
     },
     readInEnglish: 'Diese Seite auf Englisch lesen',
-    // The school trains counselors: "Counseling", not "Psychotherapie", wherever
-    // a text is about its training or certificates (Fabio, December 2026).
+    // The school's training and certificates are "Counseling" (Fabio, December 2026):
+    // third year counseling, fourth year advanced counseling ("Psychotherapie, wo
+    // gesetzlich zulässig"). General text may say "Psychotherapie".
     closing: {
       kicker: 'Unsere Ausbildung',
       heading: 'Möchten Sie mehr erfahren?',
