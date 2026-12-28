@@ -149,8 +149,7 @@ description: "The techniques we teach: Holotropic Breathing and experiential wor
             {% if introArticles.length %}
             <p class="mt-8 text-sm md:text-base text-[color:var(--c-body-dim)]">
                 Read the charter at length in
-                {% for a in introArticles %}<a href="{{ a.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ a.shortTitle }}</a>{% if not loop.last %}, {% endif %}{% endfor %},
-                or browse <a href="{{ '/lectures/' | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">all lecture topics</a>.
+                {% for a in introArticles %}<a href="{{ a.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ a.shortTitle }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.
             </p>
             {% endif %}
         </div>

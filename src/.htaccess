@@ -38,6 +38,9 @@ ErrorDocument 410 /404.html
 RewriteEngine On
 
 
+# The index of the lecture articles moved (Dec 2026). The articles stay in /lectures/<topic>/.
+RewriteRule ^lectures/?$ https://transpersonal-training.com/articles-from-lectures/ [R=301,L]
+
 # Lecture topics merged into the page of the subject they belong to (Dec 2026,
 # Topic column of the sheet), and the blog folded into the lecture pages.
 RewriteRule ^lectures/aspects-of-trauma/?$ https://transpersonal-training.com/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/ [R=301,L]

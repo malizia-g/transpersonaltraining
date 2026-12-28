@@ -1,8 +1,9 @@
 {% set heroImage = '/assets/images/Headers/hero-lectures-group-listening-wide' %}
 {% set heroAlt = 'A group of students listening during a lecture' %}
-{% set kicker = 'Online lecture topic' %}
+{% set kicker = 'Article from our lectures' if article else 'Online lecture topic' %}
 {% set heading = article.title if article else topic.title %}
 {% set subheading = ((topic.sessions.length + ' session' + ('s' if topic.sessions.length != 1 else '') + (' · ' if topic.teachers.length else '')) if topic.sessions.length else '') + (topic.teachers | names if topic.teachers.length else '') %}
+{% if article and topic.teachers.length %}{% set subheading = 'From the lectures of ' + (topic.teachers | names) %}{% endif %}
 {% include "detail-hero.njk" %}
 {% set crumb = topic.title %}
 {% include "detail-breadcrumb.njk" %}
@@ -22,7 +23,7 @@
                 </div>
                 {% endif %}
                 <div class="detail-prose {{ 'mt-10' if article else 'mt-4' }}">
-                    <p>These lectures are part of the online programme of the four-year <a href="{{ '/training-overview/' | url }}">Transpersonal Psychotherapy &amp; Holotropic Breathwork training</a>: live evening sessions on Zoom shared by the whole international East–West cohort, between the residential intensives.</p>
+                    <p>{{ 'This article is drawn from lectures in' if article else 'These lectures are part of' }} the online programme of the four-year <a href="{{ '/training-overview/' | url }}">Transpersonal Psychotherapy &amp; Holotropic Breathwork training</a>: live evening sessions on Zoom shared by the whole international East–West cohort, between the residential intensives.</p>
                 </div>
 
                 {% if topic.sessions.length %}
@@ -48,7 +49,7 @@
 
                 <div class="mt-10 flex flex-wrap gap-4">
                     <a href="{{ '/lectures-schedule/' | url }}" class="inline-flex items-center gap-2 text-[color:var(--c-sec)] hover:text-[color:var(--c-sec-dark)] font-medium">Full lecture calendar <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
-                    <a href="{{ '/lectures/' | url }}" class="inline-flex items-center gap-2 text-[color:var(--c-sec)] hover:text-[color:var(--c-sec-dark)] font-medium">All lecture topics <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                    <a href="{{ '/articles-from-lectures/' | url }}" class="inline-flex items-center gap-2 text-[color:var(--c-sec)] hover:text-[color:var(--c-sec-dark)] font-medium">All articles from our lectures <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                 </div>
             </div>
 

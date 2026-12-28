@@ -1,0 +1,60 @@
+---
+layout: base.njk
+permalink: /articles-from-lectures/
+title: "Articles from Our Lectures in Transpersonal Psychology"
+description: "Articles drawn from our online lectures: Holotropic Breathwork, counselling skills, Jung, Grof, trauma, spiritual emergency. With translations in six languages."
+---
+{#- Not in the menu, nor linked from the general pages (Fabio, December 2026):
+    people reach it from a search engine or from one of the articles. It is the
+    one English page that shows links to the translations. -#}
+{% set topics = lectureEvents | lectureTopics %}
+{% set heroImage = '/assets/images/Headers/hero-lectures-group-listening-wide' %}
+{% set heroAlt = 'A group of students listening during a lecture' %}
+{% set kicker = 'Articles' %}
+{% set heading = 'Articles from our lectures' %}
+{% set subheading = 'Written from the live online lectures of our teachers' %}
+{% include "detail-hero.njk" %}
+
+<div class="bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
+    <nav aria-label="Breadcrumb" class="container mx-auto px-6 py-4">
+        <div class="flex items-center gap-2 text-sm text-[color:var(--c-body-dim)]">
+            <a href="{{ '/' | url }}" class="hover:text-[color:var(--c-link)] transition-colors">Home</a>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            <span class="text-[color:var(--c-heading)] font-medium">Articles from our lectures</span>
+        </div>
+    </nav>
+</div>
+
+<section class="py-16 md:py-20 bg-[color:var(--c-paper-hi)]">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <p class="text-lg text-[color:var(--c-body)] leading-relaxed mb-10">
+                Between the residential intensives the whole East–West cohort meets online for weekly evening lectures. These articles are drawn from them. Each one is in English, and where a translation exists you will find it under the title. For the dates of the lectures see the <a href="{{ '/lectures-schedule/' | url }}" class="text-[color:var(--c-link)] underline underline-offset-4">lecture schedule</a>.
+            </p>
+            <ul class="grid sm:grid-cols-2 gap-4">
+                {% for t in topics %}{% if t | hasArticle %}
+                {% set versions = t.url | translationsOf %}
+                <li class="p-5 bg-[color:var(--c-paper-card)] border border-[color:var(--c-line)]">
+                    <a href="{{ t.url | url }}" class="block text-lg font-serif font-bold text-[color:var(--c-heading)] hover:text-[color:var(--c-link)]">{{ t.title }}</a>
+                    {% if t.teachers.length %}<span class="block text-xs text-[color:var(--c-body-dim)] mt-1">From the lectures of {{ t.teachers | names }}</span>{% endif %}
+                    {% if versions.length %}
+                    <ul class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-sm" aria-label="Translations">
+                        {% for lang, L in i18n %}{% for v in versions %}{% if v.lang == lang %}
+                        <li><a href="{{ v.url | url }}" hreflang="{{ lang }}" lang="{{ lang }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ lang | languageName }}</a></li>
+                        {% endif %}{% endfor %}{% endfor %}
+                    </ul>
+                    {% endif %}
+                </li>
+                {% endif %}{% endfor %}
+            </ul>
+
+            <h2 class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)] mt-14 mb-5">Other lecture topics</h2>
+            <p class="text-[color:var(--c-body)] leading-relaxed mb-4">Topics taught in the lectures that do not have an article yet.</p>
+            <ul class="flex flex-wrap gap-x-6 gap-y-2">
+                {% for t in topics %}{% if not (t | hasArticle) %}
+                <li><a href="{{ t.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ t.title }}</a></li>
+                {% endif %}{% endfor %}
+            </ul>
+        </div>
+    </div>
+</section>

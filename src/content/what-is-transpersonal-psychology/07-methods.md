@@ -21,4 +21,4 @@ The methods taught in our training include:
 - **Meditation and heart-based therapy** — cultivating presence and heart coherence. → [Meditation and heart-based therapy (Arka Dhyana)](/lectures/meditation-and-heart-based-therapy/)
 - **Trauma work** — personal, ancestral and collective. → [The alchemy of trauma](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) · [Collective and transgenerational trauma](/lectures/collective-and-transgenerational-trauma/)
 
-For a full overview, see our page on [transpersonal therapy techniques](/techniques/) and the complete list of [lecture topics](/lectures/).
+For a full overview, see our page on [transpersonal therapy techniques](/techniques/).
