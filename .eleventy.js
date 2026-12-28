@@ -83,6 +83,11 @@ module.exports = function(eleventyConfig) {
     const complete = related && picked.filter((p) => p.data.order).length === related.length;
     return (complete ? picked : others).map((p) => ({ url: p.url, name: p.data.crumbName }));
   });
+  // 'it' → 'Italiano': a language named in itself, for the links to a translation.
+  eleventyConfig.addFilter('languageName', (lang) => {
+    const name = new Intl.DisplayNames([lang], { type: 'language' }).of(lang);
+    return name.charAt(0).toLocaleUpperCase(lang) + name.slice(1);
+  });
   eleventyConfig.addFilter('translationsOf', (url) => translations[url] || []);
   eleventyConfig.addFilter('t', (text, lang) => {
     if (!lang || lang === 'en') return text;
