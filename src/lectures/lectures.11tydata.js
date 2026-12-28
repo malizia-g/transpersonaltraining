@@ -75,7 +75,7 @@ module.exports = {
     before: (lectures) => lectureTopics(lectures),
     addAllPagesToCollections: true,
   },
-  breadcrumbParent: { name: 'Lecture topics', url: '/lectures/' },
+  breadcrumbParent: { name: 'Articles from our lectures', url: '/articles-from-lectures/' },
   eleventyComputed: {
     article: (data) => articleFor(data.topic),
     noSitemap: (data) => NOINDEX_TOPICS.has(data.topic.slug) && !articleFor(data.topic),

@@ -295,6 +295,7 @@ These pages are generated, not written by hand:
 |---|---|---|
 | `/teachers/<id>/` | teacher | `src/_data/teachers/<id>.md` |
 | `/seminars/<slug>/` | row of the **Seminars** sheet | the sheet + `src/_data/venues.js` |
+| `/articles-from-lectures/` | (one page) the list of all the lecture articles, with links to their translations. Not in the menu on purpose; `/lectures/` redirects to it | `src/articles-from-lectures.njk` |
 | `/lectures/<topic>/` | lecture *topic* (all sessions on it) | the **Lectures** sheet, grouped in `lib/site-model.js` |
 
 **Seminars sheet columns** (after ImageUrl):

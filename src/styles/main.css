@@ -698,6 +698,10 @@ body.mobile-menu-open { overflow: hidden; }
 .lecture-article > :first-child { margin-top: 0; }
 .lecture-article p + h2, .lecture-article ul + h2, .lecture-article ol + h2, .lecture-article blockquote + h2 { margin-top: 2.75rem; }
 .lecture-article blockquote { margin: 1.75rem 0; }
+/* Wide tables scroll inside themselves on a phone, never the page. */
+.lecture-article table { display: block; overflow-x: auto; margin: 1.75rem 0; border-collapse: collapse; font-size: .95rem; line-height: 1.5; }
+.lecture-article th, .lecture-article td { min-width: 9rem; padding: .7rem .9rem; border: 1px solid var(--c-line); text-align: left; vertical-align: top; }
+.lecture-article th { background: var(--c-paper-card); color: var(--c-heading); font-weight: 600; }
 .lecture-article-credit { margin-top: 2.5rem !important; padding-top: 1.25rem; border-top: 1px solid var(--c-line); font-size: .9rem; font-style: italic; color: var(--c-body-dim); }
 
 /* Venue directions accordion (_includes/venue-directions.njk): our own

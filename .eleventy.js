@@ -71,6 +71,11 @@ module.exports = function(eleventyConfig) {
     }
     return translations;
   });
+  // 'it' → 'Italiano': a language named in itself, for the links to a translation.
+  eleventyConfig.addFilter('languageName', (lang) => {
+    const name = new Intl.DisplayNames([lang], { type: 'language' }).of(lang);
+    return name.charAt(0).toLocaleUpperCase(lang) + name.slice(1);
+  });
   eleventyConfig.addFilter('translationsOf', (url) => translations[url] || []);
   eleventyConfig.addFilter('t', (text, lang) => {
     if (!lang || lang === 'en') return text;
@@ -295,6 +300,7 @@ module.exports = function(eleventyConfig) {
   // Path filter on the two schedule pages.
   eleventyConfig.addFilter('trainingPaths', (list) => model.pathsIn(list));
   eleventyConfig.addFilter('lectureTopics', (lectures) => model.lectureTopics(lectures));
+  eleventyConfig.addFilter('hasArticle', (topic) => Boolean(lectureArticles.articleFor(topic)));
   eleventyConfig.addFilter('lectureTopicUrl', (lecture) => model.lectureTopicUrl(lecture));
   // Links from School Pillars to the lecture-topic articles. The content file
   // names them by topic slug in its front matter — `articles:` maps a leaf's
