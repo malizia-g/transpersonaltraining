@@ -163,7 +163,7 @@ Se vuoi provare il lavoro transpersonale come cliente, i nostri studenti in form
 
 Non c'è una strada sola, ma la maggior parte delle formazioni serie ha tre ingredienti in comune: il **lavoro personale** (non puoi guidare altri attraverso esperienze che non hai esplorato tu), **la teoria e le competenze cliniche** e **la pratica supervisionata**.
 
-Il nostro programma quadriennale segue questo percorso in tre livelli. Il primo anno è dedicato alla crescita personale ed è aperto a tutti. Dal secondo anno, dopo un colloquio con i docenti, gli studenti sviluppano competenze di counseling, imparano i metodi transpersonali descritti sopra e fanno pratica sotto supervisione, verso un certificato in counseling transpersonale nel terzo anno e uno in counseling transpersonale avanzato (psicoterapia, dove la legge lo consente) e facilitazione del breathwork nel quarto, con un percorso facoltativo di certificazione EUROTAS.
+Il nostro programma quadriennale segue questo percorso in tre livelli. Il primo anno è dedicato alla crescita personale ed è aperto a tutti. Dal secondo anno, dopo un colloquio con i docenti, gli studenti sviluppano competenze di counseling, imparano i metodi transpersonali descritti sopra e fanno pratica sotto supervisione, verso un certificato in counseling transpersonale nel terzo anno e uno in counseling transpersonale avanzato (psicoterapia, [dove la legge consente l'uso del termine](/legal-notice/)) e facilitazione del breathwork nel quarto, con un percorso facoltativo di certificazione EUROTAS.
 
 Un'avvertenza: titoli professionali come «psicologo» e «psicoterapeuta» sono protetti per legge in molti Paesi, con requisiti diversi da Paese a Paese. Leggi la nostra [nota legale](/legal-notice/) sull'uso del titolo.
 

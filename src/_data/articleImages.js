@@ -14,6 +14,10 @@ module.exports = {
       en: 'Mixed-media mandala: a yellow and red core in a white circle speckled with red, held by a torn black ring',
       it: 'Mandala a tecnica mista: un nucleo giallo e rosso in un cerchio bianco punteggiato di rosso, chiuso da un anello nero strappato',
       de: 'Mandala in Mischtechnik: ein gelb-roter Kern in einem weißen, rot gesprenkelten Kreis, umschlossen von einem gerissenen schwarzen Ring',
+      es: 'Mandala en técnica mixta: un núcleo amarillo y rojo en un círculo blanco salpicado de rojo, cerrado por un anillo negro rasgado',
+      fr: 'Mandala en technique mixte : un noyau jaune et rouge dans un cercle blanc moucheté de rouge, entouré d’un anneau noir déchiré',
+      pl: 'Mandala w technice mieszanej: żółto-czerwone jądro w białym kręgu nakrapianym czerwienią, otoczone rozdartym czarnym pierścieniem',
+      ru: 'Мандала в смешанной технике: жёлто-красное ядро в белом круге с красными брызгами, окружённое рваным чёрным кольцом',
     },
   },
   '/what-is-transpersonal-psychology/': {
@@ -23,6 +27,10 @@ module.exports = {
       en: 'Painted mandala: a tree crown at the top, a red seed in the centre and roots in yellow earth below, with blue and gold waves on both sides',
       it: 'Mandala dipinto: in alto la chioma di un albero, al centro un seme rosso, in basso le radici nella terra gialla, ai lati onde blu e oro',
       de: 'Gemaltes Mandala: oben eine Baumkrone, in der Mitte ein roter Samen, unten Wurzeln in gelber Erde, an den Seiten blaue und goldene Wellen',
+      es: 'Mandala pintado: arriba la copa de un árbol, en el centro una semilla roja, abajo raíces en tierra amarilla y a los lados olas azules y doradas',
+      fr: 'Mandala peint : en haut la cime d’un arbre, au centre une graine rouge, en bas des racines dans la terre jaune, sur les côtés des vagues bleues et dorées',
+      pl: 'Malowana mandala: u góry korona drzewa, pośrodku czerwone nasiono, na dole korzenie w żółtej ziemi, po bokach niebieskie i złote fale',
+      ru: 'Нарисованная мандала: вверху крона дерева, в центре красное семя, внизу корни в жёлтой земле, по бокам синие и золотые волны',
     },
   },
   '/lectures/collective-and-transgenerational-trauma/': {

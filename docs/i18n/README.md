@@ -11,6 +11,14 @@ languages lectures and seminars are held in, the links lead to the English pages
 | `/it/psicologia-transpersonale/` | `/what-is-transpersonal-psychology/` | `src/content/it/psicologia-transpersonale.md` |
 | `/de/holotropes-atmen/` | `/holotropic-breathwork-weekends/` | `src/content/de/holotropes-atmen.md` |
 | `/de/transpersonale-psychologie/` | `/what-is-transpersonal-psychology/` | `src/content/de/transpersonale-psychologie.md` |
+| `/es/psicologia-transpersonal/` | `/what-is-transpersonal-psychology/` | `src/content/es/psicologia-transpersonal.md` |
+| `/es/respiracion-holotropica/` | `/holotropic-breathwork-weekends/` | `src/content/es/respiracion-holotropica.md` |
+| `/fr/psychologie-transpersonnelle/` | `/what-is-transpersonal-psychology/` | `src/content/fr/psychologie-transpersonnelle.md` |
+| `/fr/respiration-holotropique/` | `/holotropic-breathwork-weekends/` | `src/content/fr/respiration-holotropique.md` |
+| `/pl/oddychanie-holotropowe/` | `/holotropic-breathwork-weekends/` | `src/content/pl/oddychanie-holotropowe.md` |
+| `/pl/psychologia-transpersonalna/` | `/what-is-transpersonal-psychology/` | `src/content/pl/psychologia-transpersonalna.md` |
+| `/ru/holotropnoe-dyhanie/` | `/holotropic-breathwork-weekends/` | `src/content/ru/holotropnoe-dyhanie.md` |
+| `/ru/transpersonalnaya-psihologiya/` | `/what-is-transpersonal-psychology/` | `src/content/ru/transpersonalnaya-psihologiya.md` |
 
 To add a page:
 
