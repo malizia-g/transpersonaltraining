@@ -16,7 +16,7 @@ description: "What Holotropic Breathwork is, how a session works and who it is f
 
 ## What happens on a weekend
 
-You work in pairs. One person lies on a mat and breathes, a little deeper and faster than usual, with music that follows the shape of a session: an opening, a build-up, a peak, then the heart and a long, quiet ending. The other person sits beside them as a *sitter*: they watch over the breather, bring water or a tissue, accompany them to the toilet, and call a facilitator when it is needed. Then the two swap. On a double weekend everyone breathes once and sits once.
+You work in pairs. One person lies on a mat and breathes, a little deeper and faster than usual, with music that follows the shape of a session: an opening, a build-up, a peak, then the heart and a long, quiet ending. The other person sits beside them as a *[sitter](/lectures/holding-space/)*: they watch over the breather, bring water or a tissue, accompany them to the toilet, and call a facilitator when it is needed. Then the two swap. On a double weekend everyone breathes once and sits once.
 
 A session can last three hours, sometimes four or five. Afterwards each person draws a mandala, and the group meets to share. Everyone says what they want to say, and nobody interprets it.
 

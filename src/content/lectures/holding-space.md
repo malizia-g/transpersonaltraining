@@ -35,7 +35,7 @@ Our lives unfold in four holding environments: the mother's womb, the family and
 >
 > *— Bernadette Blin*
 
-Clinicians often call this stance unconditional love, though "unconditional presence" describes it more cleanly. It has little to do with romantic warmth or personal liking. Because "love and appreciation are not the same thing," you do not need to endorse a client's harmful choices, or even enjoy their personality, to keep your heart open without judgement.
+Clinicians often call this stance [unconditional love](/lectures/love-in-the-context-of-psychotherapy/), though "unconditional presence" describes it more cleanly. It has little to do with romantic warmth or personal liking. Because "love and appreciation are not the same thing," you do not need to endorse a client's harmful choices, or even enjoy their personality, to keep your heart open without judgement.
 
 > "Accepting them as they are doesn't mean we have to agree with what they are doing, or to appreciate them in doing so. Love and appreciation are not the same thing."
 >
@@ -53,9 +53,9 @@ Until a client's unconscious trusts that field, depth work stalls. Protective br
 
 ## The 3S Diamond and the Sitter Role in Breathwork
 
-Non-ordinary states test holding space at full intensity. During Holotropic Breathwork, sustained breathing and evocative music lower mental defences, so that biographical memories, perinatal imprints, and transpersonal material rise naturally.
+[Non-ordinary states](/lectures/holotropic-states-of-consciousness/) test holding space at full intensity. During Holotropic Breathwork, sustained breathing and [evocative music](/lectures/music-in-holotropic-breathwork/) lower mental defences, so that biographical memories, [perinatal imprints](/lectures/perinatal-matrices-death-and-rebirth/), and transpersonal material rise naturally.
 
-Breathwork follows an almost homeopathic principle: it amplifies what is already held inside until trapped energy exhausts itself and releases. Because the client's own **inner healer** directs the process, facilitation rests on a clinical compass called the **3S Diamond**: **Support, Support, Support**, grounded in **Safety** and **Surrender**.
+Breathwork follows an almost homeopathic principle: it amplifies what is already held inside until trapped energy exhausts itself and releases. Because the client's own **[inner healer](/lectures/strategy-of-holotropic-breathwork-sessions/)** directs the process, facilitation rests on a clinical compass called the **3S Diamond**: **Support, Support, Support**, grounded in **Safety** and **Surrender**.
 
 > "You are not trying to fix a person. You are just going together. This is the main strategy."
 >
@@ -69,7 +69,7 @@ In group breathwork, holding space is shared between lead facilitators and pairs
 
 - **Protecting the head and perimeter:** Before breathing begins, the sitter keeps the breather's head clear of walls, furniture, and neighbouring mats. We have two arms and two legs to absorb bumps, yet only one head.
 - **Quiet availability:** Attentive sitters hand over tissues, offer water when asked, or call a facilitator for bodywork without advising, interpreting, or hovering.
-- **Honouring sleepiness agreements:** Participants who were born under anaesthesia, or who dissociate automatically, may drift into sudden sleepiness, feeling "not at home in their body." The facilitator does not shame them. Before the session they agree that the sitter will gently whisper, *"Stay with the breath,"* which helps unconscious withdrawal turn gradually into present awareness.
+- **Honouring sleepiness agreements:** Participants who were born under anaesthesia, or who [dissociate](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) automatically, may drift into sudden sleepiness, feeling "not at home in their body." The facilitator does not shame them. Before the session they agree that the sitter will gently whisper, *"Stay with the breath,"* which helps unconscious withdrawal turn gradually into present awareness.
 - **Keeping clear limits:** Sitters are never obliged to meet every physical request. If a hug or touch feels uncomfortable, the sitter simply declines or calls a facilitator.
 
 ## Emotional Containment vs. Rescuing: Stepping Out of the Saviour Complex
@@ -80,11 +80,11 @@ Beginners often equate holding space with making sure the client leaves smiling.
 >
 > *— Lyudmila Skartsesku*
 
-When a helper secretly needs a client to improve, subtle control slips in. They may rush past confusion, steer integration with tidy theories, or treat tears as problems to extinguish. Even at the end of a regression session, a client may sit in raw uncertainty. The therapist resists forcing an uplifting finish, checks directly whether the client feels okay to pause there, offers an optional grounding image if helpful, and respects their pace. Only acute physical distress overrides the clock: if painful pressure lingers in the head or chest after breathwork, a facilitator stays with the participant until brief breathing or movement settles it.
+When a helper secretly needs a client to improve, subtle control slips in. They may rush past confusion, steer integration with tidy theories, or treat tears as problems to extinguish. Even at the end of a [regression session](/lectures/regression-therapy/), a client may sit in raw uncertainty. The therapist resists forcing an uplifting finish, checks directly whether the client feels okay to pause there, offers an optional grounding image if helpful, and respects their pace. Only acute physical distress overrides the clock: if painful pressure lingers in the head or chest after breathwork, a facilitator stays with the participant until brief breathing or movement settles it.
 
 ### Holding Space During Intense Shadow Energy and Panic
 
-Deep sessions sometimes stir material that rattles inexperienced helpers: silent hopelessness linked to the "dark night of the soul," suffocation panic from birth memories, or surges of fierce rage known in older trainings as "demonic energy." Under severe early trauma, the psyche splits into opposing parts to survive. When that split-off charge surfaces as strange vocalisations, thrashing, or terror, halting the release out of fear often re-traumatises the person. **Emotional containment** gives steady protection:
+Deep sessions sometimes stir material that rattles inexperienced helpers: silent hopelessness linked to the "[dark night of the soul](/lectures/spiritual-emergency/)," suffocation panic from birth memories, or surges of fierce rage known in older trainings as "demonic energy." Under severe early trauma, the psyche splits into opposing parts to survive. When that split-off charge surfaces as strange vocalisations, thrashing, or terror, halting the release out of fear often re-traumatises the person. **Emotional containment** gives steady protection:
 
 | **Clinical Moment** | **Rescuing or Reactive Reflex** | **Grounded Holding Space Response** |
 |---|---|---|
@@ -97,7 +97,7 @@ Deep sessions sometimes stir material that rattles inexperienced helpers: silent
 When strong shadow energy emerges, four steps keep containment safe:
 
 1. **Speak the person's name and state yours.** Hearing their own name anchors the breather in the present room, so they recognise an old memory and not an outside threat, while your voice affirms, *"I am on your side. Do not fight against us."*
-2. **Welcome the expression without fear.** Inviting the energy out through voice or movement follows process-oriented work with the "spirit of the symptom" and shifts destructive charge toward integration.
+2. **Welcome the expression without fear.** Inviting the energy out through voice or movement follows [process-oriented work](/lectures/process-oriented-therapy/) with the "spirit of the symptom" and shifts destructive charge toward integration.
 3. **Provide bilateral containment when needed.** Two helpers hold firmly along the breather's left and right sides. This creates a safe boundary, so the body can discharge a "volcanic explosion of energy" without injury.
 4. **Keep calm.** Seeing that the facilitator is unafraid teaches the breather that their deepest intensities are survivable.
 

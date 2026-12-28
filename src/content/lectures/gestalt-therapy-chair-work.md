@@ -53,7 +53,7 @@ Staying with those stalled impulses often reveals the **polarisation phase**: en
 
 At the bottom of that deadlock lies something Perls discovered late in life (at age seventy-three, shortly before his death) while receiving painful structural fascia sessions (**Rolfing**) from Ida Rolf. During one session, Perls went rigid, temporarily stopped breathing, and for two terrifying minutes of complete paralysis feared he was dying. Afterwards he wrote that "Mrs. Elbow" had unlocked his cramped, imploded heart. Someone who had felt "condemned to life" now felt blessed with aliveness.
 
-Perls named that bottleneck the **impasse**: the existential dead end where old coping strategies collapse and we feel deaf, mute, and trapped in a tight vortex. People routinely endure years of quiet misery just to avoid those two unbearable minutes of surrendering to it. Yet moving straight through that narrow eye of the needle mirrors the birth transition itself and brings lasting liberation on the far side.
+Perls named that bottleneck the **impasse**: the existential dead end where old coping strategies collapse and we feel deaf, mute, and trapped in a tight vortex. People routinely endure years of quiet misery just to avoid those two unbearable minutes of surrendering to it. Yet moving straight through that narrow eye of the needle mirrors the [birth transition](/lectures/perinatal-matrices-death-and-rebirth/) itself and brings lasting liberation on the far side.
 
 ### Why Sadness Is Alive and Depression Is Numb
 
@@ -65,7 +65,7 @@ Telling emotions apart prevents subtle avoidance. **Sadness**, however painful, 
 
 ### The Paradoxical Theory of Change
 
-Most clients enter therapy determined to amputate parts they dislike: anxiety, neediness, jealousy, or self-doubt. Yet trying to force a part of yourself to vanish is disguised self-hatred. Anyone locked in a dark cellar for thirty years does not step out tame and smiling, and banished inner parts only fight back harder.
+Most clients enter therapy determined to amputate parts they dislike: anxiety, neediness, jealousy, or self-doubt. Yet trying to force a part of yourself to vanish is disguised self-hatred. Anyone locked in a dark cellar for thirty years does not step out tame and smiling, and banished [inner parts](/lectures/psychosynthesis/) only fight back harder.
 
 Arnold Beisser's paradoxical theory of change can be summarised simply in German as *"Was ist, darf sein, und was sein darf, kann sich verändern"* (what is, is allowed to be, and what is allowed to be can change). Lasting shifts happen when aspects we once despised are met with warmth, truth, and honest dialogue.
 
@@ -80,7 +80,7 @@ Arnold Beisser's paradoxical theory of change can be summarised simply in German
 Chair work covers two broad territories:
 
 - **External relationships:** A living or deceased parent, partner, ex-spouse, friend, or employer with whom communication remains tangled or unspoken.
-- **Internal parts and somatic symptoms:** An [inner child](/lectures/hypnotherapy-and-the-inner-child/), a terrified protector, a harsh critic, an attitude such as chronic contempt, or even a physical symptom or organ (drawing from body-part constellation work, where a tight diaphragm or persistent pain often behaves with surprising, wordless urgency once given a seat).
+- **Internal parts and somatic symptoms:** An [inner child](/lectures/hypnotherapy-and-the-inner-child/), a terrified protector, a harsh critic, an attitude such as chronic contempt, or even a physical symptom or organ (drawing from body-part [constellation work](/lectures/family-constellations/), where a tight diaphragm or persistent pain often behaves with surprising, wordless urgency once given a seat).
 
 One rule keeps sessions clean: **always keep the "I" sitting in one chair speaking directly to one person or one part in the other chair.** Having two isolated inner parts debate each other removes the grounded self from the room and quickly tangles into endless stalemate. Likewise, mixing two unrelated topics or people onto one chair muddies the emotional current.
 
@@ -126,7 +126,7 @@ Here, advice often shared alongside holotropic breathwork helps: hang the drawin
 
 ### What is the difference between working with a real person and an inner part in Gestalt chair work?
 
-With an inner part (such as a scared child, critic, or bodily symptom), regular chair switching helps both aspects listen to and integrate one another under the grounded "I." With a real external person (such as a parent or partner), practitioners typically let the client fully express withheld anger, grief, or boundaries before switching, so that empathy does not become premature self-silencing.
+With an inner part (such as a scared child, critic, or bodily symptom), regular chair switching helps both aspects listen to and integrate one another under the grounded "I." With a real external person (such as a parent or partner), practitioners typically let the client fully express withheld anger, grief, or boundaries before switching, so that [empathy](/lectures/counseling-skills/) does not become premature self-silencing.
 
 ### Why do Gestalt therapists avoid talking about childhood history for weeks before starting?
 

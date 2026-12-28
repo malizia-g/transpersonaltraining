@@ -86,21 +86,21 @@ Forensic psychiatric assessments illustrate this blind spot starkly. Severely me
 
 ### Borderline splitting and couple dynamics
 
-In **borderline dynamics**, both poles of the central drama are projected forcefully outward. Within seconds, a person can flip from feeling annihilated as the "little me" into fierce rage against a perceived persecutor.
+In **[borderline dynamics](https://www.nimh.nih.gov/health/topics/borderline-personality-disorder)**, both poles of the central drama are projected forcefully outward. Within seconds, a person can flip from feeling annihilated as the ["little me"](/lectures/hypnotherapy-and-the-inner-child/) into fierce rage against a perceived persecutor.
 
 Subtler versions bind couples through **corresponding energy fields**. Someone who survived an absent parent by over-caring often pairs with someone who survived an intrusive caregiver by withdrawing into thought and distance. Anxious caretaking feels suffocating and triggers withdrawal; withdrawal triggers abandonment fear and intensifies caretaking. Both act as victim and covert perpetrator while demanding that the other change.
 
 ### Cultural narcissism and collective hostility
 
-Contemporary Western culture amplifies **narcissistic ideals** of perfection and appearance, and falling short sparks rapid shame. Collectively, leaders and nations replay the identical script, cultivating fear to push populations into helplessness while framing aggression as self-defence.
+Contemporary Western culture amplifies **narcissistic ideals** of perfection and appearance, and falling short sparks rapid shame. Collectively, [leaders and nations](/lectures/collective-and-transgenerational-trauma/) replay the identical script, cultivating fear to push populations into helplessness while framing aggression as self-defence.
 
 ## 5. Beyond Guilt and Shame: Seven Basic Emotions
 
-Inner work frequently stalls inside **shame** and **guilt**. Shame is an impulse to hide or run away. Guilt weighs like depression (*"I shouted again, I am awful"*) and keeps attention on self-pity, away from genuine accountability.
+Inner work frequently stalls inside **[shame](/lectures/emotions-shame-fear-guilt/)** and **guilt**. Shame is an impulse to hide or run away. Guilt weighs like depression (*"I shouted again, I am awful"*) and keeps attention on self-pity, away from genuine accountability.
 
 Healing separates **fault** from **responsibility**. A child bore no fault for parental neglect or hostility, yet an adult who stays trapped inside old defences remains **responsible** today. Beneath guilt and shame lie **seven basic emotions** where true transformation occurs: **sadness, anger, fear, joy, and love**, alongside **disgust** and **desperation**.
 
-One simple test distinguishes present reality from past trauma: **compare the size of the feeling to the event**. When minor criticism ruins an entire day, the excess charge points toward an activated "little me" wound, and sometimes toward family-system or karmic entanglements.
+One simple test distinguishes present reality from past trauma: **compare the size of the feeling to the event**. When minor criticism ruins an entire day, the excess charge points toward an activated "little me" wound, and sometimes toward [family-system](/lectures/family-constellations/) or karmic entanglements.
 
 ## 6. The Transpersonal Way Out: Inner Warrior and Heart Presence
 
@@ -110,7 +110,7 @@ Up to roughly age ten or twelve, children genuinely are victims. In adult confli
 >
 > *— Dr. Stefan Dressler*
 
-Because the ego matrix lives in the judging mind, analysis alone rarely dissolves it. Awareness must sink down into the **heart centre** (fourth chakra):
+Because the ego matrix lives in the judging mind, analysis alone rarely dissolves it. Awareness must sink down into the **[heart centre](/lectures/meditation-and-heart-based-therapy/)** (fourth chakra):
 
 > "The mind is not curious at all. The mind always knows everything; it's right and wrong. But on a heart level, the heart is curious, because the heart is always interested in the relationship, in the space between me and the other person."
 >
@@ -122,7 +122,7 @@ In conflict or reflection afterward, three steps interrupt the routine:
 2. **Drop attention into the centre of the chest**, leaving mental defence behind.
 3. **Practise curiosity**, experimenting with the Sufi discipline of considering, *"The other person is right."*
 
-Three gifts allow life to flourish: **time**, **presence**, and **space**. Somatic **body sculptures** (embodying the victim, critic, or a protective creature like an armoured turtle) also make invisible patterns tangible. Recognising the drama everywhere initially brings shock, which calls for **gentleness and care**, not ego effort. At the bottom of avoidance lies our deepest terror: **separation from life and from God**, alongside pre-verbal grief from infancy where love was absent. Yet painful feelings move in finite waves, peaking and fading; only love expands infinitely.
+Three gifts allow life to flourish: **time**, **[presence](/lectures/holding-space/)**, and **space**. Somatic **body sculptures** (embodying the victim, critic, or a protective creature like an armoured turtle) also make invisible patterns tangible. Recognising the drama everywhere initially brings shock, which calls for **gentleness and care**, not ego effort. At the bottom of avoidance lies our deepest terror: **separation from life and from God**, alongside pre-verbal grief from infancy where love was absent. Yet painful feelings move in finite waves, peaking and fading; only love expands infinitely.
 
 > "Every feeling is just a wave, except love. Love is the only feeling which can expand to the infinite. All the other feelings have got a peak point and then go down again, so we don't have to fear feelings in our heart."
 >

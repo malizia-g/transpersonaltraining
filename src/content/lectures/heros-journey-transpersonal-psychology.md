@@ -18,7 +18,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1_qT367XbWyQwMmTJ_YxswWOAqf6yss2jJFli945wgTw/edit
 ---
-Myths survive for thousands of years because they describe what happens inside human beings when ordinary life breaks open. When Joseph Campbell published *The Hero with a Thousand Faces* in 1949, he called this recurring structure a monomyth: a universal three-part circle of **departure**, **initiation** in the underworld of the unconscious, and **return** to the community. These are living stories, and we live them.
+Myths survive for thousands of years because they describe what happens inside human beings when ordinary life breaks open. When [Joseph Campbell](https://www.jcf.org/) published *The Hero with a Thousand Faces* in 1949, he called this recurring structure a monomyth: a universal three-part circle of **departure**, **initiation** in the underworld of the unconscious, and **return** to the community. These are living stories, and we live them.
 
 > "Read the myths not as something that happens out there, but as something that is going to happen to you and is happening to you."
 >
@@ -36,7 +36,7 @@ Even when the call is unmistakable, the first instinct is often to refuse it. St
 
 ### Helpers and Threshold Guardians
 
-Once a person commits to moving forward, unexpected support appears. In fairy tales, the magical helper is often a beggar or an old woman whom the hero has treated with kindness. Today that guide is often a transpersonal therapist or mentor.
+Once a person commits to moving forward, unexpected support appears. In fairy tales, the magical helper is often a beggar or an old woman whom the hero has treated with kindness. Today that guide is often a [transpersonal therapist](/lectures/foundations-of-transpersonal-psychotherapy/) or mentor.
 
 Still, no traveller walks straight into the unconscious. At the threshold stand guardians representing the boundaries of one's current horizon and habits. Crossing that door takes the attitude in Campbell's advice: "Say yes to the adventure of being alive."
 
@@ -54,13 +54,13 @@ After the initial thrill of setting out, the road of trials grows dark. Campbell
 
 This pattern shows up vividly in holotropic breathwork. Intense sessions stir up buried grief, physical terror, or old memories strong enough to make someone hesitate before returning to the mat. Campbell's principle holds here: "Do the things that are scary. It's okay to be scared. It shouldn't stop you to go further." Each breathwork session puts the breather inside a compressed Hero's Journey. Beginners rarely find it comfortable right away. It often takes 12 or 20 sessions before fear loosens its grip on the mind and ego enough for genuine enjoyment to appear.
 
-On this road of trials, the personal past loses its stranglehold. Old infantile stories of being a passive victim dissolve, and there is room to take responsibility for adult life.
+On this road of trials, the personal past loses its stranglehold. Old infantile stories of being a [passive victim](/lectures/psychopathology-transpersonal-view/) dissolve, and there is room to take responsibility for adult life.
 
 ### Meeting the Feminine, Temptation, and the Father
 
 Traditional myths map four encounters inside the initiation phase:
 
-- **Meeting the Goddess and the mystical marriage.** Paleolithic figures like the 35,000-year-old Venus of Hohle Fels point to an older sense of feminine power rooted in presence and being, in contrast with constant masculine doing. Psychologically, a man meets his *anima* and a woman meets her *animus*, and both recognise male and female as two halves of one whole. This "mystical marriage" has nothing to do with ordinary sexuality; it heals an inner split.
+- **Meeting the Goddess and the mystical marriage.** Paleolithic figures like the 35,000-year-old Venus of Hohle Fels point to an older sense of feminine power rooted in presence and being, in contrast with constant masculine doing. Psychologically, a man meets his *[anima](/lectures/analytical-psychology-c-g-jung/)* and a woman meets her *animus*, and both recognise male and female as two halves of one whole. This "mystical marriage" has nothing to do with ordinary sexuality; it heals an inner split.
 - **Temptation.** Figures like Circe on her island in the *Odyssey*, or the temptations placed before the Buddha and Jesus, test the traveller's integrity. Comfort, short-term pleasure, or attachment to a single person or role can stall the quest. Eventually the flesh and ordinary worldly rewards feel too small, and the search moves toward something deeper than daily pleasure.
 - **Atonement with the father (or mother).** In early life, the child often sees the father as a rival interrupting total union with the mother, an image echoed darkly in Goya's painting of Saturn devouring his child. Yet in traditional initiation, older men lead boys and older women lead girls into the larger world, cutting the infantile bond to the mother so the young person can stand as an adult. Modern material cultures have largely lost these rites of passage, and many adults are left wrestling with unresolved childhood resentment.
 - **Apotheosis and the ultimate boon.** Passing beyond fear of death and the split between good and evil, the hero discovers that what was sought outside already lives within. That recognition yields the "boon," an elixir or hard-won clarity meant to be carried back home.
@@ -97,13 +97,13 @@ And then there is the smallest scale: a single [Holotropic Breathing](/holotropi
 
 For a therapist or facilitator, the map is a working tool, and arguably an ethical one. Most people in a genuine crisis of transformation do not experience it as a hero's journey; they experience it as something breaking. Without a map this reads as pathology or personal failure. With it, the same material becomes recognisable: this is the call, and what feels like falling apart is often an old structure loosening its grip so that something larger can take shape. That reframe gives a person leave to be where they are without rushing to fix it or being ashamed of it.
 
-The mentor's role deserves the same care. Campbell's mentors do not fight the hero's battles: they equip, they witness, and then they step back. A therapist who reassures too quickly, interprets too fast or steers away from what is difficult quietly denies the person their own death and rebirth. Breathwork, meditation and body-based work exist precisely so that the ordeal can be entered safely rather than avoided, like the ordeal-structures traditional cultures built into their initiation rites.
+The mentor's role deserves the same care. Campbell's mentors do not fight the hero's battles: they equip, they witness, and then they step back. A therapist who reassures too quickly, interprets too fast or steers away from what is difficult quietly denies the person their own [death and rebirth](/lectures/perinatal-matrices-death-and-rebirth/). Breathwork, meditation and body-based work exist precisely so that the ordeal can be entered safely rather than avoided, like the ordeal-structures traditional cultures built into their initiation rites.
 
 This is also where the danger sits. John Welwood's term [spiritual bypassing](/lectures/spiritual-emergency/) describes taking the return without having gone through the death: the language of transcendence without the descent. It looks like arrival, but it tends to be brittle, and the avoided material resurfaces later.
 
 ## The Training as a Hero's Journey
 
-The [four-year training](/training-overview/) is built on this arc. **Level 1, Self-Development**, is the call and the refusal made explicit: it can be taken on its own, a real threshold where a person decides whether to cross or turn back. **Level 2, Counselling Skills & Professional Facilitation**, is the tests and the ordeal: students learn to hold space for others while their own shadow material is most active. **Level 3, Advanced Counselling (psychotherapy, [where the law allows the use of the term](/legal-notice/)) & Breathwork Facilitator**, is the return: having gone through their own descent, students carry the "elixir" back into service. Teachers act as mentors further along a path that does not end, and the cohort becomes the companions who cannot fight your battles for you, but without whom the road would be unbearable.
+The [four-year training](/training-overview/) is built on this arc. **Level 1, Self-Development**, is the call and the refusal made explicit: it can be taken on its own, a real threshold where a person decides whether to cross or turn back. **Level 2, [Counselling Skills](/lectures/counseling-skills/) & Professional Facilitation**, is the tests and the ordeal: students learn to [hold space](/lectures/holding-space/) for others while their own shadow material is most active. **Level 3, Advanced Counselling (psychotherapy, [where the law allows the use of the term](/legal-notice/)) & Breathwork Facilitator**, is the return: having gone through their own descent, students carry the "elixir" back into service. Teachers act as mentors further along a path that does not end, and the cohort becomes the companions who cannot fight your battles for you, but without whom the road would be unbearable.
 
 ## Frequently Asked Questions
 

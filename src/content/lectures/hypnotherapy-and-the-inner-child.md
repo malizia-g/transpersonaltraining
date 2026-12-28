@@ -24,9 +24,9 @@ Working with **hypnotherapy and the inner child** addresses this split directly.
 
 ## Symptoms as Doorways to Early Roots
 
-In clinical practice, a presenting complaint is usually an entry point, not an isolated malfunction. A tightening in the chest before a difficult conversation, a wave of irrational shame when setting a boundary, or a sudden mental blank under pressure all carry the emotional signature of earlier life.
+In clinical practice, a presenting complaint is usually an entry point, not an isolated malfunction. A tightening in the chest before a difficult conversation, a wave of [irrational shame](/lectures/emotions-shame-fear-guilt/) when setting a boundary, or a sudden mental blank under pressure all carry the emotional signature of earlier life.
 
-To move from surface story into trance-accessible memory, practitioners rely on the **affect bridge**. The client stays with the exact physical sensation and names the core emotion underneath it, and the practitioner then asks quickly when that feeling first appeared.
+To move from surface story into trance-accessible memory, practitioners rely on the **[affect bridge](https://doi.org/10.1080/00207147108407148)**. The client stays with the exact physical sensation and names the core emotion underneath it, and the practitioner then asks quickly when that feeling first appeared.
 
 > "Somebody presents you a symptom. When was the first time in your life when it started, and what happened in your life around that time? And then you are there. It's a shortcut to the real core, to the real roots."
 >
@@ -44,7 +44,7 @@ New clients often open with long, tangled narratives full of family background, 
 >
 > *— Prof. Jure Biechonski*
 
-Words such as *guilt*, *unfairness*, *trapped*, or *independent* reveal the unconscious contract organising the person's relationships. Someone who repeats that they must remain fiercely independent may be guarding against the terror of ever saying *"I need you"* to someone they love. A person who casually drops the phrase *"I want to get it right"* across three unrelated topics has already named the internal judge governing their anxiety.
+Words such as *guilt*, *unfairness*, *trapped*, or *independent* reveal the unconscious contract organising the person's relationships. Someone who repeats that they must remain fiercely independent may be guarding against the terror of ever saying *"I need you"* to someone they love. A person who casually drops the phrase *"I want to get it right"* across three unrelated topics has already named the [internal judge](/lectures/psychosynthesis/) governing their anxiety.
 
 Even when someone walks in insisting they have nothing urgent to fix, the most revealing question is rarely *"What is wrong with you?"* A much simpler invitation works better: **"What would you like to improve in your life?"**
 
@@ -69,7 +69,7 @@ Once the client pictures themselves at that earlier age, simple sensory question
 1. **Seeing through adult eyes:** The adult client looks at the child who drew frightened conclusions about love, safety, or worthiness, and recognises that a five-year-old was never responsible for an adult's temper, silence, or emotional unpredictability.
 2. **Offering what was missing:** Nobody outside knows what that child actually endured or needed to hear, so the adult self speaks directly to the younger one. They may hold them, apologise on behalf of the grown-up world when needed, or reassure them that they are safe and no longer alone.
 
-Even here, a practitioner must resist the urge to play saviour. Empathy turns counterproductive the moment a clinician assumes they must solve a problem on the client's behalf.
+Even here, a practitioner must resist the urge to play saviour. [Empathy](/lectures/counseling-skills/) turns counterproductive the moment a clinician assumes they must solve a problem on the client's behalf.
 
 > "We therapists, we are professional rescuers. We need to rescue the world. So sometimes we jump into something, trying to fix somebody's relationship without even being aware that the other person does not want to fix the relationship. They want a way out."
 >
@@ -123,4 +123,4 @@ No. Skilled clinicians adapt to the client's current state and ego strength. Whe
 
 ### What is the biggest mistake therapists make when working with vulnerable emotional material?
 
-A common trap is slipping into "rescuer mode": rushing to soothe discomfort, fix relationships, or offer quick solutions, when the client needs space and permission to feel. Good support trusts the client's adult capacity to comfort, protect, and speak for their younger self at their own pace.
+A common trap is slipping into ["rescuer mode"](/lectures/psychopathology-transpersonal-view/): rushing to soothe discomfort, fix relationships, or offer quick solutions, when the client needs space and permission to feel. Good support trusts the client's adult capacity to comfort, protect, and speak for their younger self at their own pace.

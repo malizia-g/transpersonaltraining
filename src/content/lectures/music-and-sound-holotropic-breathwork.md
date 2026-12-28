@@ -20,11 +20,11 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/121-hsVhL46KFim1Buw0IFrlyVVGmBGEPNKNUbF-3xcA/edit
 ---
-Long before language develops, the human body knows rhythm. In the womb, a growing nervous system rests inside the steady pulse of the maternal heartbeat, echoing a cosmos set in motion by vibration. When drums, flutes, and human voices fill a breathwork room, they speak directly to that pre-verbal memory. In [Holotropic Breathwork](/holotropic-breathwork-weekends/), carefully sequenced sound is the primary energetic container. It guides breathers safely through non-ordinary states of consciousness, from initial activation to quiet integration.
+Long before language develops, the human body knows rhythm. In the womb, a growing nervous system rests inside the steady pulse of the maternal heartbeat, echoing a cosmos set in motion by vibration. When drums, flutes, and human voices fill a breathwork room, they speak directly to that pre-verbal memory. In [Holotropic Breathwork](/holotropic-breathwork-weekends/), carefully sequenced sound is the primary energetic container. It guides breathers safely through [non-ordinary states of consciousness](/lectures/holotropic-states-of-consciousness/), from initial activation to quiet integration.
 
 ## Why Rhythm and Sound Induce Non-Ordinary Consciousness
 
-Human brains naturally synchronise their neural oscillations with steady external rhythms. For millennia, shamans and ceremonial leaders have used this to induce trance and ecstasy in healing rituals and rites of passage. When Stanislav and Christina [Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) created Holotropic Breathwork, they drew on indigenous ceremonial practices worldwide and observed how specific sounds steer awareness across inner thresholds. Shipibo healers in the Amazon, for instance, sing *icaros* during ayahuasca ceremonies to guide participants through shifting states of consciousness.
+Human brains naturally synchronise their neural oscillations with steady external rhythms. For millennia, shamans and ceremonial leaders have used this to induce trance and ecstasy in healing rituals and rites of passage. When Stanislav and Christina [Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) created Holotropic Breathwork, they drew on indigenous ceremonial practices worldwide and observed how specific sounds steer awareness across inner thresholds. Shipibo healers in the Amazon, for instance, sing *icaros* during [ayahuasca ceremonies](/lectures/psychedelics-in-therapy/) to guide participants through shifting states of consciousness.
 
 Trance traditions in different cultures use similar acoustic instruments:
 
@@ -72,7 +72,7 @@ A breathwork session follows a deliberate curve similar to traditional plant-med
 
 While participants arrive and settle onto mattresses, some facilitators play calm meditative music, taking care to avoid kitschy "New Age" clichés or church-coded tones. Once breathing begins, the five-to-ten-minute **opening phase** features flowing, uplifting music with a light rhythm and welcoming melody or vocals. Stark drums alone feel too abrupt at the start.
 
-The **activation phase** follows for 30 to 45 minutes with fast drumming, strong rhythms, overtone singing, didgeridoo, or occasional driving mantra hybrids. Here the facilitator's steadiness shapes the entire room. If a facilitator fears loud screaming, aggression, or intense physical discharge and softens the music, breathers sense that hesitation immediately and hold energy inside their bodies. This often leaves unresolved pain that demands heavy bodywork later.
+The **activation phase** follows for 30 to 45 minutes with fast drumming, strong rhythms, overtone singing, didgeridoo, or occasional driving mantra hybrids. Here the facilitator's steadiness shapes the entire room. If a facilitator fears loud screaming, aggression, or intense physical discharge and softens the music, breathers sense that hesitation immediately and hold energy inside their bodies. This often leaves unresolved pain that demands heavy [bodywork](/lectures/practice-and-supervision/) later.
 
 > "When you play very strong music, and you are not afraid, you show that you are not afraid of aggression or of this strong energy. They feel safe, and then they can bring out all their energy that they have. And if you are afraid, and you make the music a little bit calmer because you are afraid of these energies, they feel it, and they hold the energy in the body."
 >
@@ -102,7 +102,7 @@ The closing **mantra phase**, often including recordings such as the Gayatri Man
 
 ## Acoustic Holding, Volume, and Reading the Room
 
-Good sound matters as much as track choice. Quality speakers positioned to fill every corner eliminate dead zones. Volume must stay loud enough to carry intense crying, shouting, and movement; quiet playback leaves breathers feeling exposed. Upright sitters consistently hear the music as louder than breathers lying down do, so facilitators step into the centre of the room periodically to check balance and tame harsh high frequencies. Even if audio equipment fails mid-session, clapping, drums, rattles, and collective voices can still hold the energetic container.
+Good sound matters as much as track choice. Quality speakers positioned to fill every corner eliminate dead zones. Volume must stay loud enough to carry intense crying, shouting, and movement; quiet playback leaves breathers feeling exposed. Upright [sitters](/lectures/holding-space/) consistently hear the music as louder than breathers lying down do, so facilitators step into the centre of the room periodically to check balance and tame harsh high frequencies. Even if audio equipment fails mid-session, clapping, drums, rattles, and collective voices can still hold the energetic container.
 
 Tracks need to be tested in live rooms, since music sounds very different through headphones at home than across a breathwork hall. Veterans with decades of practice may improvise an entire session live, track by track. Newer facilitators or smaller teams are better served by preparing a crossfaded playlist in advance, so that their attention stays at the mattresses and not on a screen. They can swap single tracks when energy stalls in overly slow trance or surges unexpectedly.
 
@@ -124,7 +124,7 @@ A standard playlist typically runs two and a half to three hours or longer acros
 
 ### Why should facilitators not shorten the uncomfortable "drama" phase?
 
-Difficult emotions and deep somatic or perinatal struggles need time and steady acoustic backing to surface fully. Cutting the 30-minute drama phase short interrupts unresolved tension before it reaches natural release.
+Difficult emotions and deep somatic or [perinatal struggles](/lectures/perinatal-matrices-death-and-rebirth/) need time and steady acoustic backing to surface fully. Cutting the 30-minute drama phase short interrupts unresolved tension before it reaches natural release.
 
 ### What should a breather do if they feel irritated or angry at the music?
 

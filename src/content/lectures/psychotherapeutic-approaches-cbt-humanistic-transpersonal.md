@@ -47,7 +47,7 @@ A grounded therapist avoids handing down authoritative diagnoses or interpretati
 
 ## 2. Cognitive-Behavioural Therapy as Practical First Aid
 
-Surface-level therapy becomes absurd when reduced to slogans, as in the classic comedy sketch where a doctor charges five dollars for five minutes and answers every phobia and compulsion with *"Stop it!"* Yet Cognitive-Behavioural Therapy (CBT) rests on clear experimental foundations and still has an important place in practice.
+Surface-level therapy becomes absurd when reduced to slogans, as in the classic comedy sketch where a doctor charges five dollars for five minutes and answers every phobia and compulsion with *"Stop it!"* Yet Cognitive-Behavioural Therapy (CBT) rests on [clear experimental foundations](https://doi.org/10.1007/s10608-012-9476-1) and still has an important place in practice.
 
 Its roots run from Ivan Pavlov's classical conditioning (pairing a bell with food until the bell alone triggers salivation, much like flashing police lights in a rear-view mirror make a driver's heart jump) to B. F. Skinner's operant conditioning inside the "Skinner box," where behaviour is shaped through rewards and consequences. Psychoanalysis assumes destructive innate drives, and religion speaks of original sin. CBT treats human beings as born neutral, like an empty hard drive programmed by family, school, and society.
 
@@ -67,9 +67,9 @@ Aristotle's principle that the whole is greater than the sum of its parts stands
 
 ### Abraham Maslow and the Movement of Human Needs
 
-Earlier schools were built around pathology. Abraham Maslow studied what self-actualising people are like and proposed that human beings are born good, carrying an innate impulse to grow. Watch an eleven-month-old infant crawling comfortably on all fours suddenly pull upright, take one step, fall, stand up again, and keep trying until walking on two legs. Something inside pushes us forward even when staying down feels safer.
+Earlier schools were built around pathology. [Abraham Maslow](/lectures/history-of-transpersonal-psychology/) studied what self-actualising people are like and proposed that human beings are born good, carrying an innate impulse to grow. Watch an eleven-month-old infant crawling comfortably on all fours suddenly pull upright, take one step, fall, stand up again, and keep trying until walking on two legs. Something inside pushes us forward even when staying down feels safer.
 
-Maslow's famous hierarchy of needs (whose pyramid diagram was actually drawn by his editors, not by Maslow himself) maps five interconnected layers:
+Maslow's famous hierarchy of needs (whose pyramid diagram was [drawn by later management writers](https://doi.org/10.5465/amle.2017.0351), not by Maslow himself) maps five interconnected layers:
 
 1. **Physiological survival:** Air comes first, then water, food, clothing, and finally sex (Maslow's dry answer to Freud's focus on sexual drives).
 2. **Safety and security:** Emotional safety is separate from wealth; someone who survived war or instability can hold a fortune and still hoard food or live in fear of losing everything.
@@ -83,11 +83,11 @@ At the summit, Maslow added **self-transcendence**, recognising that self-actual
 
 ## 4. Practical Tools in Session: Trance, Criteria, and Shifting Structure
 
-In actual counselling practice, clients rarely walk through the door asking about spiritual awakening. They bring money problems first, relationships second, health third, and happiness or spiritual development last. A genuine spiritual crisis only becomes clear when a person stops blaming parents, partners, or circumstances and begins looking inside themselves. Until then, therapists need reliable tools for everyday problems.
+In actual [counselling](/lectures/counseling-skills/) practice, clients rarely walk through the door asking about spiritual awakening. They bring money problems first, relationships second, health third, and happiness or spiritual development last. A genuine [spiritual crisis](/lectures/spiritual-emergency/) only becomes clear when a person stops blaming parents, partners, or circumstances and begins looking inside themselves. Until then, therapists need reliable tools for everyday problems.
 
 ### Trance as Natural Self-Contact
 
-Rational debate with the conscious mind rarely dissolves deep patterns. Lasting change requires speaking to the subconscious, and the natural bridge into the subconscious is **trance**.
+Rational debate with the conscious mind rarely dissolves deep patterns. Lasting change requires speaking to the subconscious, and the natural bridge into the subconscious is **[trance](/lectures/hypnotherapy-and-the-inner-child/)**.
 
 > "No one ever puts anyone into trance. A person puts themselves there. […] It is how we connect or communicate with our soul."
 >

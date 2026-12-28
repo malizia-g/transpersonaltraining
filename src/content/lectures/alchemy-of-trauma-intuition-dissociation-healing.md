@@ -19,7 +19,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1fVDExaHzmCMtYGndQOHYTa3M4d1QApxUzMtuU-4eDbY/edit
 ---
-Trauma leaves unmistakable scars on memory, sleep, and bodily safety. Yet alongside pain and constriction, clinicians and consciousness researchers have long observed another pattern: adults who survived severe childhood neglect, illness, or emotional chaos consistently report vivid intuitive impressions, uncanny foresight, and non-ordinary states of awareness at far higher rates than the general population.
+Trauma leaves unmistakable scars on memory, sleep, and bodily safety. Yet alongside pain and constriction, clinicians and consciousness researchers have long observed another pattern: adults who survived severe childhood neglect, illness, or emotional chaos consistently report vivid intuitive impressions, uncanny foresight, and [non-ordinary states of awareness](/lectures/holotropic-states-of-consciousness/) at far higher rates than the general population.
 
 > "The journey through trauma is a journey to wholeness. It is an ultimate act of alchemy: finding gold hidden in this ash."
 >
@@ -71,7 +71,7 @@ How does extreme distress open perceptions that are ordinarily filtered out? Str
 >
 > *— Dr. Kirsten E. Cameron*
 
-This fits a philosophical lineage stretching back to William James and Aldous Huxley, who proposed that the human brain functions primarily as a **reducing valve**, narrowing an immense, non-local field of consciousness down to the thin sliver needed to survive biological errands. Modern quantum-consciousness hypotheses explore something similar. Physicist Roger Penrose and anaesthesiologist Stuart Hameroff's **Orchestrated Objective Reduction (Orch-OR)** model, which focuses on quantum coherence within neuronal microtubules, asks how consciousness might tap non-local correlations when rigid classical filtering falters.
+This fits a philosophical lineage stretching back to William James and Aldous Huxley, who proposed that the human brain functions primarily as a **reducing valve**, narrowing an immense, non-local field of consciousness down to the thin sliver needed to survive biological errands. Modern quantum-consciousness hypotheses explore something similar. Physicist Roger Penrose and anaesthesiologist Stuart Hameroff's **[Orchestrated Objective Reduction](https://doi.org/10.1016/j.plrev.2013.08.002) (Orch-OR)** model, which focuses on quantum coherence within neuronal microtubules, asks how consciousness might tap non-local correlations when rigid classical filtering falters.
 
 ## 5. Forging Gold in Clinical Practice: Validation, Boundaries, and Story
 
@@ -81,8 +81,8 @@ Four practical principles guide integration:
 
 - **Validate the Adaptation First:** Clients may whisper *"I just knew not to go"* while fearing they sound unstable. Hearing that heightened sensitivity is an intelligent survival adaptation relieves enormous shame.
 - **Separate Fear from Clear Signal:** Anxiety predicts catastrophe loudly, from panic. True intuition tends to arrive quietly and neutrally, as sensory qualities (texture, temperature, movement, emotional tone) and not as rigid mental guesses. Simple playful experiments, like sketching random unseen objects or tuning into sensory qualities before choosing, help coax shy intuitive trust back out without grandiosity.
-- **Shift from Lighthouse to Laser:** Unmanaged sensitivity is like a spinning lighthouse beam that absorbs every emotional current in every room. Through energy boundaries and grounding practices, practitioners learn to act like a focused laser. They choose when to tune in and when to close down, and they respect ethical discretion when private impressions arise about friends or clients.
-- **Dissolve the "Broken" Narrative:** Even after confirming intuitive accuracy, survivors often hesitate because they cling to an inner story of being damaged. Alchemical story-release protocols (such as Robin Rice's work reducing victim narratives) help them let go of the broken identity, which removes the static jamming clear perception. Where severe PTSD keeps the nervous system trapped in violent flashbacks, trauma-focused somatic care or clinically supervised non-ordinary modalities may be needed alongside narrative work.
+- **Shift from Lighthouse to Laser:** Unmanaged sensitivity is like a spinning lighthouse beam that absorbs every emotional current in every room. Through energy boundaries and [grounding practices](/lectures/resource-based-systemic-therapy/), practitioners learn to act like a focused laser. They choose when to tune in and when to close down, and they respect ethical discretion when private impressions arise about friends or clients.
+- **Dissolve the "Broken" Narrative:** Even after confirming intuitive accuracy, survivors often hesitate because they cling to an inner story of being damaged. Alchemical story-release protocols (such as Robin Rice's work reducing [victim narratives](/lectures/psychopathology-transpersonal-view/)) help them let go of the broken identity, which removes the static jamming clear perception. Where severe PTSD keeps the nervous system trapped in violent flashbacks, trauma-focused somatic care or clinically supervised non-ordinary modalities may be needed alongside narrative work.
 
 > "When we as practitioners or as survivors begin to hold both truths, the symptoms start to reveal the intelligence. The defense becomes the dialogue. Your wound becomes the teacher."
 >

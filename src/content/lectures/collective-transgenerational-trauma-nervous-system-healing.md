@@ -35,7 +35,7 @@ The human nervous system works like a low-voltage electrical network running thr
 
 When intensity exceeds what the system can bear, and no regulated person is there to hold it, an automatic safety switch trips. A household circuit breaker cuts power so the wiring will not burn; in the same way, the brain numbs sensation and disconnects consciousness from the overwhelm. The older reptilian brain takes command and locks the organism into three ancient survival responses: **fight**, **flight**, or **freeze**.
 
-Drawing on Stephen Porges's **polyvagal theory**, clinicians map these survival states around a balanced central zone in which a person stays curious, embodied, and able to choose:
+Drawing on Stephen Porges's **[polyvagal theory](https://doi.org/10.3389/fnint.2022.871227)**, clinicians map these survival states around a balanced central zone in which a person stays curious, embodied, and able to choose:
 
 - **Sympathetic Hyperactivation (Stuck On):** Above the balanced window, the nervous system stays braced for threat. This shows up as chronic anxiety, restlessness, hyper-productivity, or sleeplessness. Doing fifty things an hour is often a way to outrun the frozen pain underneath.
 - **Dorsal Parasympathetic Shutdown (Stuck Off):** Below the window, when fighting or fleeing fails, the organism collapses into conservation: numbness, flatness, brain fog, digestive sluggishness, or immobilising depression.
@@ -66,7 +66,7 @@ Unresolved collective trauma rarely looks dramatic on the surface. More often it
 
 Post-war Europe is a stark example. Cities were rebuilt, prosperity returned, and daily routines looked intact, yet for an entire generation war and persecution vanished behind a wall of silence. When raw archival footage of liberated camps was finally screened in schools, traumatised teachers showed the images without discussion, and students sat silent on the bus ride home, instinctively loyal to the collective freeze.
 
-Where trauma stays frozen, life pushes toward repetition. An unhealed cut tries to knit itself back together, and collective wounds keep re-enacting historical roles in a similar way. They turn former victims into future perpetrators when fear convinces a group that "never again" requires overwhelming force, and they trigger old ancestral terror whenever fresh wars break out elsewhere in the world.
+Where trauma stays frozen, life pushes toward repetition. An unhealed cut tries to knit itself back together, and collective wounds keep re-enacting historical roles in a similar way. They turn former victims into [future perpetrators](/lectures/psychopathology-transpersonal-view/) when fear convinces a group that "never again" requires overwhelming force, and they trigger old ancestral terror whenever fresh wars break out elsewhere in the world.
 
 In indigenous perspectives, **ant consciousness** focuses tightly on the problem right in front of the nose, magnifying division and survival panic. **Eagle consciousness** rises high enough to see the whole historical web. It recognises that trauma isolates people by convincing them that those outside their immediate group are strangers or threats.
 
@@ -74,7 +74,7 @@ In indigenous perspectives, **ant consciousness** focuses tightly on the problem
 
 Why can individual willpower rarely dissolve deep transgenerational or collective wounds? Grief and sadness can sometimes be held alone, but survival fear and rage lock down the social nervous system. Unfreezing old terror requires a steady witness. That person stays present while a forty-year-old adult unexpectedly feels the helpless sobs of a three-year-old child, or while an ancestor's war shock moves through a descendant's shoulders.
 
-Traditional communities understood this instinctively. Rhythm, drumming, song, grief rituals, and rites of passage attuned their nervous systems together. In an African birth custom, the eldest member of the tribe welcomes the newest infant precisely to listen for how to step gracefully back out of life into wholeness. Modernity leaves people isolated inside private effort.
+Traditional communities understood this instinctively. [Rhythm, drumming, song](/lectures/music-in-holotropic-breathwork/), grief rituals, and rites of passage attuned their nervous systems together. In an African birth custom, the eldest member of the tribe welcomes the newest infant precisely to listen for how to step gracefully back out of life into wholeness. Modernity leaves people isolated inside private effort.
 
 Group constellation work and collective-healing circles (such as those pioneered in Germany around Holocaust memory or community workshops exploring migration and inheritance) first spend ample time attuning the group's nervous systems before touching heavy material. In **blind constellations**, representatives step into larger systemic elements (homeland, colonisers, those left behind, land, material wealth, nature) without knowing which role they hold. The group does not repeat familiar political arguments, and unexpected roots often emerge through movement. Battles framed purely around gender or identity, for example, may also rest on deeper anxieties over land, survival, and inheritance.
 
@@ -82,7 +82,7 @@ Group constellation work and collective-healing circles (such as those pioneered
 >
 > *— Samvedam B. Randles*
 
-Timing and containment matter a great deal. Facilitators draw a firm boundary around **hot trauma**: wounds actively bleeding right now through live wars, deportations, or immediate terror.
+Timing and [containment](/lectures/holding-space/) matter a great deal. Facilitators draw a firm boundary around **hot trauma**: wounds actively bleeding right now through live wars, deportations, or immediate terror.
 
 > "Trauma moves when we feel safe. It does not move when we are terrified; that just closes it down even more."
 >
@@ -103,7 +103,7 @@ Even small personal practices help restore contact with what was frozen without 
 
 ### What is the difference between personal, ancestral, and collective trauma?
 
-Personal trauma comes from events experienced directly in an individual's own life. Ancestral (transgenerational) trauma passes unspoken survival patterns and emotional burdens down a family lineage. Collective trauma affects entire communities, cultures, or nations at once through war, persecution, displacement, or disaster.
+Personal trauma comes from events experienced directly in an individual's own life. [Ancestral (transgenerational) trauma](https://doi.org/10.1002/wps.20568) passes unspoken survival patterns and emotional burdens down a family lineage. Collective trauma affects entire communities, cultures, or nations at once through war, persecution, displacement, or disaster.
 
 ### Why do collective wounds repeat across generations?
 
@@ -111,7 +111,7 @@ When the generation that lived through an overwhelming event cannot digest it, c
 
 ### Can collective trauma be worked on individually, or does it require a group?
 
-Individuals can explore and release their personal and ancestral resonance with collective history through one-to-one therapy, somatic work, and grounding practices. High-charge historical traumas, however, exceed what a single nervous system can hold and generally require an attuned group with sufficient safety and emotional holding.
+Individuals can explore and release their personal and ancestral resonance with collective history through one-to-one therapy, somatic work, and [grounding practices](/lectures/resource-based-systemic-therapy/). High-charge historical traumas, however, exceed what a single nervous system can hold and generally require an attuned group with sufficient safety and emotional holding.
 
 ### When should deep collective trauma work be avoided or postponed?
 

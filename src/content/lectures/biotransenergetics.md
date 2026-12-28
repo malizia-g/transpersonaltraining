@@ -18,7 +18,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1sCRIL6187owbctbiAKTwNkjlAMwNOMIzXIx8gV0vgbU/edit
 ---
-Biotransenergetics (BTE) is an integral [transpersonal psychology](/what-is-transpersonal-psychology/) and therapeutic method built on one observation: human beings are always in a trance. In this sense, far from any theatrical altered state, a trance is the total pattern of posture, breath, emotion, thought, and relational field that a person inhabits at any moment. Someone locked in resentment or self-doubt is in a contracted trance; someone open to stillness or curiosity is in an expanded one. Practising Biotransenergetics means recognising your current trance and consciously shifting from contraction toward harmony.
+Biotransenergetics (BTE) is an integral [transpersonal psychology](/what-is-transpersonal-psychology/) and therapeutic method built on one observation: human beings are always in a [trance](/lectures/hypnotherapy-and-the-inner-child/). In this sense, far from any theatrical altered state, a trance is the total pattern of posture, breath, emotion, thought, and relational field that a person inhabits at any moment. Someone locked in resentment or self-doubt is in a contracted trance; someone open to stillness or curiosity is in an expanded one. Practising Biotransenergetics means recognising your current trance and consciously shifting from contraction toward harmony.
 
 The name contains three commitments:
 
@@ -26,7 +26,7 @@ The name contains three commitments:
 - **Trans**: Engaging three transpersonal movements: going *beyond* appearances and ego-identifications, *pervading* reality through interconnected consciousness, and *transforming* suffering into wholeness.
 - **Energetics**: Working directly with the flow, rhythm, blockages, and qualities of life force across the individual and the relational field.
 
-Modern psychology divides broadly into four currents: cognitive-behavioural (behaviour and mental maps), psychodynamic (unconscious personal history and early wounding), humanistic-existential (human potential and inner qualities), and transpersonal (self-realisation beyond the ego). Biotransenergetics follows a *holarchic* principle, in which each stage of development transcends and includes the earlier ones. It holds cognitive clarity, psychodynamic shadow work, and humanistic growth inside a wider participatory field. Theory and practice are one movement, and its maps are tools to be tested in lived experience.
+Modern psychology divides broadly into four currents: [cognitive-behavioural](/lectures/psychotherapeutic-approaches/) (behaviour and mental maps), psychodynamic (unconscious personal history and early wounding), humanistic-existential (human potential and inner qualities), and transpersonal (self-realisation beyond the ego). Biotransenergetics follows a *holarchic* principle, in which each stage of development transcends and includes the earlier ones. It holds cognitive clarity, psychodynamic [shadow work](/lectures/analytical-psychology-c-g-jung/), and humanistic growth inside a wider participatory field. Theory and practice are one movement, and its maps are tools to be tested in lived experience.
 
 ## Intent, Goals, and the Further Mode of Knowing
 
@@ -75,7 +75,7 @@ Awareness matures across **Three Worlds** of lived experience:
 
 Topographically, Biotransenergetics extends the Freudian division of *unconscious* and *conscious* to include the **superconscious** (evolutionary potentials awaiting integration). It also honours an unknowable **supreme consciousness** or mystery, which guards against spiritual inflation.
 
-**States of consciousness** also need to be understood together with **stages of thinking**, which run from instinctive survival, magical ritual, and tribal mythology to critical rationality, subtle/psychic symbolism (metaphor, poetry, chant), and non-dual awareness. Skipping critical rationality and sliding into regressive fantasy creates the pre/trans fallacy. Peak states act like an elevator up to the penthouse of unity. If a person has not built the corresponding cognitive grammar and cleared personal history, awareness drops back to its habitual floor.
+**[States of consciousness](/lectures/holotropic-states-of-consciousness/)** also need to be understood together with **stages of thinking**, which run from instinctive survival, magical ritual, and tribal mythology to critical rationality, subtle/psychic symbolism (metaphor, poetry, chant), and non-dual awareness. Skipping critical rationality and sliding into regressive fantasy creates the pre/trans fallacy. Peak states act like an elevator up to the penthouse of unity. If a person has not built the corresponding cognitive grammar and cleared personal history, awareness drops back to its habitual floor.
 
 ## Boundaries as Doors, Inner Rhythm, and the Shamanic Triad
 
@@ -128,7 +128,7 @@ From there, the therapeutic process unfolds through the **Secondary Circle**, wh
 
 Biotransenergetics guards explicitly against **[spiritual bypassing](/lectures/spiritual-emergency/)**, where meditation or lofty concepts are used to rise above pain and personal trauma is left untouched. BTE moves *both ways, up and down*: upward into transcendent stillness and downward into the shadow.
 
-The analytical question *"Why do I feel this way?"* traps the mind in circular storytelling. The practitioner invites the client to ask *"Who is feeling this?"* Tracing a somatic contraction or fear back along the breath brings an excluded subpersonality or wounded child onto the stage. In direct, present-tense dialogue, the client expresses what was silenced and closes the unfinished emotional circle. They then call upon broader transpersonal qualities (such as the Great Mother, the Warrior, or the Wise Elder) to anchor a renewed sense of dignity.
+The analytical question *"Why do I feel this way?"* traps the mind in circular storytelling. The practitioner invites the client to ask *"Who is feeling this?"* Tracing a somatic contraction or fear back along the breath brings an excluded [subpersonality](/lectures/psychosynthesis/) or wounded child onto the stage. In direct, present-tense dialogue, the client expresses what was silenced and closes the unfinished emotional circle. They then call upon broader transpersonal qualities (such as the Great Mother, the Warrior, or the Wise Elder) to anchor a renewed sense of dignity.
 
 ## Archetypal Work, Dreaming Body, and the Triunity Process
 
