@@ -36,6 +36,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/es/psicologia-transpersonal/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/es/respiracion-holotropica/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/fr/psychologie-transpersonnelle/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/fr/respiration-holotropique/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/holotropic-breathwork-weekends/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -226,7 +246,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/pl/oddychanie-holotropowe/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/pl/psychologia-transpersonalna/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/resources/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/ru/holotropnoe-dyhanie/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/ru/transpersonalnaya-psihologiya/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
