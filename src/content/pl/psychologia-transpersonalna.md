@@ -109,7 +109,7 @@ Metody, których uczymy w naszym szkoleniu:
 - **Medytacja i terapia oparta na sercu** — rozwijanie obecności i koherencji serca. → [Medytacja i terapia serca (Arka Dhyana)](/lectures/meditation-and-heart-based-therapy/)
 - **Praca z traumą** — osobistą, przodków i zbiorową. → [Alchemia traumy](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) · [Trauma zbiorowa i transgeneracyjna](/lectures/collective-and-transgenerational-trauma/)
 
-Pełny przegląd znajdziesz na naszej stronie o [technikach terapii transpersonalnej](/techniques/) i na pełnej liście [tematów wykładów](/lectures/).
+Pełny przegląd znajdziesz na naszej stronie o [technikach terapii transpersonalnej](/techniques/).
 
 ## Czy psychologia transpersonalna opiera się na dowodach?
 

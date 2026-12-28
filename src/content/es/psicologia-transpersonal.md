@@ -109,7 +109,7 @@ Los métodos que enseñamos en nuestra formación incluyen:
 - **Meditación y terapia basada en el corazón**: cultivar la presencia y la coherencia cardíaca. → [Meditación y terapia del corazón (Arka Dhyana)](/lectures/meditation-and-heart-based-therapy/)
 - **Trabajo con el trauma**: personal, ancestral y colectivo. → [La alquimia del trauma](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) · [Trauma colectivo y transgeneracional](/lectures/collective-and-transgenerational-trauma/)
 
-Para una visión completa, consulta nuestra página sobre [técnicas de terapia transpersonal](/techniques/) y la lista completa de [temas de las clases](/lectures/).
+Para una visión completa, consulta nuestra página sobre [técnicas de terapia transpersonal](/techniques/).
 
 ## ¿La psicología transpersonal se basa en la evidencia?
 

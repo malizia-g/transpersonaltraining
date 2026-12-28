@@ -109,7 +109,7 @@ Les méthodes enseignées dans notre formation comprennent :
 - **La méditation et la thérapie du cœur** — cultiver la présence et la cohérence cardiaque. → [Méditation et thérapie du cœur (Arka Dhyana)](/lectures/meditation-and-heart-based-therapy/)
 - **Le travail sur le traumatisme** — personnel, ancestral et collectif. → [L'alchimie du traumatisme](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) · [Traumatisme collectif et transgénérationnel](/lectures/collective-and-transgenerational-trauma/)
 
-Pour une vue d'ensemble, voir notre page sur les [techniques de thérapie transpersonnelle](/techniques/) et la liste complète des [thèmes de cours](/lectures/).
+Pour une vue d'ensemble, voir notre page sur les [techniques de thérapie transpersonnelle](/techniques/).
 
 ## La psychologie transpersonnelle est-elle fondée sur des preuves ?
 

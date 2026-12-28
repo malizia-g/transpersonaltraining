@@ -109,7 +109,7 @@ Zu den Methoden unserer Ausbildung gehören:
 - **Meditation und herzbasierte Therapie** – Präsenz und Herzkohärenz kultivieren. → [Meditation und herzbasierte Therapie (Arka Dhyana)](/lectures/meditation-and-heart-based-therapy/)
 - **Traumaarbeit** – persönlich, ahnenbezogen und kollektiv. → [Die Alchemie des Traumas](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) · [Kollektives und transgenerationales Trauma](/lectures/collective-and-transgenerational-trauma/)
 
-Einen vollständigen Überblick bieten unsere Seite über [Techniken der transpersonalen Therapie](/techniques/) und die vollständige Liste der [Vorlesungsthemen](/lectures/).
+Einen vollständigen Überblick bietet unsere Seite über [Techniken der transpersonalen Therapie](/techniques/).
 
 ## Ist die transpersonale Psychologie evidenzbasiert?
 
