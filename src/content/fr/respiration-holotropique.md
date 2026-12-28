@@ -22,6 +22,8 @@ On travaille en binômes. Une personne est allongée sur un matelas et respire, 
 
 Une séance peut durer trois heures, parfois quatre ou cinq. Ensuite, chacun dessine un mandala, et le groupe se réunit pour partager. Chacun dit ce qu'il veut dire, et personne ne l'interprète.
 
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Collage de dessins et de mandalas réalisés après des séances de respiration holotropique" loading="lazy"></p>
+
 Les facilitateurs soutiennent le processus sans décider où il doit aller. L'expérience vient d'abord, la compréhension ensuite. Personne ne connaît mieux son expérience que la personne qui respire. Dans les jours qui suivent le week-end, un échange avec un facilitateur est possible si vous en avez besoin.
 
 ## Pourquoi en groupe

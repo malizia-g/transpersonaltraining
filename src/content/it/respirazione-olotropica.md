@@ -22,6 +22,8 @@ Si lavora a coppie. Una persona è sdraiata sul materassino e respira, mentre la
 
 Una sessione può durare tre ore, a volte quattro o cinque. Dopo, ognuno disegna un mandala e il gruppo si ritrova per condividere: ognuno dice quello che vuole dire e nessuno lo interpreta (sì, nemmeno i facilitatori).
 
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Collage di disegni e mandala fatti dopo le sessioni di respirazione olotropica" loading="lazy"></p>
+
 Chi respira è infatti l'esperto della propria esperienza. I facilitatori sostengono quello che il processo vuole fare, senza decidere loro cosa debba essere. L'esperienza va vissuta come tale. A portarla nella vita di tutti i giorni ci aiuta poi l'integrazione, che comincia proprio con il disegno del mandala e il cerchio di condivisione. E se nei giorni successivi al weekend resta qualcosa da chiarire, è possibile un colloquio con un facilitatore.
 
 ## Perché in gruppo

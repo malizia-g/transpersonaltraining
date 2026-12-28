@@ -8,17 +8,16 @@ const DIR = '/assets/images/breathwork-art/';
 
 module.exports = {
   '/holotropic-breathwork-weekends/': {
-    src: `${DIR}artwork-collage`,
+    src: `${DIR}artwork-torn-circle`,
     position: '50% 50%',
-    busy: true,
     alt: {
-      en: 'Collage of drawings and mandalas made after Holotropic Breathwork sessions',
-      it: 'Collage di disegni e mandala fatti dopo sessioni di respirazione olotropica',
-      de: 'Collage aus Zeichnungen und Mandalas, die nach Sitzungen im holotropen Atmen entstanden sind',
-      es: 'Collage de dibujos y mandalas hechos después de sesiones de respiración holotrópica',
-      fr: 'Collage de dessins et de mandalas réalisés après des séances de respiration holotropique',
-      pl: 'Kolaż rysunków i mandali powstałych po sesjach oddychania holotropowego',
-      ru: 'Коллаж из рисунков и мандал, созданных после сессий холотропного дыхания',
+      en: 'Mixed-media mandala: a yellow and red core in a white circle speckled with red, held by a torn black ring',
+      it: 'Mandala a tecnica mista: un nucleo giallo e rosso in un cerchio bianco punteggiato di rosso, chiuso da un anello nero strappato',
+      de: 'Mandala in Mischtechnik: ein gelb-roter Kern in einem weißen, rot gesprenkelten Kreis, umschlossen von einem gerissenen schwarzen Ring',
+      es: 'Mandala en técnica mixta: un núcleo amarillo y rojo en un círculo blanco salpicado de rojo, cerrado por un anillo negro rasgado',
+      fr: 'Mandala en technique mixte : un noyau jaune et rouge dans un cercle blanc moucheté de rouge, entouré d’un anneau noir déchiré',
+      pl: 'Mandala w technice mieszanej: żółto-czerwone jądro w białym kręgu nakrapianym czerwienią, otoczone rozdartym czarnym pierścieniem',
+      ru: 'Мандала в смешанной технике: жёлто-красное ядро в белом круге с красными брызгами, окружённое рваным чёрным кольцом',
     },
   },
   '/what-is-transpersonal-psychology/': {

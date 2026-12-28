@@ -22,6 +22,8 @@ Pracuje się w parach. Jedna osoba leży na macie i oddycha trochę głębiej i 
 
 Sesja może trwać trzy godziny, czasem cztery lub pięć. Potem każdy rysuje mandalę, a grupa spotyka się, by się podzielić. Każdy mówi to, co chce powiedzieć, i nikt tego nie interpretuje.
 
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Kolaż rysunków i mandali powstałych po sesjach oddychania holotropowego" loading="lazy"></p>
+
 Facylitatorzy wspierają proces, ale nie decydują, dokąd ma zmierzać. Najpierw jest doświadczenie, zrozumienie przychodzi później. Nikt nie zna przeżyć osoby oddychającej lepiej niż ona sama. W dniach po weekendzie można w razie potrzeby porozmawiać z facylitatorem.
 
 ## Dlaczego w grupie

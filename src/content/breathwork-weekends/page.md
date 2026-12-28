@@ -20,6 +20,8 @@ You work in pairs. One person lies on a mat and breathes, a little deeper and fa
 
 A session can last three hours, sometimes four or five. Afterwards each person draws a mandala, and the group meets to share. Everyone says what they want to say, and nobody interprets it.
 
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Collage of drawings and mandalas made after Holotropic Breathwork sessions" loading="lazy"></p>
+
 The facilitators support what the process wants to do; they do not decide what it should be. Experience comes first, understanding later. The person who breathes is the expert on their own experience. In the days after a weekend, a conversation with a facilitator is possible if you need one.
 
 ## Why in a group

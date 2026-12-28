@@ -22,6 +22,8 @@ Se trabaja por parejas. Una persona se tumba en una colchoneta y respira, un poc
 
 Una sesión puede durar tres horas, a veces cuatro o cinco. Después cada persona dibuja un mandala y el grupo se reúne para compartir. Cada uno dice lo que quiere decir y nadie lo interpreta.
 
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Collage de dibujos y mandalas hechos después de sesiones de respiración holotrópica" loading="lazy"></p>
+
 Los facilitadores apoyan el proceso sin decidir hacia dónde debe ir. Primero viene la experiencia y después la comprensión. Quien mejor conoce lo que ha vivido es la persona que respira. En los días posteriores al fin de semana es posible hablar con un facilitador si lo necesitas.
 
 ## Por qué en grupo

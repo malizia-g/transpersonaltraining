@@ -603,7 +603,7 @@ body.mobile-menu-open { overflow: hidden; }
 .hero-drawing .hero-clear-scrim { background-color: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .32); }
 /* …and a taller band, so that more of the drawing shows behind the title */
 @media (min-width: 768px) {
-    .hero-clear.hero-drawing { height: auto; min-height: max(30rem, min(46vw, 80vh)); }
+    .hero-clear.hero-drawing { height: auto; min-height: max(26rem, min(38vw, 64vh)); }
 }
 .hero-drawing-busy .hero-clear-scrim { background-color: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .5); }
 /* Closing band of the translated articles, on the same drawing: darker in the
@@ -693,6 +693,7 @@ body.mobile-menu-open { overflow: hidden; }
 .detail-prose p + ul,
 .detail-prose ul + p { margin-top: 1rem; }
 .detail-prose ul { list-style: disc; padding-left: 1.4rem; }
+.detail-prose p > img { display: block; width: 100%; height: auto; margin: 1.75rem 0; }
 .detail-prose blockquote { border-left: 3px solid var(--c-acc); padding: .25rem 0 .25rem 1.25rem; margin: 1.25rem 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.3rem; line-height: 1.55; color: var(--c-heading); }
 .detail-prose blockquote p + p { margin-top: .9rem; }
 .detail-prose blockquote em { font-family: Inter, sans-serif; font-size: .9rem; color: var(--c-body-dim); font-style: normal; }

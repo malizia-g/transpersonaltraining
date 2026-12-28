@@ -22,6 +22,8 @@ Gearbeitet wird zu zweit. Eine Person liegt auf einer Matte und atmet etwas tief
 
 Eine Sitzung kann drei Stunden dauern, manchmal vier oder fünf. Danach malt jede Person ein Mandala, und die Gruppe trifft sich zum Austausch. Alle sagen, was sie sagen möchten, und niemand deutet es.
 
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Collage aus Zeichnungen und Mandalas, die nach Sitzungen Holotropes Atmen entstanden sind" loading="lazy"></p>
+
 Die Begleitenden unterstützen den Prozess, geben ihm aber keine Richtung vor. Erst kommt die Erfahrung, dann das Verstehen. Die atmende Person ist die Expertin für ihre eigene Erfahrung. In den Tagen nach einem Wochenende ist bei Bedarf ein Gespräch mit einer Begleiterin oder einem Begleiter möglich.
 
 ## Warum in der Gruppe
