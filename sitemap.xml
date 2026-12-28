@@ -36,12 +36,72 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/de/vorlesungen/archetypen-jung/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/de/vorlesungen/familienaufstellung/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/de/vorlesungen/grof-landkarte-der-psyche/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/de/vorlesungen/psychosynthese-assagioli/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/es/clases/arquetipos-de-jung/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/es/clases/constelaciones-familiares/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/es/clases/mapa-psique-grof/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/es/clases/psicosintesis-assagioli/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/es/psicologia-transpersonal/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://transpersonal-training.com/es/respiracion-holotropica/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/fr/cours/archetypes-jung/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/fr/cours/carte-psyche-grof/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/fr/cours/constellations-familiales/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/fr/cours/psychosynthese-assagioli/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -64,6 +124,156 @@
     <loc>https://transpersonal-training.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/alchimia-del-trauma-intuizione-dissociazione-guarigione/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/amore-in-psicoterapia-presenza-incondizionata-crescita/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/approcci-psicoterapeutici-cbt-umanistico-transpersonale/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/archetipi-junghiani/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/archetipi-stati-olotropici-grof-coex-guarigione/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/arka-dhyana-terapia-basata-sul-cuore/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/biotransenergetica/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/competenze-counseling-transpersonale/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/costellazioni-familiari/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/emergenza-spirituale-crisi-spirituale/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/esperienza-perinatale-morte-e-rinascita/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/evoluzione-creativa-2-0/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/fondamenti-della-psicoterapia-transpersonale-pilastri/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/ipnoterapia-e-bambino-interiore/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/mappa-psiche-grof/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/musica-e-suono-respirazione-olotropica/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/pratica-e-supervisione-respirazione-olotropica/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/psichedelici-stati-espansi-e-terapia/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/psicopatologia-transpersonale-carnefice-vittima/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/psicosintesi-assagioli/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/risveglio-kundalini/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/stati-olotropici-di-coscienza-potenziale-guarigione/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/strategia-respirazione-olotropica/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/tenere-lo-spazio-holding-space/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/terapia-della-gestalt-lavoro-con-le-sedie/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/terapia-orientata-al-processo-corpo-sognante-canali-soglie/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/terapia-regressiva-ipnosi-lavoro-ancestrale-somatico/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/terapia-sistemica-orientata-risorse-rost-corpo-cambiamento/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/trauma-collettivo-transgenerazionale-sistema-nervoso-guarigione/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/it/lezioni/viaggio-dell-eroe-psicologia-transpersonale/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://transpersonal-training.com/it/psicologia-transpersonale/</loc>
@@ -256,12 +466,52 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/pl/wyklady/archetypy-junga/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/pl/wyklady/mapa-psychiki-grofa/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/pl/wyklady/psychosynteza-assagioli/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/pl/wyklady/ustawienia-rodzinne/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/resources/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://transpersonal-training.com/ru/holotropnoe-dyhanie/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/ru/lekcii/arhetipy-yunga/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/ru/lekcii/karta-psihiki-grofa/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/ru/lekcii/psihosintez-assadzholi/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://transpersonal-training.com/ru/lekcii/semeynye-rasstanovki/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
