@@ -282,6 +282,7 @@ module.exports = function(eleventyConfig) {
   const model = require('./lib/site-model');
   eleventyConfig.addFilter('seminarList', (events) => model.seminars(events));
   eleventyConfig.addFilter('weekendSummary', (events) => model.weekendSummary(events));
+  eleventyConfig.addFilter('homeSeminars', (events, flyers) => model.homeSeminars(events, flyers));
   eleventyConfig.addFilter('seminarFilters', (events) => model.seminarFilters(events));
   eleventyConfig.addFilter('seminarUrl', function (event, events) {
     const found = model.seminars(events).find((s) => s.raw === event);
