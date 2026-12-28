@@ -195,6 +195,15 @@ module.exports = {
       it: 'Disegno, particolare: righe scritte a mano dentro il bordo di un cerchio, con segni gialli e rossi',
     },
   },
+  '/lectures/holding-space/': {
+    src: `${DIR}artwork-spheres-held-detail`,
+    position: '50% 45%',
+    busy: true,
+    alt: {
+      en: 'Drawing, detail: red spheres in a white circle, held all round by brown roots',
+      it: 'Disegno, particolare: sfere rosse in un cerchio bianco, circondato e sorretto da radici marroni',
+    },
+  },
   '/lectures/holotropic-states-of-consciousness/': {
     src: `${DIR}artwork-golden-core-detail`,
     position: '50% 50%',
@@ -209,6 +218,14 @@ module.exports = {
     alt: {
       en: 'Painting: a face with wide blue eyes, with a pink flower, a butterfly and a hand mirror around it',
       it: 'Dipinto: un volto con grandi occhi azzurri, e intorno un fiore rosa, una farfalla e uno specchio',
+    },
+  },
+  '/lectures/kundalini-awakening/': {
+    src: `${DIR}artwork-rising-tree-detail`,
+    position: '50% 55%',
+    alt: {
+      en: 'Painted mandala, detail: a tree with red branches rising from a red seed among blue and gold waves',
+      it: 'Mandala dipinto, particolare: un albero dai rami rossi che sale da un seme rosso, tra onde blu e oro',
     },
   },
   '/lectures/love-in-the-context-of-psychotherapy/': {

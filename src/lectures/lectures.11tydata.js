@@ -154,8 +154,10 @@ module.exports = {
           return people.length ? { author: people.map((p) => ({ '@type': 'Person', name: p.name, url: SITE + p.url })) } : {};
         })(),
         publisher: ORG.ref,
-        about: { '@id': `${url}#course` },
+        ...(t.sessions.length ? { about: { '@id': `${url}#course` } } : {}),
       }];
+      // No session of its own: an article, not a course.
+      if (!t.sessions.length) graph.shift();
       if (a.faq.length) {
         graph.push({
           '@context': 'https://schema.org',
