@@ -13,6 +13,11 @@ module.exports = {
     alt: {
       en: 'Mixed-media mandala: a yellow and red core in a white circle speckled with red, held by a torn black ring',
       it: 'Mandala a tecnica mista: un nucleo giallo e rosso in un cerchio bianco punteggiato di rosso, chiuso da un anello nero strappato',
+      de: 'Mandala in Mischtechnik: ein gelb-roter Kern in einem weißen, rot gesprenkelten Kreis, umschlossen von einem gerissenen schwarzen Ring',
+      es: 'Mandala en técnica mixta: un núcleo amarillo y rojo en un círculo blanco salpicado de rojo, cerrado por un anillo negro rasgado',
+      fr: 'Mandala en technique mixte : un noyau jaune et rouge dans un cercle blanc moucheté de rouge, entouré d’un anneau noir déchiré',
+      pl: 'Mandala w technice mieszanej: żółto-czerwone jądro w białym kręgu nakrapianym czerwienią, otoczone rozdartym czarnym pierścieniem',
+      ru: 'Мандала в смешанной технике: жёлто-красное ядро в белом круге с красными брызгами, окружённое рваным чёрным кольцом',
     },
   },
   '/what-is-transpersonal-psychology/': {
@@ -21,6 +26,11 @@ module.exports = {
     alt: {
       en: 'Painted mandala: a tree crown at the top, a red seed in the centre and roots in yellow earth below, with blue and gold waves on both sides',
       it: 'Mandala dipinto: in alto la chioma di un albero, al centro un seme rosso, in basso le radici nella terra gialla, ai lati onde blu e oro',
+      de: 'Gemaltes Mandala: oben eine Baumkrone, in der Mitte ein roter Samen, unten Wurzeln in gelber Erde, an den Seiten blaue und goldene Wellen',
+      es: 'Mandala pintado: arriba la copa de un árbol, en el centro una semilla roja, abajo raíces en tierra amarilla y a los lados olas azules y doradas',
+      fr: 'Mandala peint : en haut la cime d’un arbre, au centre une graine rouge, en bas des racines dans la terre jaune, sur les côtés des vagues bleues et dorées',
+      pl: 'Malowana mandala: u góry korona drzewa, pośrodku czerwone nasiono, na dole korzenie w żółtej ziemi, po bokach niebieskie i złote fale',
+      ru: 'Нарисованная мандала: вверху крона дерева, в центре красное семя, внизу корни в жёлтой земле, по бокам синие и золотые волны',
     },
   },
   '/lectures/collective-and-transgenerational-trauma/': {
@@ -82,6 +92,11 @@ module.exports = {
     alt: {
       en: 'Drawing in a circle: on one side a cracked grey face with a weeping eye, on the other flowing bands of bright colour',
       it: 'Disegno in un cerchio: da un lato un volto grigio e screpolato con un occhio che piange, dall\'altro nastri di colori vivaci',
+      de: 'Zeichnung in einem Kreis: auf der einen Seite ein graues, rissiges Gesicht mit einem weinenden Auge, auf der anderen leuchtende Farbbänder',
+      es: 'Dibujo en un círculo: a un lado un rostro gris y agrietado con un ojo que llora, al otro cintas de colores vivos',
+      fr: 'Dessin dans un cercle : d’un côté un visage gris et craquelé avec un œil qui pleure, de l’autre des rubans de couleurs vives',
+      pl: 'Rysunek w kręgu: po jednej stronie szara, popękana twarz z płaczącym okiem, po drugiej wstęgi żywych kolorów',
+      ru: 'Рисунок в круге: с одной стороны серое потрескавшееся лицо с плачущим глазом, с другой — ленты ярких цветов',
     },
   },
   '/lectures/biotransenergetics/': {
@@ -99,6 +114,11 @@ module.exports = {
     alt: {
       en: 'Drawing: small figures linked by arrows, a hand, a brain that becomes roots, a tree and a string of coloured beads',
       it: 'Disegno: piccole figure unite da frecce, una mano, un cervello che diventa radici, un albero e una collana di perle colorate',
+      de: 'Zeichnung: kleine, durch Pfeile verbundene Figuren, eine Hand, ein Gehirn, das zu Wurzeln wird, ein Baum und eine Kette bunter Perlen',
+      es: 'Dibujo: pequeñas figuras unidas por flechas, una mano, un cerebro que se convierte en raíces, un árbol y un collar de cuentas de colores',
+      fr: 'Dessin : de petites figures reliées par des flèches, une main, un cerveau qui devient racines, un arbre et un collier de perles colorées',
+      pl: 'Rysunek: małe postacie połączone strzałkami, dłoń, mózg przechodzący w korzenie, drzewo i sznur kolorowych koralików',
+      ru: 'Рисунок: маленькие фигуры, соединённые стрелками, рука, мозг, переходящий в корни, дерево и нить цветных бусин',
     },
   },
   '/lectures/regression-therapy/': {
@@ -115,6 +135,11 @@ module.exports = {
     alt: {
       en: 'Painting in a circle: several faces merged into one, a hand at the mouth and another hand in a violet cloud',
       it: 'Dipinto in un cerchio: più volti fusi in uno solo, una mano alla bocca e un\'altra mano in una nuvola viola',
+      de: 'Gemälde in einem Kreis: mehrere Gesichter, zu einem verschmolzen, eine Hand am Mund und eine weitere Hand in einer violetten Wolke',
+      es: 'Pintura en un círculo: varios rostros fundidos en uno solo, una mano en la boca y otra mano en una nube violeta',
+      fr: 'Peinture dans un cercle : plusieurs visages fondus en un seul, une main sur la bouche et une autre dans un nuage violet',
+      pl: 'Obraz w kręgu: kilka twarzy zlanych w jedną, dłoń przy ustach i druga dłoń w fioletowej chmurze',
+      ru: 'Картина в круге: несколько лиц, слитых в одно, рука у рта и другая рука в фиолетовом облаке',
     },
   },
 
@@ -276,6 +301,11 @@ module.exports = {
     alt: {
       en: 'Drawing, detail: red spheres joined by fine threads to one centre',
       it: 'Disegno, particolare: sfere rosse unite da fili sottili a un unico centro',
+      de: 'Zeichnung, Ausschnitt: rote Kugeln, durch feine Fäden mit einer Mitte verbunden',
+      es: 'Dibujo, detalle: esferas rojas unidas por hilos finos a un único centro',
+      fr: 'Dessin, détail : des sphères rouges reliées par des fils fins à un même centre',
+      pl: 'Rysunek, fragment: czerwone kule połączone cienkimi nićmi z jednym środkiem',
+      ru: 'Рисунок, фрагмент: красные сферы, соединённые тонкими нитями с одним центром',
     },
   },
   '/lectures/strategy-of-holotropic-breathwork-sessions/': {

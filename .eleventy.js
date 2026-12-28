@@ -71,6 +71,18 @@ module.exports = function(eleventyConfig) {
     }
     return translations;
   });
+  // The pages of src/<lang>/, in the order their front matter gives.
+  eleventyConfig.addCollection('translatedPages', (api) => api.getAll().filter((p) => p.data.article && p.data.lang && p.data.lang !== 'en')
+    .sort((a, b) => (a.data.order || 0) - (b.data.order || 0) || a.url.localeCompare(b.url)));
+  // Links to other pages in the same language. A page with `related` (their
+  // `order` numbers) shows those and the two main pages; any other page, or one
+  // whose related articles are not all published, shows every page.
+  eleventyConfig.addFilter('relatedPages', (pages, url, lang, related) => {
+    const others = pages.filter((p) => p.data.lang === lang && p.url !== url);
+    const picked = others.filter((p) => !p.data.order || (related || []).includes(p.data.order));
+    const complete = related && picked.filter((p) => p.data.order).length === related.length;
+    return (complete ? picked : others).map((p) => ({ url: p.url, name: p.data.crumbName }));
+  });
   // 'it' → 'Italiano': a language named in itself, for the links to a translation.
   eleventyConfig.addFilter('languageName', (lang) => {
     const name = new Intl.DisplayNames([lang], { type: 'language' }).of(lang);
@@ -83,16 +95,16 @@ module.exports = function(eleventyConfig) {
     if (!translated) throw new Error(`src/_data/i18n.js: no "${lang}" translation for "${text}"`);
     return translated;
   });
-  eleventyConfig.addFilter('translatedArticle', (file, lang) => translatedArticle.render(file, lang, md));
+  eleventyConfig.addFilter('translatedArticle', (file, lang, authors) => translatedArticle.render(file, lang, md, authors, (url) => translations[url] || []));
   // { start, end } → "28–31 gennaio 2027"
   eleventyConfig.addFilter('localRange', (range, lang) => {
-    const { months } = i18n[lang];
+    const { months, dayMark = '', dateJoin = ' ' } = i18n[lang];
     const [y1, m1, d1] = range.start.split('-').map(Number);
     const [y2, m2, d2] = range.end.split('-').map(Number);
-    const last = `${d2} ${months[m2 - 1]} ${y2}`;
+    const last = `${d2}${dayMark}${dateJoin}${months[m2 - 1]}${dateJoin}${y2}`;
     if (range.start === range.end) return last;
-    if (y1 !== y2) return `${d1} ${months[m1 - 1]} ${y1} – ${last}`;
-    return m1 === m2 ? `${d1}–${last}` : `${d1} ${months[m1 - 1]} – ${last}`;
+    if (y1 !== y2) return `${d1}${dayMark}${dateJoin}${months[m1 - 1]}${dateJoin}${y1} – ${last}`;
+    return m1 === m2 ? `${d1}${dayMark}–${last}` : `${d1}${dayMark}${dateJoin}${months[m1 - 1]} – ${last}`;
   });
 
   // Extract the YouTube video id from any common YouTube URL form
