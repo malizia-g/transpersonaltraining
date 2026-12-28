@@ -3,7 +3,7 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulle lezioni di Pier Luigi Lattuada (moduli 4 e 5: novembre 2024 – febbraio 2025), EastWest Transpersonal Training."
 ---
 
-La Biotransenergetica (BTE) è una psicologia transpersonale integrale e una metodologia terapeutica che parte da un'osservazione semplice: gli esseri umani sono sempre in uno stato di trance. La parola fa pensare a qualcosa di teatrale, ma qui indica lo schema globale di postura, respiro, emozione, pensiero e campo relazionale che abitiamo in ogni momento. Chi è bloccato nel risentimento o nel dubbio su di sé occupa una trance contratta, chi si apre alla quiete o alla curiosità ne occupa una espansa. Praticare la Biotransenergetica significa quindi riconoscere la propria trance attuale e spostarsi consapevolmente dalla contrazione verso l'armonia.
+La Biotransenergetica (BTE) è una [psicologia transpersonale](/what-is-transpersonal-psychology/) integrale e una metodologia terapeutica che parte da un'osservazione semplice: gli esseri umani sono sempre in uno stato di [trance](/lectures/hypnotherapy-and-the-inner-child/). La parola fa pensare a qualcosa di teatrale, ma qui indica lo schema globale di postura, respiro, emozione, pensiero e campo relazionale che abitiamo in ogni momento. Chi è bloccato nel risentimento o nel dubbio su di sé occupa una trance contratta, chi si apre alla quiete o alla curiosità ne occupa una espansa. Praticare la Biotransenergetica significa quindi riconoscere la propria trance attuale e spostarsi consapevolmente dalla contrazione verso l'armonia.
 
 Il nome racchiude tre impegni fondativi:
 
@@ -11,7 +11,7 @@ Il nome racchiude tre impegni fondativi:
 - **Trans**: coinvolgere tre movimenti transpersonali, ovvero andare *oltre* le apparenze e le identificazioni dell'ego, *pervadere* la realtà attraverso la coscienza interconnessa e *trasformare* la sofferenza in interezza.
 - **Energetica**: lavorare direttamente con il flusso, il ritmo, i blocchi e le qualità della forza vitale nell'individuo e nel campo relazionale.
 
-La psicologia moderna si divide a grandi linee in quattro correnti: cognitivo-comportamentale (comportamento e mappe mentali), psicodinamica (storia personale inconscia e ferite precoci), umanistico-esistenziale (potenziale umano e qualità interiori) e transpersonale (autorealizzazione oltre l'ego). La Biotransenergetica segue un principio *olarchico*, in cui ogni ordine evolutivo trascende e include quelli precedenti, e accoglie dunque la chiarezza cognitiva, la rielaborazione psicodinamica dell'Ombra e la crescita umanistica dentro un campo partecipativo più ampio. Teoria e pratica sono un unico movimento, e le sue mappe vanno prese come strumenti da verificare nell'esperienza vissuta.
+La psicologia moderna si divide a grandi linee in quattro correnti: [cognitivo-comportamentale](/lectures/psychotherapeutic-approaches/) (comportamento e mappe mentali), psicodinamica (storia personale inconscia e ferite precoci), umanistico-esistenziale (potenziale umano e qualità interiori) e transpersonale (autorealizzazione oltre l'ego). La Biotransenergetica segue un principio *olarchico*, in cui ogni ordine evolutivo trascende e include quelli precedenti, e accoglie dunque la chiarezza cognitiva, la rielaborazione psicodinamica [dell'Ombra](/lectures/analytical-psychology-c-g-jung/) e la crescita umanistica dentro un campo partecipativo più ampio. Teoria e pratica sono un unico movimento, e le sue mappe vanno prese come strumenti da verificare nell'esperienza vissuta.
 
 ## Intento, obiettivi e la modalità ulteriore del conoscere
 
@@ -42,7 +42,7 @@ L'esperienza umana si svolge su cinque livelli interconnessi, e ciascuno fa da p
 4. **Corpo mentale**: suddiviso in *mente inferiore* (ricordi, credenze, giudizi, paradigmi, idee condizionate) e *mente superiore* (intuizioni, insight, visioni simboliche).
 5. **Livello spirituale**: il centro o «casa» interiore, caratterizzato da un senso di unità, interconnessione e presenza transpersonale.
 
-Uno strumento pratico costruito su questa mappa è la **Costellazione Organismica**. Si disegnano cinque cerchi concentrici e si annota ciò che è presente a ciascun livello prima e dopo il lavoro sul respiro, la meditazione o un'attività quotidiana. Osservando *«Sto guardando la mia tensione, la mia emozione, il mio pensiero, quindi non sono loro»*, la persona si disidentifica dagli stati contratti e resta radicata nella sensazione.
+Uno strumento pratico costruito su questa mappa è la **Costellazione Organismica**. Si disegnano cinque cerchi concentrici e si annota ciò che è presente a ciascun livello prima e dopo il [lavoro sul respiro](/holotropic-breathwork-weekends/), la [meditazione](/lectures/meditation-and-heart-based-therapy/) o un'attività quotidiana. Osservando *«Sto guardando la mia tensione, la mia emozione, il mio pensiero, quindi non sono loro»*, la persona si disidentifica dagli stati contratti e resta radicata nella sensazione.
 
 ### Il circuito a tre livelli: Facitore, Sentitore e Conoscitore
 
@@ -60,7 +60,7 @@ La consapevolezza matura attraverso **Tre Mondi** dell'esperienza vissuta:
 
 Dal punto di vista topografico la Biotransenergetica estende la suddivisione freudiana tra *inconscio* e *conscio* e include il **superconscio**, fatto di potenzialità evolutive in attesa di integrazione. Riconosce inoltre una **coscienza suprema** inconoscibile, un mistero che protegge dall'inflazione spirituale.
 
-Altrettanto decisivo è il legame tra **stati di coscienza** e **stadi del pensiero**. Gli stadi vanno dalla sopravvivenza istintiva, dal rituale magico e dalla mitologia tribale fino alla razionalità critica, al simbolismo sottile/psichico (metafora, poesia, canto) e alla consapevolezza non duale. Chi scavalca la razionalità critica per rifugiarsi in fantasie regressive cade nella fallacia pre/trans. Gli stati di picco, infatti, sono come un ascensore fino all'attico dell'unità, ma se non si costruisce la grammatica cognitiva corrispondente e non si ripulisce la storia personale, la consapevolezza ricade al piano abituale.
+Altrettanto decisivo è il legame tra **[stati di coscienza](/lectures/holotropic-states-of-consciousness/)** e **stadi del pensiero**. Gli stadi vanno dalla sopravvivenza istintiva, dal rituale magico e dalla mitologia tribale fino alla razionalità critica, al simbolismo sottile/psichico (metafora, poesia, canto) e alla consapevolezza non duale. Chi scavalca la razionalità critica per rifugiarsi in fantasie regressive cade nella fallacia pre/trans. Gli stati di picco, infatti, sono come un ascensore fino all'attico dell'unità, ma se non si costruisce la grammatica cognitiva corrispondente e non si ripulisce la storia personale, la consapevolezza ricade al piano abituale.
 
 ## I confini come porte, il ritmo interiore e la Triade Sciamanica
 
@@ -111,16 +111,16 @@ Da quel terreno il processo terapeutico prosegue attraverso il **Cerchio Seconda
 
 ### Integrazione dell'Ombra senza bypass spirituale
 
-La Biotransenergetica mette esplicitamente in guardia dal **bypass spirituale**, ovvero dall'usare la meditazione o concetti elevati per sollevarsi sopra il dolore lasciando intatto il trauma personale. Per questo si muove *in entrambe le direzioni, verso l'alto e verso il basso*, e porta la consapevolezza direttamente dentro l'Ombra.
+La Biotransenergetica mette esplicitamente in guardia dal **[bypass spirituale](/lectures/spiritual-emergency/)**, ovvero dall'usare la meditazione o concetti elevati per sollevarsi sopra il dolore lasciando intatto il trauma personale. Per questo si muove *in entrambe le direzioni, verso l'alto e verso il basso*, e porta la consapevolezza direttamente dentro l'Ombra.
 
-La domanda analitica *«Perché mi sento così?»* intrappola la mente in racconti circolari. Il terapeuta invita allora il cliente a chiedersi *«Chi sta provando questo?»*. Seguendo lungo il respiro una contrazione somatica o una paura, sale sul palcoscenico una subpersonalità esclusa, o un bambino ferito. In un dialogo diretto, al presente, il cliente esprime ciò che era stato messo a tacere, chiude il cerchio emotivo rimasto in sospeso e poi richiama qualità transpersonali più ampie (come la Grande Madre, il Guerriero o il Vecchio Saggio) per ancorare un rinnovato senso di dignità.
+La domanda analitica *«Perché mi sento così?»* intrappola la mente in racconti circolari. Il terapeuta invita allora il cliente a chiedersi *«Chi sta provando questo?»*. Seguendo lungo il respiro una contrazione somatica o una paura, sale sul palcoscenico una [subpersonalità](/lectures/psychosynthesis/) esclusa, o un bambino ferito. In un dialogo diretto, al presente, il cliente esprime ciò che era stato messo a tacere, chiude il cerchio emotivo rimasto in sospeso e poi richiama qualità transpersonali più ampie (come la Grande Madre, il Guerriero o il Vecchio Saggio) per ancorare un rinnovato senso di dignità.
 
 ## Lavoro archetipico, Corpo del Sogno e Processo di Triunità
 
 Per collocare la guarigione individuale dentro un cosmo più ampio, la Biotransenergetica traccia tre sfere concentriche:
 
 - **Microcosmo**: il Sé Organismico a cinque livelli dell'individuo.
-- **Mesocosmo**: lo *spazio-noi* relazionale condiviso («io, tu e il campo»), popolato da subpersonalità personali (*stereotipi*, ovvero identificazioni egoiche croniche come la vittima o il ribelle) accanto agli **archetipi** universali.
+- **Mesocosmo**: lo *spazio-noi* relazionale condiviso («io, tu e il campo»), popolato da subpersonalità personali (*stereotipi*, ovvero identificazioni egoiche croniche come la vittima o il ribelle) accanto agli **[archetipi](/lectures/archetypes/)** universali.
 - **Macrocosmo**: le Matrici Essenziali, ovvero il Sé inteso come totalità unificatrice.
 
 Gli archetipi sono **forme senza contenuto**, paragonabili a un campo magnetico che dispone la limatura di ferro restando esso stesso invisibile. Nell'esperienza vissuta si manifestano come **immagini archetipiche** e correnti elementali di potere spirituale (*Axé*): la tenuta della Terra, la marea rigeneratrice dell'Acqua salata, la retta giustizia del Fuoco e della Montagna, la vitalità della Foresta, il flusso creativo dell'Acqua dolce, la libertà dell'Aria, la limpidezza del Bambino e dell'Anziano e la luce unificatrice del Sole.

@@ -19,19 +19,19 @@ Quienes empiezan una formación tradicional en psicosíntesis suelen ver una sol
 >
 > *— Charlotte Kihl*
 
-Igual de importante es su **sentido práctico ecléctico**. Los profesionales recurren al diálogo con el niño interior, el trabajo gestáltico con sillas, la teoría del apego, el [trabajo con la respiración](/holotropic-breathwork-weekends/), el mindfulness y la imaginación guiada. No siguen un guion fijo, sino lo que necesita en cada momento la persona que tienen delante. Assagioli tenía sobre el escritorio de su consulta una sola rosa, símbolo del crecimiento natural. Va en la misma línea una nota suya: *«Desde lo eterno, a través del pasado, en el presente, para el futuro»*.
+Igual de importante es su **sentido práctico ecléctico**. Los profesionales recurren al [diálogo con el niño interior](/lectures/hypnotherapy-and-the-inner-child/), el [trabajo gestáltico con sillas](/lectures/gestalt-chair-work/), la teoría del apego, el [trabajo con la respiración](/holotropic-breathwork-weekends/), el mindfulness y la imaginación guiada. No siguen un guion fijo, sino lo que necesita en cada momento la persona que tienen delante. Assagioli tenía sobre el escritorio de su consulta una sola rosa, símbolo del crecimiento natural. Va en la misma línea una nota suya: *«Desde lo eterno, a través del pasado, en el presente, para el futuro»*.
 
 ## 2. El diagrama del huevo: un mapa del territorio consciente e inconsciente
 
 En el corazón de la psicosíntesis está el **diagrama del huevo de Assagioli**. Podemos imaginarlo como un mandala vivo. Sus líneas son discontinuas porque son permeables: la energía circula constantemente de una zona a otra:
 
-- **El inconsciente inferior (1):** condicionamientos pasados, huellas del nacimiento, impulsos primitivos, traumas reprimidos, defensas de supervivencia y **subpersonalidades** escindidas. Sanar aquí significa sacar con delicadeza a la luz el dolor enterrado.
+- **El inconsciente inferior (1):** condicionamientos pasados, [huellas del nacimiento](/lectures/perinatal-matrices-death-and-rebirth/), impulsos primitivos, traumas reprimidos, defensas de supervivencia y **subpersonalidades** escindidas. Sanar aquí significa sacar con delicadeza a la luz el dolor enterrado.
 - **El inconsciente medio (2):** recuerdos cotidianos, hábitos y habilidades que ahora no tenemos presentes, pero a los que accedemos con facilidad. Es como una sala de espera donde los pensamientos maduran antes de entrar en la conciencia.
 - **El inconsciente superior o supraconsciente (3):** el potencial evolutivo futuro, la intuición, la inspiración artística, los impulsos altruistas, los valores, el propósito vital y las experiencias cumbre. Quien reprime este piso superior por miedo a ser «anormal» puede sufrir tanto como quien reprime el dolor de la infancia.
 - **El campo de la conciencia (4):** todo lo que vivimos en este momento: sensaciones, imágenes, estados de ánimo, deseos y juicios. La terapia busca ampliar este círculo central mediante una presencia atenta.
 - **El yo consciente o «yo» (5):** el punto puro, sin contenido, de conciencia y voluntad que permanece tranquilo en el centro del campo. Observa, elige y coordina sin dejarse arrastrar por las tormentas interiores.
 - **El Yo superior o transpersonal (6):** está en la cima, donde lo personal se encuentra con lo universal. El trauma no lo toca y se considera la fuente inmortal de sabiduría y amor; el «yo» personal es su reflejo en la vida diaria.
-- **El inconsciente colectivo (7):** rodea todo el huevo y contiene la herencia cultural compartida de la humanidad, los [arquetipos](/lectures/archetypes/), la sabiduría colectiva y la sombra colectiva.
+- **El [inconsciente colectivo](/lectures/analytical-psychology-c-g-jung/) (7):** rodea todo el huevo y contiene la herencia cultural compartida de la humanidad, los [arquetipos](/lectures/archetypes/), la sabiduría colectiva y la sombra colectiva.
 
 Al reflexionar sobre una sesión, ayuda preguntarse en qué zona del huevo se está moviendo. Así se nota si alguien esquiva un trauma de la infancia persiguiendo estados elevados. Y no se olvida que también detrás de un síntoma persistente puede haber un anhelo de más sentido.
 
@@ -50,7 +50,7 @@ Para que nos confundamos menos con esos roles, Assagioli diseñó su clásica [m
 - **Desidentificación (*«Tengo..., no soy...»*):** afirmar despacio, una tras otra: *«Tengo un cuerpo, pero no soy mi cuerpo»* (respetar el cuerpo como instrumento de acción, sin medir la propia valía por la enfermedad o el cansancio); *«Tengo emociones, pero no soy mis emociones»* (ver cómo la ira o la tristeza vienen y se van, como el tiempo); *«Tengo una mente, pero no soy mi mente»* (reconocer los pensamientos como herramientas cambiantes que a menudo no obedecen).
 - **Autoidentificación (*«Soy un centro de pura autoconciencia y de voluntad»*):** descansar en lo que queda cuando todo lo pasajero se aparta: un testigo interior sereno, capaz de observar, armonizar y elegir libremente. A menudo ayuda un símbolo o una imagen personal.
 
-Los facilitadores con experiencia son aquí prudentes: en clientes propensos a la [disociación](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) traumática, decir *«No soy mi cuerpo»* a la ligera puede desencadenar un desapego defensivo si no se acompaña con cuidado de enraizamiento, respiración lenta y una percepción clara del cuerpo. Bien enraizada, la desidentificación no anestesia. La persona sigue viviendo lo que ocurre, pero con más claridad y más cariño.
+Los facilitadores con experiencia son aquí prudentes: en clientes propensos a la [disociación](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) traumática, decir *«No soy mi cuerpo»* a la ligera puede desencadenar un desapego defensivo si no se acompaña con cuidado de [enraizamiento](/lectures/resource-based-systemic-therapy/), respiración lenta y una percepción clara del cuerpo. Bien enraizada, la desidentificación no anestesia. La persona sigue viviendo lo que ocurre, pero con más claridad y más cariño.
 
 ## 4. La voluntad: de la coacción al director de orquesta
 
@@ -70,13 +70,13 @@ Una voluntad madura equilibra cuatro cualidades distintas:
 - **Voluntad fuerte:** determinación, concentración y perseverancia ante la resistencia.
 - **Buena voluntad:** empatía, amor y cooperación por el bienestar de los demás.
 - **Voluntad hábil:** saber cuál es el momento oportuno y el mejor camino, para no malgastar la energía.
-- **Voluntad transpersonal:** ir más allá del *«yo»* hacia el *«nosotros»*, y poner la propia acción al servicio de los demás y del planeta, en sintonía con la evolución de la humanidad.
+- **Voluntad transpersonal:** ir más allá del *«yo»* hacia el *«nosotros»*, y poner la propia acción al servicio de los demás y del planeta, en sintonía con la [evolución de la humanidad](/lectures/creative-evolution-2-0/).
 
 Cuando un proyecto se atasca, ayuda repasar las seis etapas del acto de voluntad: **propósito** (visión), **deliberación** (sopesar opciones), **decisión**, **afirmación** (decir sí y movilizar la energía), **planificación** paso a paso y **ejecución** concreta. Quien se salta la decisión vive en una duda constante; quien no para de hacer cosas sin un propósito se agota. En la imaginación guiada, la persona se encuentra con un símbolo de su voluntad, por ejemplo una espada pesada, oxidada o sin usar, y siente cómo quiere moverse. Muchas veces se ve entonces dónde ha reprimido su fuerza o la ha explotado sin descanso.
 
 ## 5. Las subpersonalidades: convertir las partes internas en una comunidad interior
 
-En la vida diaria no somos una personalidad de una sola pieza. Pasamos, casi siempre sin notarlo, por decenas de **subpersonalidades** semiautónomas, que se formaron en la primera infancia para conseguir seguridad, amor o protección. Cada una es como un músico que toca siempre la misma partitura y no sabe nada del resto de la orquesta. Entre los roles más comunes están el **Complaciente** (que teme el rechazo cada vez que dice que no), el **Camaleón** (que cambia para encajar con cada público), el **Controlador**, el **Perfeccionista**, la **Víctima**, el **Saboteador** y el trío del **Crítico interior**, el **Juez** y el **Sabelotodo**.
+En la vida diaria no somos una personalidad de una sola pieza. Pasamos, casi siempre sin notarlo, por decenas de **subpersonalidades** semiautónomas, que se formaron en la primera infancia para conseguir seguridad, amor o protección. Cada una es como un músico que toca siempre la misma partitura y no sabe nada del resto de la orquesta. Entre los roles más comunes están el **Complaciente** (que teme el rechazo cada vez que dice que no), el **Camaleón** (que cambia para encajar con cada público), el **Controlador**, el **Perfeccionista**, la **[Víctima](/lectures/psychopathology-transpersonal-view/)**, el **Saboteador** y el trío del **Crítico interior**, el **Juez** y el **Sabelotodo**.
 
 > «El objetivo último del trabajo con las subpersonalidades no es eliminar a estos personajes, sino crear una comunidad interior armoniosa en la que cada parte aporte su don y sirva a un todo mayor».
 >

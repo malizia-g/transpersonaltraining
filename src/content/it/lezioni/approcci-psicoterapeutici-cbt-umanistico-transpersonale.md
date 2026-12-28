@@ -3,13 +3,13 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulle lezioni del prof. Jure Biechonski (modulo 1: 13/02/2024, 20/02/2024, 27/02/2024) e di Lyudmila Skartsesku (modulo 3: 23/07/2024), EastWest Transpersonal Training."
 ---
 
-I manuali diagnostici moderni sono passati da un centinaio di diagnosi nel 1952 a circa trecento oggi, eppure le persone non sono né più libere né sensibilmente più felici. In tutta la psicologia clinica e la medicina il trattamento si concentra abitualmente sul mettere a tacere il disagio visibile, e lascia intatto il terreno che lo circonda.
+I manuali diagnostici moderni sono passati da [un centinaio di diagnosi nel 1952 a circa trecento oggi](https://pmc.ncbi.nlm.nih.gov/articles/PMC4810039/), eppure le persone non sono né più libere né sensibilmente più felici. In tutta la psicologia clinica e la medicina il trattamento si concentra abitualmente sul mettere a tacere il disagio visibile, e lascia intatto il terreno che lo circonda.
 
 > «Per togliere le erbacce dal giardino bisogna scavare una buca ed estirpare le radici. Quello che fanno oggi la psicologia e la medicina è soltanto tagliare i sintomi. E poi ci rimandano nell'ambiente che ha causato quei sintomi.»
 >
 > *Prof. Jure Biechonski*
 
-Una psicoterapia transpersonale efficace non ignora gli approcci tradizionali, e nemmeno si precipita subito nel linguaggio spirituale. Il primo soccorso comportamentale, l'olismo umanistico e il lavoro sul subconscio si incastrano come i piani di un unico edificio, e si parte dal punto esatto da cui la persona entra davvero.
+Una [psicoterapia transpersonale](/lectures/foundations-of-transpersonal-psychotherapy/) efficace non ignora gli approcci tradizionali, e nemmeno si precipita subito nel linguaggio spirituale. Il primo soccorso comportamentale, l'olismo umanistico e il lavoro sul subconscio si incastrano come i piani di un unico edificio, e si parte dal punto esatto da cui la persona entra davvero.
 
 ## 1. Sintomi, fattori scatenanti e cause emotive
 
@@ -21,7 +21,7 @@ Sotto la depressione si nasconde spesso una rabbia inespressa, che a un bambino 
 
 ### Entrare dal piano terra
 
-Se la psicoterapia è un edificio a più piani, il lavoro cognitivo-comportamentale si trova al piano terra e la psicologia transpersonale è l'attico, e all'attico si arriva dal piano terra. Un cliente in difficoltà che cerca una «terapia McDonald's» per gli attacchi di panico non ha bisogno di sentir parlare di spiriti o di incenso. Ha bisogno di un terapeuta disposto prima di tutto a entrare nel suo sistema di credenze, senza imporgli una visione del mondo spirituale.
+Se la psicoterapia è un edificio a più piani, il lavoro cognitivo-comportamentale si trova al piano terra e la [psicologia transpersonale](/what-is-transpersonal-psychology/) è l'attico, e all'attico si arriva dal piano terra. Un cliente in difficoltà che cerca una «terapia McDonald's» per gli attacchi di panico non ha bisogno di sentir parlare di spiriti o di incenso. Ha bisogno di un terapeuta disposto prima di tutto a entrare nel suo sistema di credenze, senza imporgli una visione del mondo spirituale.
 
 > «Lo scopo della terapia è dare alla persona il permesso di sentire. Fare una seduta di terapia senza sentimenti è come cercare di fare una frittata senza uova.»
 >
@@ -31,7 +31,7 @@ Un terapeuta radicato non impartisce diagnosi o interpretazioni autorevoli. Rest
 
 ## 2. La terapia cognitivo-comportamentale come primo soccorso pratico
 
-La terapia di superficie diventa assurda quando viene ridotta a slogan, come nel classico sketch comico in cui un medico fa pagare cinque dollari per cinque minuti e risponde a ogni fobia e compulsione con *«Smettila!»* Eppure la CBT (*cognitive behavioural therapy*, terapia cognitivo-comportamentale) poggia su chiare basi sperimentali, che hanno ancora un ruolo nella pratica.
+La terapia di superficie diventa assurda quando viene ridotta a slogan, come nel classico sketch comico in cui un medico fa pagare cinque dollari per cinque minuti e risponde a ogni fobia e compulsione con *«Smettila!»* Eppure la CBT (*cognitive behavioural therapy*, terapia cognitivo-comportamentale) poggia su [chiare basi sperimentali](https://doi.org/10.1007/s10608-012-9476-1), che hanno ancora un ruolo nella pratica.
 
 Le sue radici vanno dal condizionamento classico di Ivan Pavlov al condizionamento operante di B. F. Skinner. Pavlov associò un campanello al cibo finché il solo campanello non provocò la salivazione, un po' come le luci lampeggianti della polizia nello specchietto retrovisore fanno sobbalzare il cuore di un automobilista. Nella «Skinner box» il comportamento viene invece modellato attraverso ricompense e conseguenze. A differenza della psicoanalisi, che presuppone pulsioni innate distruttive, o della visione religiosa del peccato originale, la CBT considera gli esseri umani neutri alla nascita, come un disco rigido vuoto programmato dalla famiglia, dalla scuola e dalla società.
 
@@ -51,9 +51,9 @@ A questa frammentazione si oppone il principio di Aristotele secondo cui il tutt
 
 ### Abraham Maslow e il movimento dei bisogni umani
 
-Le scuole precedenti erano costruite intorno alla patologia. Abraham Maslow studiò invece come appare una «persona pienamente funzionante», e propose che gli esseri umani nascano buoni, con un impulso innato a crescere. Si osservi un bambino di undici mesi che gattona comodamente a quattro zampe e all'improvviso si tira su in piedi, fa un passo, cade, si rialza e continua a provare finché non cammina su due gambe. Qualcosa dentro di noi ci spinge in avanti anche quando restare a terra sembra più sicuro.
+Le scuole precedenti erano costruite intorno alla patologia. [Abraham Maslow](/lectures/history-of-transpersonal-psychology/) studiò invece come appare una «persona pienamente funzionante», e propose che gli esseri umani nascano buoni, con un impulso innato a crescere. Si osservi un bambino di undici mesi che gattona comodamente a quattro zampe e all'improvviso si tira su in piedi, fa un passo, cade, si rialza e continua a provare finché non cammina su due gambe. Qualcosa dentro di noi ci spinge in avanti anche quando restare a terra sembra più sicuro.
 
-La celebre gerarchia dei bisogni di Maslow (il cui diagramma a piramide fu in realtà disegnato dai suoi editori e non da Maslow stesso) descrive cinque livelli interconnessi:
+La celebre gerarchia dei bisogni di Maslow (il cui diagramma a piramide fu [disegnato più tardi da autori di management](https://doi.org/10.5465/amle.2017.0351) e non da Maslow stesso) descrive cinque livelli interconnessi:
 
 1. **Sopravvivenza fisiologica:** prima viene l'aria, poi l'acqua, il cibo, i vestiti e infine il sesso (la risposta asciutta di Maslow all'attenzione di Freud per le pulsioni sessuali).
 2. **Sicurezza e protezione:** la sicurezza emotiva è distinta dalla ricchezza. Chi è sopravvissuto a una guerra o all'instabilità può possedere una fortuna e continuare ad accumulare cibo o a vivere nella paura di perdere tutto.
@@ -67,11 +67,11 @@ Alla sommità Maslow aggiunse l'**autotrascendenza**, perché l'autorealizzazion
 
 ## 4. Strumenti pratici in seduta: trance, criteri e cambiamento di struttura
 
-Nella pratica reale del counseling i clienti raramente varcano la porta chiedendo del risveglio spirituale. Le richieste iniziali mettono al primo posto il denaro, al secondo le relazioni, al terzo la salute e per ultimi la felicità o lo sviluppo spirituale. Un'autentica crisi spirituale diventa chiara solo quando una persona smette di dare la colpa ai genitori, ai partner o alle circostanze e comincia a guardarsi dentro. Fino ad allora i terapeuti hanno bisogno di strumenti affidabili per i problemi di tutti i giorni.
+Nella pratica reale del [counseling](/lectures/counseling-skills/) i clienti raramente varcano la porta chiedendo del risveglio spirituale. Le richieste iniziali mettono al primo posto il denaro, al secondo le relazioni, al terzo la salute e per ultimi la felicità o lo sviluppo spirituale. Un'autentica [crisi spirituale](/lectures/spiritual-emergency/) diventa chiara solo quando una persona smette di dare la colpa ai genitori, ai partner o alle circostanze e comincia a guardarsi dentro. Fino ad allora i terapeuti hanno bisogno di strumenti affidabili per i problemi di tutti i giorni.
 
 ### La trance come contatto naturale con sé stessi
 
-Un dibattito razionale con la mente conscia raramente dissolve gli schemi profondi. Per un cambiamento duraturo bisogna parlare al subconscio, e il ponte naturale verso il subconscio è la **trance**.
+Un dibattito razionale con la mente conscia raramente dissolve gli schemi profondi. Per un cambiamento duraturo bisogna parlare al subconscio, e il ponte naturale verso il subconscio è la **[trance](/lectures/hypnotherapy-and-the-inner-child/)**.
 
 > «Nessuno mette mai nessuno in trance. È la persona stessa a entrarci. È il modo in cui ci colleghiamo o comunichiamo con la nostra anima.»
 >

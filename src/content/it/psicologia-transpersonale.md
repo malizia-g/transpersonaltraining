@@ -129,7 +129,7 @@ Dipende, e non è un modo per evitare la domanda. Come ogni modalità terapeutic
 
 **Crisi esistenziali e di senso.** Chi è alle prese con domande sullo scopo, sulla mortalità, sull'identità o su un desiderio spirituale spesso sente che il lavoro transpersonale gli parla in un modo in cui le terapie centrate sui sintomi non riescono, perché trova una cornice in cui queste domande possono stare.
 
-**Emergenze spirituali e risveglio.** Esperienze mistiche, risvegli della kundalini o crisi psicospirituali possono spaventare, soprattutto se nessuno intorno le capisce. Un terapeuta con una formazione in psicoterapia spirituale sa distinguere un'emergenza spirituale da un episodio psicotico, una distinzione con implicazioni cliniche serie che la formazione tradizionale spesso non affronta.
+**Emergenze spirituali e risveglio.** Esperienze mistiche, [risvegli della kundalini](/lectures/kundalini-awakening/) o crisi psicospirituali possono spaventare, soprattutto se nessuno intorno le capisce. Un terapeuta con una formazione in psicoterapia spirituale sa distinguere un'emergenza spirituale da un episodio psicotico, una distinzione con implicazioni cliniche serie che la formazione tradizionale spesso non affronta.
 
 **Lutto, perdita e passaggi di vita.** Un lutto, un divorzio, il pensionamento o altri grandi eventi hanno anche una dimensione spirituale, e la prospettiva transpersonale la riconosce. Offre il rito, la pratica contemplativa e la disponibilità a stare con l'ignoto, quindi è particolarmente adatta a chi attraversa uno di questi passaggi.
 
@@ -149,7 +149,7 @@ Dipende, e non è un modo per evitare la domanda. Come ogni modalità terapeutic
 
 **Bypass spirituale.** È una delle controindicazioni più sottovalutate. Come si diceva, consiste nell'usare pratiche spirituali per evitare di affrontare emozioni dolorose, ferite relazionali o difficoltà personali. Un professionista transpersonale ben formato riconoscerà questa tendenza e riporterà con delicatezza l'attenzione al materiale personale che ne ha bisogno.
 
-**Formazione insufficiente del professionista.** Gli strumenti transpersonali possono aprire un territorio psicologico potente, quindi dovrebbe proporli solo chi sa davvero cosa sta facendo. Proprio per questo conta scegliere una formazione accreditata in psicologia transpersonale: garantisce competenza, solidità etica e la capacità di contenere qualsiasi cosa emerga, per quanto difficile.
+**Formazione insufficiente del professionista.** Gli strumenti transpersonali possono aprire un territorio psicologico potente, quindi dovrebbe proporli solo chi sa davvero cosa sta facendo. Proprio per questo conta scegliere una formazione accreditata in psicologia transpersonale: garantisce competenza, solidità etica e la capacità di [contenere qualsiasi cosa emerga](/lectures/holding-space/), per quanto difficile.
 
 → [Emergenza spirituale, crisi spirituale e bypass spirituale](/lectures/spiritual-emergency/) · [La psicopatologia da un punto di vista transpersonale](/lectures/psychopathology-transpersonal-view/)
 

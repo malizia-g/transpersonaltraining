@@ -137,7 +137,7 @@ Wie jede therapeutische Methode passt auch die transpersonale Psychotherapie nic
 
 **Existenzielle Krisen und Sinnkrisen.** Menschen, die mit Fragen nach Bestimmung, Sterblichkeit, Identität oder spiritueller Sehnsucht ringen, finden in der transpersonalen Arbeit oft etwas, das ihnen symptomorientierte Therapien nicht geben. Hier haben diese Fragen ihren Platz.
 
-**Spirituelle Krisen und Erwachen.** Mystische Erfahrungen, Kundalini-Erwachen oder psychospirituelle Krisen können beängstigend sein, wenn man sie missversteht. Eine Therapeutin mit Ausbildung in spiritueller Psychotherapie kann eine spirituelle Krise von einer psychotischen Episode unterscheiden. Davon hängt klinisch viel ab, doch in herkömmlichen Ausbildungen kommt das Thema oft nicht vor.
+**Spirituelle Krisen und Erwachen.** Mystische Erfahrungen, [Kundalini-Erwachen](/lectures/kundalini-awakening/) oder psychospirituelle Krisen können beängstigend sein, wenn man sie missversteht. Eine Therapeutin mit Ausbildung in spiritueller Psychotherapie kann eine spirituelle Krise von einer psychotischen Episode unterscheiden. Davon hängt klinisch viel ab, doch in herkömmlichen Ausbildungen kommt das Thema oft nicht vor.
 
 **Trauer, Verlust und Lebensübergänge.** Die transpersonale Arbeit nimmt die spirituelle Seite von Trauer und Veränderung ernst. Sie arbeitet mit Ritualen und kontemplativer Praxis und hält aus, dass manches offen bleibt. Das macht sie besonders geeignet für Menschen, die trauern, sich scheiden lassen, in den Ruhestand gehen oder einen anderen großen Einschnitt erleben.
 
@@ -157,7 +157,7 @@ Wie jede therapeutische Methode passt auch die transpersonale Psychotherapie nic
 
 **Spiritual Bypassing.** Diese Kontraindikation wird oft unterschätzt. Beim „Spiritual Bypassing“ nutzt jemand spirituelle Praktiken, um schmerzhaften Gefühlen, Beziehungswunden oder persönlichen Schwierigkeiten auszuweichen. Eine gut ausgebildete transpersonale Praktikerin erkennt diese Tendenz und lenkt behutsam zurück zu den persönlichen Themen, die Aufmerksamkeit brauchen.
 
-**Unzureichende Ausbildung der Behandelnden.** Transpersonale Methoden können sehr starke psychische Prozesse auslösen. Anbieten sollte sie nur, wer wirklich weiß, was er tut. Deshalb ist eine akkreditierte Ausbildung in transpersonaler Psychologie wichtig: Sie vermittelt Kompetenz, ethische Grundlagen und die Fähigkeit, Menschen sicher zu begleiten, auch wenn Schweres auftaucht.
+**Unzureichende Ausbildung der Behandelnden.** Transpersonale Methoden können sehr starke psychische Prozesse auslösen. Anbieten sollte sie nur, wer wirklich weiß, was er tut. Deshalb ist eine akkreditierte Ausbildung in transpersonaler Psychologie wichtig: Sie vermittelt Kompetenz, ethische Grundlagen und die Fähigkeit, [Menschen sicher zu begleiten](/lectures/holding-space/), auch wenn Schweres auftaucht.
 
 → [Spirituelle Krise und Spiritual Bypassing](/lectures/spiritual-emergency/) · [Psychopathologie aus transpersonaler Sicht](/lectures/psychopathology-transpersonal-view/)
 

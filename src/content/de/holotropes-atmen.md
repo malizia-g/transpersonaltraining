@@ -14,11 +14,11 @@ Ein Wochenende Holotropes Atmen ist wie ein gemeinsames Ritual außerhalb der ge
 
 Der Zauber dieser Wochenenden ist die Beziehung, die zwischen den Menschen in der Gruppe wächst. Über mehrere Wochenenden wird daraus eine Verbindung, die nicht mehr reißt. Man gewinnt einander lieb, wie Freunde und Geschwister, und erlebt eine Nähe, die viele nicht einmal aus ihrer Herkunftsfamilie kennen. Man fühlt sich zu Hause, auch im eigenen Körper.
 
-— *Fabio Malizia, Student der Ausbildung*
+— *[Fabio Malizia](/board-members/#fabio-malizia), Student der Ausbildung*
 
 ## Was an einem Wochenende passiert
 
-Gearbeitet wird zu zweit. Eine Person liegt auf einer Matte und atmet etwas tiefer und schneller als gewöhnlich. Die Musik begleitet die Sitzung vom Anfang über den Aufbau bis zum Höhepunkt, dann folgen die Herzphase und ein langer, ruhiger Ausklang. Die andere Person sitzt als *Sitter* daneben: Sie wacht über die atmende Person, reicht Wasser oder ein Taschentuch, begleitet sie zur Toilette und ruft eine Begleiterin oder einen Begleiter, wenn es nötig ist. Dann wird getauscht. An einem Doppelwochenende atmet jede Person einmal und sitzt einmal.
+Gearbeitet wird zu zweit. Eine Person liegt auf einer Matte und atmet etwas tiefer und schneller als gewöhnlich. Die Musik begleitet die Sitzung vom Anfang über den Aufbau bis zum Höhepunkt, dann folgen die Herzphase und ein langer, ruhiger Ausklang. Die andere Person sitzt als *[Sitter](/lectures/holding-space/)* daneben: Sie wacht über die atmende Person, reicht Wasser oder ein Taschentuch, begleitet sie zur Toilette und ruft eine Begleiterin oder einen Begleiter, wenn es nötig ist. Dann wird getauscht. An einem Doppelwochenende atmet jede Person einmal und sitzt einmal.
 
 Eine Sitzung kann drei Stunden dauern, manchmal vier oder fünf. Danach malt jede Person ein Mandala, und die Gruppe trifft sich zum Austausch. Alle sagen, was sie sagen möchten, und niemand deutet es.
 
@@ -123,7 +123,7 @@ Körperarbeit wird nur eingesetzt, wenn der Prozess danach verlangt, und mit Ein
 
 Andere durch intensive Zustände zu begleiten, erfordert weit mehr als eine Technik: jahrelange eigene Erfahrung auf der Matte, Verständnis von Trauma und Psychopathologie, eine sorgfältige Abklärung vor der Teilnahme, eine klare Ethik der Körperarbeit und Praxis unter Supervision.
 
-In unserer vierjährigen Ausbildung ist **Holotropes Atmen** (Holotropic Breathing) eine der zentralen Praktiken. Die Studierenden atmen und sitzen während des gesamten Programms an den Wochenenden, lernen die Strategie der Sitzungen, Musik, Körperarbeit und Integration und assistieren erfahrenen Begleitenden unter Supervision. Die letzte Stufe führt zu einem Zertifikat in fortgeschrittenem transpersonalem Counseling (Psychotherapie, [wo das Gesetz die Verwendung der Bezeichnung erlaubt](/legal-notice/)) und Begleitung von Atemarbeit. So ist unsere Holotropes Atmen Ausbildung aufgebaut.
+In unserer vierjährigen Ausbildung ist **Holotropes Atmen** (Holotropic Breathing) eine der zentralen Praktiken. Die Studierenden atmen und sitzen während des gesamten Programms an den Wochenenden, lernen die Strategie der Sitzungen, Musik, Körperarbeit und Integration und assistieren erfahrenen Begleitenden unter Supervision. Die letzte Stufe führt zu einem Zertifikat in fortgeschrittenem transpersonalem Counseling ([Psychotherapie](/lectures/foundations-of-transpersonal-psychotherapy/), [wo das Gesetz die Verwendung der Bezeichnung erlaubt](/legal-notice/)) und Begleitung von Atemarbeit. So ist unsere Holotropes Atmen Ausbildung aufgebaut.
 
 → [Überblick über die Ausbildung](/training-overview/) · [Lehrplan](/curriculum/) · [Strategie von Sitzungen des Holotropen Atmens](/lectures/strategy-of-holotropic-breathwork-sessions/)
 

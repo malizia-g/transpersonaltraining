@@ -63,6 +63,9 @@
                     })();
                 </script>
                 {% endif %}
+                {% set relatedLinks = translationOf | relatedReading(lang, collections.translatedPages, lectureEvents) %}
+                {% set relatedHeading = L.related %}
+                {% include "related-reading.njk" %}
             </article>
 
             {% if showWeekends %}

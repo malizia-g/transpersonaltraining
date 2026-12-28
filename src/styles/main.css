@@ -719,6 +719,7 @@ body.mobile-menu-open { overflow: hidden; }
 .lecture-article th, .lecture-article td { min-width: 9rem; padding: .7rem .9rem; border: 1px solid var(--c-line); text-align: left; vertical-align: top; }
 .lecture-article th { background: var(--c-paper-card); color: var(--c-heading); font-weight: 600; }
 .lecture-article-credit { margin-top: 2.5rem !important; padding-top: 1.25rem; border-top: 1px solid var(--c-line); font-size: .9rem; font-style: italic; color: var(--c-body-dim); }
+.related-reading { margin-top: 2.5rem; padding-top: .5rem; border-top: 1px solid var(--c-line); }
 
 /* Venue directions accordion (_includes/venue-directions.njk): our own
    chevron replaces the native marker, in every browser. */

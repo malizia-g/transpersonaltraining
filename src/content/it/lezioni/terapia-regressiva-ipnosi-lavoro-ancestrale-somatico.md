@@ -3,7 +3,7 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulle lezioni di Vera Covaliciuc (modulo 7: 25/11/2025, 02/12/2025, 09/12/2025, 16/12/2025), EastWest Transpersonal Training."
 ---
 
-Quando si nomina la **terapia regressiva**, molti immaginano l'ipnosi da palcoscenico o racconti esotici di vite passate. Nella pratica clinica transpersonale, però, la regressione poggia su una premessa solida: le paure attuali, i conflitti relazionali che si ripetono e le tensioni fisiche inspiegabili risalgono spesso a ricordi emotivi non elaborati, trattenuti al di sotto del pensiero analitico ordinario.
+Quando si nomina la **terapia regressiva**, molti immaginano l'[ipnosi da palcoscenico](/lectures/hypnotherapy-and-the-inner-child/) o racconti esotici di vite passate. Nella pratica clinica transpersonale, però, la regressione poggia su una premessa solida: le paure attuali, i conflitti relazionali che si ripetono e le tensioni fisiche inspiegabili risalgono spesso a ricordi emotivi non elaborati, trattenuti al di sotto del pensiero analitico ordinario.
 
 Il nome deriva dal latino *regressio*, che indica un movimento deliberato all'indietro. La terapia regressiva invita il cliente in uno stato di consapevolezza focalizzato e rilassato, per individuare la radice emotiva dietro un sintomo attuale e liberare la carica congelata al suo interno.
 
@@ -23,9 +23,9 @@ La regressologia clinica moderna si è sviluppata lungo un tortuoso ponte scient
 2. **James Braid (1795–1860)** coniò il termine *ipnosi*. Spogliò la trance dal misticismo per definirla scientificamente come concentrazione focalizzata unita alla suggestione, e la utilizzò per il controllo del dolore chirurgico prima dell'anestesia chimica.
 3. **Jean-Martin Charcot, Hippolyte Bernheim e Ambroise-Auguste Liébeault:** Charcot portò il prestigio della neurologia nella ricerca ipnotica (equiparando erroneamente l'ipnotizzabilità all'isteria), mentre Bernheim e Liébeault dimostrarono che l'ipnosi è una normale capacità umana accessibile alle menti sane, e la fecero entrare nella psicoterapia convenzionale.
 4. **Sigmund Freud** utilizzò inizialmente la regressione ipnotica per far emergere ricordi infantili rimossi, prima di sviluppare le libere associazioni.
-5. **Milton Erickson (1901–1980)** rivoluzionò il settore: sostituì i comandi rigidi con metafore conversazionali delicate e permissive, capaci di attivare le risorse interiori del cliente.
+5. **Milton Erickson (1901–1980)** rivoluzionò il settore: sostituì i comandi rigidi con metafore conversazionali delicate e permissive, capaci di attivare le [risorse interiori](/lectures/resource-based-systemic-therapy/) del cliente.
 
-Mentre i terapeuti utilizzavano la regressione ipnotica per recuperare traumi infantili dimenticati, i clienti cominciarono a riferire spontaneamente scene vivide antecedenti alla loro biografia attuale. I pionieri clinici affrontarono questo fenomeno da angolazioni diverse:
+Mentre i terapeuti utilizzavano la regressione ipnotica per recuperare [traumi infantili](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) dimenticati, i clienti cominciarono a riferire spontaneamente scene vivide antecedenti alla loro biografia attuale. I pionieri clinici affrontarono questo fenomeno da angolazioni diverse:
 
 - **Morris Netherton** condusse oltre 45.000 sedute come terapia strettamente pragmatica, e insisteva sul fatto che il cliente non debba credere letteralmente alla reincarnazione affinché la liberazione emotiva produca guarigione.
 - **Brian Weiss** portò la regressione alle vite precedenti in psichiatria (*Many Lives, Many Masters*, in italiano *Molte vite, molti maestri*).
@@ -34,9 +34,9 @@ Mentre i terapeuti utilizzavano la regressione ipnotica per recuperare traumi in
 
 ## 2. Sistemi ancestrali, epigenetica e il mito della «purificazione»
 
-Il lavoro regressivo conduce frequentemente alla prima infanzia o al trauma biografico, e spesso anche più indietro, nell'eredità energetica e biologica del **lignaggio familiare**. Molto prima che si formino le convinzioni consce, il DNA e l'atmosfera relazionale trasmettono reazioni emotive irrisolte attraverso le generazioni. Mark Wolynn, direttore del Family Constellation Institute di San Francisco, osserva in *It Didn't Start with You* (*Non è iniziato con te*) che, quando una nonna è incinta di una figlia, la cellula uovo che porterà il futuro nipote esiste già nelle ovaie della madre ancora non nata: tre generazioni condividono letteralmente un unico ambiente biologico.
+Il lavoro regressivo conduce frequentemente alla prima infanzia o al trauma biografico, e spesso anche più indietro, nell'eredità energetica e biologica del **lignaggio familiare**. Molto prima che si formino le convinzioni consce, il DNA e l'atmosfera relazionale trasmettono reazioni emotive irrisolte [attraverso le generazioni](/lectures/collective-and-transgenerational-trauma/). Mark Wolynn, direttore del Family Constellation Institute di San Francisco, osserva in *It Didn't Start with You* (*Non è iniziato con te*) che, quando una nonna è incinta di una figlia, la cellula uovo che porterà il futuro nipote esiste già nelle ovaie della madre ancora non nata: tre generazioni condividono letteralmente un unico ambiente biologico.
 
-Lo stress ancestrale incompiuto si attiva spesso attraverso le difficoltà prenatali (shock materno, tossicità, travaglio prolungato e bloccato, attorcigliamento del cordone ombelicale o ipossia alla nascita) e le ferite infantili fino ai quattordici anni. Si iscrive così negli ambiti fondamentali della vita: la sicurezza fisica e l'appartenenza, la coppia e il flusso emotivo, il potere personale nel mondo.
+Lo stress [ancestrale](/lectures/family-constellations/) incompiuto si attiva spesso attraverso le difficoltà prenatali (shock materno, tossicità, travaglio prolungato e bloccato, attorcigliamento del cordone ombelicale o [ipossia alla nascita](/lectures/perinatal-matrices-death-and-rebirth/)) e le ferite infantili fino ai quattordici anni. Si iscrive così negli ambiti fondamentali della vita: la sicurezza fisica e l'appartenenza, la coppia e il flusso emotivo, il potere personale nel mondo.
 
 Qui un sano lavoro regressivo comporta una tutela etica. A volte i clienti chiedono una regressione ancestrale nella speranza di «purificare una stirpe sporca» o di redimere le colpe degli antenati. I clinici mettono in guardia contro questa trappola sottile, perché trattare i propri predecessori come deboli, impuri o inferiori genera un'arroganza silenziosa e un auto-aggravio estenuante.
 
@@ -86,7 +86,7 @@ Una terapia regressiva responsabile segue una struttura chiara e protettiva, inv
 4. **Esplorazione non direttiva:** domande sensoriali aperte (*«Che cosa vedi?»*, *«Che cosa senti pesante o ristretto?»*, *«Chi tiene le distanze qui?»*) lungo i punti di svolta chiave, le scene conclusive e una più ampia riflessione da osservatore, seguite da una liberazione energetica, come l'allentare legami relazionali logoranti mentre si ripristina la calda integrità dei confini.
 5. **Riorientamento e lenta integrazione:** un conteggio deliberato di ritorno (da 1 a 10) ripristina la piena vigilanza fisica, il movimento e il radicamento (grounding) nella stanza.
 
-Contano altrettanto le **controindicazioni e i confini realistici**. La regressione ipnotica profonda non è adatta durante la psicosi acuta, una grave instabilità psichiatrica priva di supervisione medica, in ambienti privi di riservatezza silenziosa e ininterrotta, o quando un cliente si sente spinto contro una profonda resistenza interiore. La memoria si apre in sicurezza solo alla velocità consentita dalla fiducia. E se un partecipante esausto scivola pacificamente in un sonno ristoratore durante l'induzione profonda, il sistema nervoso trae comunque beneficio dall'abbassamento dell'attivazione da stress, e l'esplorazione strutturata potrà essere ripresa con calma quando sarà riposato.
+Contano altrettanto le **controindicazioni e i confini realistici**. La regressione ipnotica profonda non è adatta durante la [psicosi acuta](/lectures/spiritual-emergency/), una grave instabilità psichiatrica priva di supervisione medica, in ambienti privi di riservatezza silenziosa e ininterrotta, o quando un cliente si sente spinto contro una profonda resistenza interiore. La memoria si apre in sicurezza solo alla velocità consentita dalla fiducia. E se un partecipante esausto scivola pacificamente in un sonno ristoratore durante l'induzione profonda, il sistema nervoso trae comunque beneficio dall'abbassamento dell'attivazione da stress, e l'esplorazione strutturata potrà essere ripresa con calma quando sarà riposato.
 
 Gli schemi fisici cambiano molto più lentamente delle intuizioni mentali improvvise. La trasformazione duratura avviene quindi nelle settimane successive: respirare in modo diverso, correggere la postura, onorare i confini e portare le intuizioni nella vita di tutti i giorni.
 
@@ -98,7 +98,7 @@ No. Per pionieri come Morris Netherton e per gli ipnoterapeuti clinici le immagi
 
 ### Perderò il controllo o dimenticherò tutto durante la regressione ipnotica?
 
-No. La regressione terapeutica utilizza stati rilassati alfa e theta simili alla meditazione profonda o al sognare a occhi aperti focalizzato. Si rimane coscientemente presenti, capaci di parlare, regolare, mettere in pausa o uscire da qualsiasi scena in qualsiasi momento.
+No. La regressione terapeutica utilizza stati rilassati alfa e theta simili alla [meditazione profonda](/lectures/meditation-and-heart-based-therapy/) o al sognare a occhi aperti focalizzato. Si rimane coscientemente presenti, capaci di parlare, regolare, mettere in pausa o uscire da qualsiasi scena in qualsiasi momento.
 
 ### Qual è la differenza tra regressione e progressione nel futuro?
 

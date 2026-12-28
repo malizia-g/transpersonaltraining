@@ -3,13 +3,13 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulla lezione di Kati Wortelkamp (modulo 4: 29/10/2024), EastWest Transpersonal Training."
 ---
 
-Nella vita quotidiana le paure ricorrenti e i temi emotivi più intensi sembrano spesso una faccenda strettamente personale, legata a eventi dell'infanzia o allo stress del momento. Eppure in migliaia di sessioni in stati non ordinari e olotropici sono emersi drammi mitologici, cosmici e somatici sorprendentemente coerenti in persone di provenienze del tutto diverse. Gli **archetipi**, formulati per la prima volta nella psicologia del profondo da Carl Gustav Jung come schemi organizzatori universali dell'inconscio collettivo, si presentano qui come forze vive, in cui la psiche umana entra e che attraversa vivendole. Di filosofico e astratto, insomma, resta poco.
+Nella vita quotidiana le paure ricorrenti e i temi emotivi più intensi sembrano spesso una faccenda strettamente personale, legata a eventi dell'infanzia o allo stress del momento. Eppure in migliaia di sessioni in stati non ordinari e olotropici sono emersi drammi mitologici, cosmici e somatici sorprendentemente coerenti in persone di provenienze del tutto diverse. Gli **archetipi**, formulati per la prima volta nella psicologia del profondo da [Carl Gustav Jung](/lectures/analytical-psychology-c-g-jung/) come schemi organizzatori universali dell'inconscio collettivo, si presentano qui come forze vive, in cui la psiche umana entra e che attraversa vivendole. Di filosofico e astratto, insomma, resta poco.
 
 > «Ha visto in migliaia di sessioni con l'LSD o con la respirazione olotropica che compaiono sempre gli stessi schemi. La nostra psiche li mette in scena.»
 >
 > *Kati Wortelkamp*
 
-Si potrebbero ridurre questi incontri ad allucinazioni o a ricordi puramente biografici. La psicologia transpersonale considera invece gli archetipi come un terreno strutturale profondo, che collega la biografia personale, le impronte della nascita e il simbolismo collettivo dell'umanità.
+Si potrebbero ridurre questi incontri ad allucinazioni o a ricordi puramente biografici. La [psicologia transpersonale](/what-is-transpersonal-psychology/) considera invece gli archetipi come un terreno strutturale profondo, che collega la biografia personale, le impronte della nascita e il simbolismo collettivo dell'umanità.
 
 ## 1. I principi che governano la psiche e i sistemi COEX
 
@@ -17,22 +17,22 @@ Nella cartografia della coscienza di Stanislav Grof la consapevolezza ordinaria 
 
 1. **Sistemi COEX («systems of condensed experience»):** temi a forte carica emotiva e sensazioni fisiche che si ripresentano in capitoli diversi della vita di una persona.
 2. **Matrici perinatali di base (MPB I–IV):** modelli emotivi e sensoriali incarnati, radicati nella gestazione e nella nascita biologica.
-3. **Modelli archetipici dell'inconscio collettivo:** motivi mitologici universali ed energie cosmiche che risuonano al di sotto della storia personale.
+3. **Modelli archetipici dell'inconscio collettivo:** [motivi mitologici](/lectures/the-hero-s-journey/) universali ed energie cosmiche che risuonano al di sotto della storia personale.
 
-Un sistema COEX agisce come un filo magnetico che corre dalla superficie della vita cosciente, attraverso la memoria dimenticata, fino alle profondità transpersonali. Prendiamo il tema del soffocamento, o del non ricevere aria. Sul piano biografico una persona può ricordare di aver rischiato, da bambina, di annegare in mare, oppure un gioco brusco in cui un fratello le stringeva la gola. Sotto la memoria cosciente si trova un'impronta perinatale dimenticata, come un cordone ombelicale schiacciato durante le contrazioni, quando a ogni ondata del travaglio l'aria non poteva fluire liberamente.
+Un [sistema COEX](/lectures/stanislav-grof-s-map-of-the-psyche/) agisce come un filo magnetico che corre dalla superficie della vita cosciente, attraverso la memoria dimenticata, fino alle profondità transpersonali. Prendiamo il tema del soffocamento, o del non ricevere aria. Sul piano biografico una persona può ricordare di aver rischiato, da bambina, di annegare in mare, oppure un gioco brusco in cui un fratello le stringeva la gola. Sotto la memoria cosciente si trova un'impronta perinatale dimenticata, come un cordone ombelicale schiacciato durante le contrazioni, quando a ogni ondata del travaglio l'aria non poteva fluire liberamente.
 
 Ancora più in profondità, nell'inconscio transpersonale, la stessa identica firma somatica può affiorare insieme a immagini ancestrali o collettive di strangolamento, assedio o lotta mortale. Ogni strato di un sistema COEX, quindi, condivide lo stesso nucleo emotivo e la stessa firma fisica, e sotto a tutti c'è un motivo archetipico che tiene insieme lo schema.
 
 ## 2. Le matrici perinatali e il loro immaginario archetipico
 
-La nascita, dal punto di vista medico, si conclude quando i polmoni si espandono per la prima volta. Dal punto di vista della psiche le cose sono più lunghe. Il corpo fisico sopravvive al parto, ma la psiche porta spesso con sé terrore, impotenza e stupore non digeriti, finché la vita successiva o gli stati di coscienza espansi non permettono di integrarli. Ogni fase dell'esperienza perinatale accoppia le sensazioni fetali con scene archetipiche tratte dal mito e dal sogno:
+La nascita, dal punto di vista medico, si conclude quando i polmoni si espandono per la prima volta. Dal punto di vista della psiche le cose sono più lunghe. Il corpo fisico sopravvive al parto, ma la psiche porta spesso con sé terrore, impotenza e stupore non digeriti, finché la vita successiva o gli [stati di coscienza espansi](/lectures/holotropic-states-of-consciousness/) non permettono di integrarli. Ogni fase dell'esperienza perinatale accoppia le sensazioni fetali con scene archetipiche tratte dal mito e dal sogno:
 
 - **MPB I (beatitudine intrauterina):** calore, nutrimento e un fluttuare oceanico senza sforzo nel grembo, che rispecchiano le immagini mitiche del paradiso, dell'unità cosmica e di una natura serena.
 - **MPB II (inghiottimento cosmico e assenza di vie d'uscita):** l'inizio delle contrazioni prima che la cervice si apra, che produce claustrofobia, impotenza e una chiusura buia senza fine. Gli artisti che dipingono ripetutamente figure intrappolate e compresse, senza sapere perché, esprimono spesso questa seconda matrice.
 - **MPB III (lotta di morte e rinascita):** il passaggio attraverso il canale del parto sotto una compressione intensa, in cui non si può gridare né fuggire. Richiama scene archetipiche di guerra, lotta titanica, fuoco vulcanico, muta della pelle come un serpente o discesa agli inferi.
 - **MPB IV (separazione ed emersione):** l'uscita dal mondo acquatico del grembo per respirare aria e digerire cibo come mammifero indipendente, accompagnata da simboli di alba improvvisa, liberazione e ingresso in una nuova vita.
 
-Durante le sessioni di respirazione o psichedeliche un singolo impulso energetico si traduce spesso in decine di immagini mutevoli. La psiche, infatti, riveste la tensione somatica grezza di simboli personali e universali, così che il sentimento possa finalmente muoversi fino a compiersi.
+Durante le sessioni di [respirazione](/holotropic-breathwork-weekends/) o [psichedeliche](/lectures/psychedelics-in-therapy/) un singolo impulso energetico si traduce spesso in decine di immagini mutevoli. La psiche, infatti, riveste la tensione somatica grezza di simboli personali e universali, così che il sentimento possa finalmente muoversi fino a compiersi.
 
 ## 3. Macrocosmo e microcosmo: Grof, Tarnas e gli archetipi planetari
 
@@ -42,7 +42,7 @@ Insieme a Richard Tarnas, Stanislav Grof ha condotto confronti empirici tra la q
 >
 > *Kati Wortelkamp*
 
-In questa cornice i pianeti non emettono raggi fisici che costringono gli eventi ad accadere. I loro cicli agiscono come indicatori simbolici, che rispecchiano la qualità attiva nel campo archetipico collettivo in un dato momento, in stretta corrispondenza con le quattro matrici perinatali:
+In questa cornice i pianeti non emettono raggi fisici che costringono gli eventi ad accadere. I loro cicli agiscono come indicatori simbolici, che rispecchiano la qualità attiva nel campo archetipico collettivo in un dato momento, in stretta corrispondenza con le quattro [matrici perinatali](/lectures/perinatal-matrices-death-and-rebirth/):
 
 - **Nettuno** corrisponde all'unità mistica, alla dissoluzione dei confini e a un senso di appartenenza oceanica (in risonanza con la MPB I).
 - **Saturno** rispecchia contrazione, limitazione, peso e pressione ineludibile (in risonanza con la MPB II).
@@ -59,9 +59,9 @@ I clinici notano inoltre che i partecipanti che respirano insieme in una stessa 
 
 ## 4. Incontrare gli archetipi come alleati vivi della guarigione
 
-Gli archetipi si possono analizzare dopo un'esperienza, ma si possono anche incontrare direttamente, attraverso l'attenzione incarnata e l'immaginazione attiva. In modalità transpersonali come la Biotransenergetica, sviluppata da Pier Luigi Lattuada, i praticanti aprono intenzionalmente la consapevolezza per invitare specifiche qualità archetipiche nella postura, nel movimento e nella voce. Chi entra fisicamente in un archetipo, e non si limita a osservare una figura mitica a distanza, rende palpabili nella stanza risorse psicologiche sopite.
+Gli archetipi si possono analizzare dopo un'esperienza, ma si possono anche incontrare direttamente, attraverso l'attenzione incarnata e l'immaginazione attiva. In modalità transpersonali come la [Biotransenergetica](/lectures/biotransenergetics/), sviluppata da Pier Luigi Lattuada, i praticanti aprono intenzionalmente la consapevolezza per invitare specifiche qualità archetipiche nella postura, nel movimento e nella voce. Chi entra fisicamente in un archetipo, e non si limita a osservare una figura mitica a distanza, rende palpabili nella stanza risorse psicologiche sopite.
 
-Altrettanto centrale è il **potenziale di guarigione** custodito nelle figure archetipiche. Le tradizioni indigene parlano di spiriti aiutanti, divinità o dell'intelligenza delle piante sacre, quelle somatiche dell'energia della **Kundalini**, che sale spontaneamente per ripulire e riorganizzare la psiche. Nel lavoro olotropico i facilitatori si affidano al **guaritore interiore**, un'intelligenza organizzatrice innata che emerge quando il controllo ordinario dell'Io si fa da parte, e che guida il respiro, la postura e l'emozione verso l'integrazione di cui c'è bisogno in quel momento.
+Altrettanto centrale è il **potenziale di guarigione** custodito nelle figure archetipiche. Le tradizioni indigene parlano di spiriti aiutanti, divinità o dell'intelligenza delle piante sacre, quelle somatiche dell'energia della **[Kundalini](/lectures/kundalini-awakening/)**, che sale spontaneamente per ripulire e riorganizzare la psiche. Nel lavoro olotropico i facilitatori si affidano al **[guaritore interiore](/lectures/strategy-of-holotropic-breathwork-sessions/)**, un'intelligenza organizzatrice innata che emerge quando il controllo ordinario dell'Io si fa da parte, e che guida il respiro, la postura e l'emozione verso l'integrazione di cui c'è bisogno in quel momento.
 
 ## Domande frequenti
 

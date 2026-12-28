@@ -14,11 +14,11 @@ Un weekend di respirazione olotropica è come un rituale collettivo, un'esperien
 
 La magia di questi weekend è la relazione che nasce tra le persone del gruppo. Weekend dopo weekend diventa un legame che non si spezza. Si finisce per volersi bene, con un senso di amicizia e di fratellanza che spesso non troviamo nemmeno nelle famiglie da cui veniamo. Insomma, ti senti a casa, e trovi un senso di casa anche all'interno del tuo corpo.
 
-*Fabio Malizia, studente della formazione*
+*[Fabio Malizia](/board-members/#fabio-malizia), studente della formazione*
 
 ## Cosa succede in un weekend
 
-Si lavora a coppie. Una persona è sdraiata sul materassino e respira, mentre la musica segue la forma della sessione: un'apertura, una salita, un culmine, poi il cuore della sessione e una lunga chiusura tranquilla. L'altra persona le siede accanto come *sitter*, ovvero veglia su chi respira, porta acqua o un fazzoletto, lo accompagna in bagno e chiama un facilitatore quando serve. Poi ci si scambia, quindi in un weekend doppio ognuno respira una volta e fa da sitter una volta.
+Si lavora a coppie. Una persona è sdraiata sul materassino e respira, mentre la musica segue la forma della sessione: un'apertura, una salita, un culmine, poi il cuore della sessione e una lunga chiusura tranquilla. L'altra persona le siede accanto come *[sitter](/lectures/holding-space/)*, ovvero veglia su chi respira, porta acqua o un fazzoletto, lo accompagna in bagno e chiama un facilitatore quando serve. Poi ci si scambia, quindi in un weekend doppio ognuno respira una volta e fa da sitter una volta.
 
 Una sessione può durare tre ore, a volte quattro o cinque. Dopo, ognuno disegna un mandala e il gruppo si ritrova per condividere: ognuno dice quello che vuole dire e nessuno lo interpreta (sì, nemmeno i facilitatori).
 
@@ -120,7 +120,7 @@ La respirazione olotropica appartiene a questa seconda famiglia, e allora cosa l
 
 Imparare la tecnica non basta. Per accompagnare altre persone attraverso stati intensi servono anni di esperienza personale sul materassino, la comprensione del trauma e della psicopatologia, la capacità di valutare prima i partecipanti, l'etica del lavoro corporeo e una pratica supervisionata.
 
-Nella nostra formazione quadriennale in counseling transpersonale la **respirazione olotropica** (Holotropic Breathing) è una delle pratiche centrali. Gli studenti respirano e fanno da sitter ai weekend per tutto il percorso, studiano la strategia delle sessioni, la musica, il lavoro corporeo e l'integrazione, e assistono facilitatori esperti sotto supervisione. L'ultimo livello porta a un certificato in counseling transpersonale avanzato (psicoterapia, [dove la legge consente l'uso del termine](/legal-notice/)) e facilitazione del breathwork. Chi cerca un corso di respirazione olotropica, quindi, trova qui un percorso completo di quattro anni.
+Nella nostra formazione quadriennale in counseling transpersonale la **respirazione olotropica** (Holotropic Breathing) è una delle pratiche centrali. Gli studenti respirano e fanno da sitter ai weekend per tutto il percorso, studiano la strategia delle sessioni, la musica, il lavoro corporeo e l'integrazione, e assistono facilitatori esperti sotto supervisione. L'ultimo livello porta a un certificato in counseling transpersonale avanzato ([psicoterapia](/lectures/foundations-of-transpersonal-psychotherapy/), [dove la legge consente l'uso del termine](/legal-notice/)) e facilitazione del breathwork. Chi cerca un corso di respirazione olotropica, quindi, trova qui un percorso completo di quattro anni.
 
 → [Presentazione della formazione](/training-overview/) · [Programma](/curriculum/) · [Strategia delle sessioni di respirazione olotropica](/lectures/strategy-of-holotropic-breathwork-sessions/)
 

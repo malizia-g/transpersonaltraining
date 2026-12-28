@@ -9,9 +9,9 @@ Il lavoro con l'**ipnoterapia e il bambino interiore** affronta proprio questa s
 
 ## I sintomi come porte verso le radici precoci
 
-Nella pratica clinica il disturbo presentato funziona come un punto d'accesso, più che come un malfunzionamento isolato. Una contrazione al petto prima di una conversazione difficile, un'ondata di vergogna irrazionale quando si pone un limite, un vuoto mentale improvviso sotto pressione portano tutti la firma emotiva di un periodo precedente della vita.
+Nella pratica clinica il disturbo presentato funziona come un punto d'accesso, più che come un malfunzionamento isolato. Una contrazione al petto prima di una conversazione difficile, un'ondata di [vergogna irrazionale](/lectures/emotions-shame-fear-guilt/) quando si pone un limite, un vuoto mentale improvviso sotto pressione portano tutti la firma emotiva di un periodo precedente della vita.
 
-Per passare dalla storia di superficie alla memoria accessibile in trance si usa il **ponte affettivo** (affect bridge). Si resta con la sensazione fisica esatta, si dà un nome all'emozione che vi sta sotto e poi si chiede rapidamente quando quella sensazione è comparsa per la prima volta.
+Per passare dalla storia di superficie alla memoria accessibile in trance si usa il **[ponte affettivo](https://doi.org/10.1080/00207147108407148)** (affect bridge). Si resta con la sensazione fisica esatta, si dà un nome all'emozione che vi sta sotto e poi si chiede rapidamente quando quella sensazione è comparsa per la prima volta.
 
 > «Qualcuno ti presenta un sintomo. Quando è stata la prima volta nella tua vita in cui è iniziato, e che cosa accadeva nella tua vita in quel periodo? E allora sei lì. È una scorciatoia verso il vero nucleo, verso le vere radici.»
 >
@@ -29,7 +29,7 @@ I nuovi clienti spesso esordiscono con narrazioni lunghe e aggrovigliate, piene 
 >
 > *prof. Jure Biechonski*
 
-Parole come *colpa*, *ingiustizia*, *in trappola* o *indipendente* rivelano il contratto inconscio che organizza le relazioni della persona. Chi ripete di dover restare indipendente a tutti i costi può star proteggendosi dal terrore di dire *«ho bisogno di te»* a qualcuno che ama. Chi lascia cadere la frase *«voglio fare le cose per bene»* a proposito di tre argomenti diversi ha già dato un nome al giudice interiore che governa la sua ansia.
+Parole come *colpa*, *ingiustizia*, *in trappola* o *indipendente* rivelano il contratto inconscio che organizza le relazioni della persona. Chi ripete di dover restare indipendente a tutti i costi può star proteggendosi dal terrore di dire *«ho bisogno di te»* a qualcuno che ama. Chi lascia cadere la frase *«voglio fare le cose per bene»* a proposito di tre argomenti diversi ha già dato un nome al [giudice interiore](/lectures/psychosynthesis/) che governa la sua ansia.
 
 Anche quando qualcuno entra sostenendo di non avere nulla di urgente da sistemare, chiedere *«Che cosa c'è che non va in te?»* serve a poco. Funziona meglio un invito molto più semplice: **«Che cosa vorresti migliorare nella tua vita?»**
 
@@ -40,7 +40,7 @@ Parlare di miglioramento libera dal riflesso medico di andare a caccia di ciò c
 A separare il chiacchiericcio cognitivo dal cambiamento terapeutico è spesso lo stile delle domande. Quelle analitiche, soprattutto *«Perché?»*, portano l'attenzione fuori dal corpo e dentro l'autodifesa. Tre indicazioni aiutano a restare nel sentire:
 
 - **Il «perché» implica un giudizio:** fin dai primi anni di scuola e dai rimproveri in famiglia, *«Perché l'hai fatto?»* di solito significava *«Spiegati e difenditi»*. I clienti alzano visibilmente lo sguardo verso il calcolo razionale ogni volta che si chiede loro perché siano rimasti in silenzio o si siano sentiti feriti.
-- **Il rispecchiamento aperto dei sentimenti mantiene viva la trance:** *«Come ti senti?»* invita facilmente a risposte piatte come *«bene»*, *«a posto»* o *«niente»*. Un rispecchiamento sintonizzato (*«Quando sento queste parole, provo tristezza o senso di colpa; com'è dentro di te in questo momento?»*) tiene invece aperta la porta verso il sentire incarnato.
+- **Il rispecchiamento aperto dei sentimenti mantiene viva la [trance](/lectures/regression-therapy/):** *«Come ti senti?»* invita facilmente a risposte piatte come *«bene»*, *«a posto»* o *«niente»*. Un rispecchiamento sintonizzato (*«Quando sento queste parole, provo tristezza o senso di colpa; com'è dentro di te in questo momento?»*) tiene invece aperta la porta verso il sentire incarnato.
 - **La pausa terapeutica fa metà del lavoro:** chi è alle prime armi, per nervosismo, riempie i silenzi con interpretazioni o consigli rassicuranti. Un silenzio calmo permette al dolore del lutto, alla tensione della mascella o alla rabbia sepolta di emergere in modo pulito, senza interruzioni.
 
 Anche le singole parole creano aspettative, ancora prima che la seduta inizi. Per una persona stanca *«Su che cosa vorresti lavorare?»* suona come un'altra incombenza da aggiungere alla settimana. Se il registro si sposta verso la curiosità, l'esplorazione o una leggera giocosità, le resistenze si attenuano subito.
@@ -54,7 +54,7 @@ Il cliente si visualizza a quell'età, e un delicato ancoraggio sensoriale (gior
 1. **Vedere con occhi adulti:** il cliente adulto guarda il bambino che ha tratto conclusioni spaventate sull'amore, sulla sicurezza o sul proprio valore, e riconosce che un bambino di cinque anni non è mai stato responsabile della collera, del silenzio o dell'imprevedibilità emotiva di un adulto.
 2. **Offrire ciò che è mancato:** nessuno dall'esterno sa che cosa quel bambino abbia davvero sopportato o avesse bisogno di sentirsi dire. È quindi il sé adulto a parlare direttamente a quello più giovane, ad abbracciarlo, a chiedere scusa a nome del mondo degli adulti quando serve, o a rassicurarlo che ora è al sicuro e non è più solo.
 
-Anche qui il professionista deve resistere all'impulso di fare il salvatore. L'empatia diventa controproducente nel momento in cui il clinico presume di dover risolvere un problema al posto del cliente.
+Anche qui il professionista deve resistere all'impulso di fare il salvatore. L'[empatia](/lectures/counseling-skills/) diventa controproducente nel momento in cui il clinico presume di dover risolvere un problema al posto del cliente.
 
 > «Noi terapeuti siamo salvatori di professione. Abbiamo bisogno di salvare il mondo. Così a volte ci buttiamo in qualcosa, cercando di aggiustare la relazione di qualcuno senza nemmeno renderci conto che l'altra persona non vuole aggiustare la relazione. Vuole una via d'uscita.»
 >
@@ -69,7 +69,7 @@ La regressione all'infanzia può portare un sollievo profondo, ma tuffarsi subit
 Un approccio equilibrato si muove quindi tra tre orizzonti temporali, a seconda di ciò che il sistema nervoso è in grado di integrare:
 
 - **Partire dal presente:** quando domattina incombe un confronto al lavoro o a casa, radicare la seduta nelle scelte del mondo reale rispetta ciò che la persona ha portato con sé entrando dalla porta.
-- **Lavorare sul passato:** una volta stabilite fiducia e sicurezza somatica, collegare i fattori scatenanti attuali al loro più antico ricordo relazionale sgancia il riflesso automatico di compiacere, congelarsi o salvare.
+- **Lavorare sul passato:** una volta stabilite fiducia e [sicurezza somatica](/lectures/resource-based-systemic-therapy/), collegare i fattori scatenanti attuali al loro più antico ricordo relazionale sgancia il riflesso automatico di compiacere, congelarsi o salvare.
 - **Proiettarsi nel futuro:** chiedere a un cliente bloccato di immaginare la propria vita tra dieci anni chiarisce desideri, scopo e fiducia in sé che nessuno scavo all'indietro può fabbricare. Si possono anche provare ad alta voce, nella sicurezza della seduta, le conversazioni difficili in arrivo. Uno strumento assertivo utile è la **tecnica del disco rotto**, che consiste nel ripetere con calma una decisione finale concisa senza lasciarsi trascinare in sensi di colpa o discussioni. Così la comprensione del bambino interiore diventa un confine adulto concreto.
 
 La stessa attenzione vale per il **lavoro con le polarità**, perché crescere raramente significa scambiare un estremo con l'altro. Chi va fiero di prestazioni impeccabili o di una rigida autosufficienza spesso ritrova leggerezza quando viene invitato a tenere insieme entrambi i lati, e a diventare *perfettamente imperfetto e imperfettamente perfetto*, o abbastanza forte da ammettere un normale bisogno umano.
@@ -108,4 +108,4 @@ No. I clinici esperti si adattano allo stato attuale del cliente e alla sua forz
 
 ### Qual è l'errore più grande che i terapeuti commettono lavorando con materiale emotivo vulnerabile?
 
-Una trappola comune è scivolare nella «modalità salvatore», ovvero affrettarsi a lenire il disagio, aggiustare le relazioni o offrire soluzioni rapide senza dare al cliente spazio e permesso di sentire. Il vero sostegno ha fiducia nella capacità adulta del cliente di confortare, proteggere e dare voce al proprio sé più giovane, con i suoi tempi.
+Una trappola comune è scivolare nella «[modalità salvatore](/lectures/psychopathology-transpersonal-view/)», ovvero affrettarsi a lenire il disagio, aggiustare le relazioni o offrire soluzioni rapide senza dare al cliente spazio e permesso di sentire. Il vero sostegno ha fiducia nella capacità adulta del cliente di confortare, proteggere e dare voce al proprio sé più giovane, con i suoi tempi.

@@ -3,9 +3,9 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulle lezioni di Lyudmila Skartsesku (modulo 11: 6 ottobre, 13 ottobre e 1° dicembre 2026), EastWest Transpersonal Training."
 ---
 
-Passare dalla teoria alla facilitazione dal vivo cambia il modo in cui si guarda ogni concetto. Tenere lo spazio (holding space) per gli stati espansi, sulla carta, sembra semplice: fidarsi del respiro, restare presenti ed evitare di interferire. In una sala di respirazione olotropica (Holotropic Breathwork®), o in una sessione di regressione transpersonale, ci si trova invece presto davanti a zone grigie che nessun manuale risolve in anticipo. Una persona avverte una costrizione invisibile intorno alla gola, un'altra inizia a spogliarsi a metà sessione, un cliente in terapia insiste per andarsene confuso, senza sentirsi risolto.
+Passare dalla teoria alla facilitazione dal vivo cambia il modo in cui si guarda ogni concetto. [Tenere lo spazio](/lectures/holding-space/) (holding space) per gli [stati espansi](/lectures/holotropic-states-of-consciousness/), sulla carta, sembra semplice: fidarsi del respiro, restare presenti ed evitare di interferire. In una sala di [respirazione olotropica](/holotropic-breathwork-weekends/) (Holotropic Breathwork®), o in una [sessione di regressione](/lectures/regression-therapy/) transpersonale, ci si trova invece presto davanti a zone grigie che nessun manuale risolve in anticipo. Una persona avverte una costrizione invisibile intorno alla gola, un'altra inizia a spogliarsi a metà sessione, un cliente in terapia insiste per andarsene confuso, senza sentirsi risolto.
 
-La supervisione clinica prepara a queste soglie. Unisce un metodo strutturato a una misura etica incarnata, e passa per i protocolli di lavoro corporeo (bodywork), i dilemmi sui confini, le trappole del controtransfert, la diagnostica emotiva e le verifiche dello stato. Una sola regola tiene insieme tutto: il professionista sostiene il guaritore interiore del cliente, senza agire come salvatore né come aggressore.
+La supervisione clinica prepara a queste soglie. Unisce un metodo strutturato a una misura etica incarnata, e passa per i protocolli di lavoro corporeo (bodywork), i dilemmi sui confini, le trappole del [controtransfert](/lectures/love-in-the-context-of-psychotherapy/), la diagnostica emotiva e le verifiche dello stato. Una sola regola tiene insieme tutto: il professionista sostiene il [guaritore interiore](/lectures/strategy-of-holotropic-breathwork-sessions/) del cliente, senza agire come salvatore né come aggressore.
 
 ## Etica del lavoro corporeo nella respirazione olotropica: seguire il guaritore interiore
 
@@ -13,9 +13,9 @@ Quando affiora un'intensa tensione somatica, chi accompagna senza formazione spe
 
 ### Trauma introiettato e lavoro con la gola
 
-Durante il breathwork profondo i partecipanti incontrano spesso la morte psico-spirituale (morte dell'ego) e la costrizione perinatale legata alla seconda matrice di Stanislav Grof, in cui l'organismo si sente intrappolato o impotente. La morte psico-spirituale è raramente un evento unico e può ripresentarsi in più sessioni, man mano che gli strati più profondi si allentano.
+Durante il breathwork profondo i partecipanti incontrano spesso la morte psico-spirituale (morte dell'ego) e la [costrizione perinatale](/lectures/perinatal-matrices-death-and-rebirth/) legata alla seconda matrice di [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/), in cui l'organismo si sente intrappolato o impotente. La morte psico-spirituale è raramente un evento unico e può ripresentarsi in più sessioni, man mano che gli strati più profondi si allentano.
 
-Sul piano somatico si manifesta spesso come chiusura o soffocamento alla gola e al petto. Quando un trauma precoce avviene all'esterno, infatti, l'inconscio lo assorbe e inizia a riprodurre l'evento all'interno, una dinamica chiamata **trauma introiettato**. In quel momento il partecipante vive due livelli temporali insieme, e interpreta sia la vittima sia l'aggressore contro il proprio corpo.
+Sul piano somatico si manifesta spesso come chiusura o soffocamento alla gola e al petto. Quando un [trauma precoce](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) avviene all'esterno, infatti, l'inconscio lo assorbe e inizia a riprodurre l'evento all'interno, una dinamica chiamata **trauma introiettato**. In quel momento il partecipante vive due livelli temporali insieme, e interpreta [sia la vittima sia l'aggressore](/lectures/psychopathology-transpersonal-view/) contro il proprio corpo.
 
 Raramente chi respira si accorge di essere lui stesso a creare la costrizione. I facilitatori possono quindi proporre un intervento delimitato con un asciugamano, seguendo tutele rigorose:
 
@@ -71,7 +71,7 @@ Quando i facilitatori agiscono questioni irrisolte, le sessioni possono creare u
 
 ## Ritmo della sessione, mappatura delle emozioni e terapia strutturata
 
-Oltre al breathwork di gruppo, i professionisti guidano spesso sedute individuali di counseling, ipnoterapia e lavoro con le parti, in cui gli stati spontanei vanno collegati a un ritmo clinico strutturato.
+Oltre al breathwork di gruppo, i professionisti guidano spesso [sedute individuali di counseling](/lectures/counseling-skills/), [ipnoterapia](/lectures/hypnotherapy-and-the-inner-child/) e [lavoro con le parti](/lectures/psychosynthesis/), in cui gli stati spontanei vanno collegati a un ritmo clinico strutturato.
 
 ### L'arco di gestione della sessione in sette fasi
 

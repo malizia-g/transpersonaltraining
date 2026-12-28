@@ -3,13 +3,13 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulle lezioni di Kati Wortelkamp e Lyudmila Skartsesku (modulo 1: 06/02/2024), EastWest Transpersonal Training."
 ---
 
-I miti sopravvivono per migliaia di anni perché descrivono ciò che accade dentro gli esseri umani quando la vita ordinaria si spezza e si apre. Joseph Campbell, quando pubblicò *The Hero with a Thousand Faces* (*L'eroe dai mille volti*) nel 1949, chiamò questa struttura ricorrente monomito: un cerchio universale in tre parti, composto da **partenza**, **iniziazione** negli inferi dell'inconscio e **ritorno** nella comunità. Queste storie non sono vecchia teoria posata su uno scaffale, sono storie vive, e noi le viviamo.
+I miti sopravvivono per migliaia di anni perché descrivono ciò che accade dentro gli esseri umani quando la vita ordinaria si spezza e si apre. [Joseph Campbell](https://www.jcf.org/), quando pubblicò *The Hero with a Thousand Faces* (*L'eroe dai mille volti*) nel 1949, chiamò questa struttura ricorrente monomito: un cerchio universale in tre parti, composto da **partenza**, **iniziazione** negli inferi dell'inconscio e **ritorno** nella comunità. Queste storie non sono vecchia teoria posata su uno scaffale, sono storie vive, e noi le viviamo.
 
 > «Leggi i miti non come qualcosa che accade là fuori, ma come qualcosa che sta per accadere a te e che ti sta già accadendo.»
 >
 > *Joseph Campbell*
 
-Nella psicologia transpersonale e nella respirazione olotropica (Holotropic Breathwork®) il monomito fa da mappa interiore. Lo psichiatra Stanislav Grof lo definì una «sequenza archetipica complessa», perché gli stati di coscienza non ordinari conducono ripetutamente le persone attraverso le sue porte. Raramente si attraversano tutte e 17 le tappe in un ordine pulito, e una grande crisi di vita può inaugurare un nuovo ciclo più profondo a qualsiasi età.
+Nella [psicologia transpersonale](/what-is-transpersonal-psychology/) e nella respirazione olotropica (Holotropic Breathwork®) il monomito fa da mappa interiore. Lo psichiatra [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) lo definì una «sequenza archetipica complessa», perché gli stati di coscienza non ordinari conducono ripetutamente le persone attraverso le sue porte. Raramente si attraversano tutte e 17 le tappe in un ordine pulito, e una grande crisi di vita può inaugurare un nuovo ciclo più profondo a qualsiasi età.
 
 ## La partenza: ascoltare e rifiutare la chiamata
 
@@ -21,7 +21,7 @@ Anche quando la chiamata è inconfondibile, il primo istinto è spesso quello di
 
 ### Aiutanti e guardiani della soglia
 
-Quando una persona si impegna ad avanzare, compare un sostegno inaspettato. Nelle fiabe l'aiutante magico è spesso un mendicante o una vecchia donna che l'eroe ha trattato con gentilezza. Nella vita contemporanea quella guida è spesso un terapeuta o un mentore transpersonale.
+Quando una persona si impegna ad avanzare, compare un sostegno inaspettato. Nelle fiabe l'aiutante magico è spesso un mendicante o una vecchia donna che l'eroe ha trattato con gentilezza. Nella vita contemporanea quella guida è spesso un [terapeuta o un mentore transpersonale](/lectures/foundations-of-transpersonal-psychotherapy/).
 
 Nessun viaggiatore entra però direttamente nell'inconscio. Sulla soglia stazionano dei guardiani, che sono i confini del proprio orizzonte e delle proprie abitudini attuali. Per attraversare quella porta serve l'atteggiamento racchiuso nel consiglio di Campbell: «Di' di sì all'avventura di essere vivo.»
 
@@ -39,13 +39,13 @@ Dopo l'entusiasmo iniziale della partenza, la strada delle prove si fa oscura. C
 
 Questo schema emerge con grande nitidezza nella respirazione olotropica. Le sessioni intense smuovono un lutto sepolto, un terrore fisico o vecchi ricordi tanto potenti da far esitare qualcuno prima di tornare sul materassino. Qui vale il principio di Campbell: «Fai le cose che fanno paura. Va bene avere paura. Non dovrebbe impedirti di andare oltre.» Ogni sessione colloca il respirante dentro un viaggio dell'eroe compresso. Raramente i principianti si sentono subito a loro agio, e spesso servono 12 o 20 sessioni prima che la paura allenti la presa sulla mente e sull'Io quanto basta perché emerga un piacere autentico.
 
-Su questa strada delle prove il passato personale perde la sua morsa soffocante. Le vecchie storie infantili in cui si era vittime passive si dissolvono, e lasciano spazio all'assunzione di responsabilità per la propria vita adulta.
+Su questa strada delle prove il passato personale perde la sua morsa soffocante. Le vecchie storie infantili in cui si era [vittime passive](/lectures/psychopathology-transpersonal-view/) si dissolvono, e lasciano spazio all'assunzione di responsabilità per la propria vita adulta.
 
 ### L'incontro con il femminile, la tentazione e il padre
 
 I miti tradizionali tracciano quattro incontri fondamentali all'interno della fase iniziatica:
 
-- **L'incontro con la Dea e il matrimonio mistico.** Antiche figure paleolitiche come la Venere di Hohle Fels, risalente a 35.000 anni fa, rimandano a un senso più arcaico del potere femminile, radicato nella presenza e nell'essere, in contrasto con il continuo fare maschile. Psicologicamente l'uomo incontra la propria *anima* e la donna il proprio *animus*, e riconoscono maschile e femminile come due metà di un unico intero. Questo «matrimonio mistico» non ha nulla a che vedere con la sessualità ordinaria: guarisce una scissione interiore.
+- **L'incontro con la Dea e il matrimonio mistico.** Antiche figure paleolitiche come la Venere di Hohle Fels, risalente a 35.000 anni fa, rimandano a un senso più arcaico del potere femminile, radicato nella presenza e nell'essere, in contrasto con il continuo fare maschile. Psicologicamente l'uomo incontra la propria *[anima](/lectures/analytical-psychology-c-g-jung/)* e la donna il proprio *animus*, e riconoscono maschile e femminile come due metà di un unico intero. Questo «matrimonio mistico» non ha nulla a che vedere con la sessualità ordinaria: guarisce una scissione interiore.
 - **La tentazione.** Figure come Circe sulla sua isola nell'*Odissea*, oppure le tentazioni poste davanti al Buddha e a Gesù, mettono alla prova l'integrità del viaggiatore. La comodità, il piacere a breve termine o l'attaccamento a una singola persona o a un ruolo possono bloccare la ricerca. Alla fine la carne e le comuni ricompense mondane risultano troppo anguste, e spingono la ricerca verso qualcosa di più profondo del piacere quotidiano.
 - **La riconciliazione con il padre (o con la madre).** Nei primi anni di vita il bambino vede spesso il padre come un rivale che interrompe l'unione totale con la madre, un'immagine echeggiata cupamente nel dipinto di Goya *Saturno che divora i suoi figli*. Nell'iniziazione tradizionale gli uomini più anziani conducevano i ragazzi, e le donne più anziane le ragazze, nel mondo più vasto, e recidevano il legame infantile con la madre affinché il giovane potesse reggersi come adulto. Le moderne culture materialiste hanno in gran parte perduto questi riti di passaggio, e molti adulti restano alle prese con un risentimento infantile irrisolto.
 - **L'apoteosi e il dono ultimo.** Superata la paura della morte e la scissione tra bene e male, l'eroe scopre che ciò che cercava fuori vive già dentro. Quel riconoscimento consegna il «dono», un elisir o una lucidità faticosamente conquistata, destinata a essere riportata a casa.

@@ -80,8 +80,10 @@ To add a page:
 Lecture articles live in a folder of their own per language (`src/it/lezioni/`, `src/de/vorlesungen/`…).
 Their text has no `foldLevel` and `foldFrom`, so it is shown whole; `credit` is the line with the
 teachers' names. In the text, link to the English address of a page: the build uses the translation when there is one.
-`order` is the number of the article on Drive, and `related` lists the numbers of
-the articles linked at the end (without it, all the articles in that language are linked).
+`order` is the number of the article on Drive.
+
+The links at the end of an article ("Related reading") are set once for every language, by the URL
+of the English page, in `src/_data/relatedReading.js`.
 
 An article has the same hero picture in every language: it is set once, by the URL of the English
 page, in `src/_data/articleImages.js` (add the alt text in the new language there). It replaces

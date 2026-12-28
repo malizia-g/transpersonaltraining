@@ -137,7 +137,7 @@ Como cualquier modalidad terapéutica, la psicoterapia transpersonal no es adecu
 
 **Crisis existenciales y de sentido.** Quienes se debaten con preguntas sobre el propósito, la muerte, la identidad o la búsqueda espiritual suelen encontrar en el trabajo transpersonal algo que no les dan las terapias centradas en los síntomas. Aquí esas preguntas tienen su lugar.
 
-**Emergencias espirituales y despertar.** Las experiencias místicas, los despertares de kundalini o las crisis psicoespirituales pueden asustar si se malinterpretan. Un terapeuta con formación en psicoterapia espiritual puede distinguir entre una emergencia espiritual y un episodio psicótico. De esa distinción dependen decisiones clínicas serias, y la formación tradicional a menudo no la aborda.
+**Emergencias espirituales y despertar.** Las experiencias místicas, los [despertares de kundalini](/lectures/kundalini-awakening/) o las crisis psicoespirituales pueden asustar si se malinterpretan. Un terapeuta con formación en psicoterapia espiritual puede distinguir entre una emergencia espiritual y un episodio psicótico. De esa distinción dependen decisiones clínicas serias, y la formación tradicional a menudo no la aborda.
 
 **Duelo, pérdida y transiciones vitales.** El trabajo transpersonal tiene en cuenta la dimensión espiritual del duelo y del cambio. Recurre al ritual y a la práctica contemplativa, y acepta que no todo tenga respuesta. Por eso resulta especialmente adecuado para personas que atraviesan un duelo, un divorcio, la jubilación u otro gran cambio.
 
@@ -157,7 +157,7 @@ Como cualquier modalidad terapéutica, la psicoterapia transpersonal no es adecu
 
 **Bypass espiritual.** Es una contraindicación que a menudo se subestima. Consiste en usar las prácticas espirituales para no afrontar emociones dolorosas, heridas en las relaciones o dificultades personales. Un profesional bien formado reconoce esta tendencia y devuelve con suavidad la atención a los temas personales que la necesitan.
 
-**Formación insuficiente del profesional.** Los métodos transpersonales pueden desencadenar procesos psicológicos muy intensos. Solo deberían ofrecerlos personas que de verdad saben lo que hacen. Por eso importa elegir una formación acreditada en psicología transpersonal: aporta competencia, una base ética y la capacidad de acompañar con seguridad lo que surja, por difícil que sea.
+**Formación insuficiente del profesional.** Los métodos transpersonales pueden desencadenar procesos psicológicos muy intensos. Solo deberían ofrecerlos personas que de verdad saben lo que hacen. Por eso importa elegir una formación acreditada en psicología transpersonal: aporta competencia, una base ética y la capacidad de [acompañar con seguridad lo que surja](/lectures/holding-space/), por difícil que sea.
 
 → [Emergencia espiritual, crisis espiritual y bypass espiritual](/lectures/spiritual-emergency/) · [La psicopatología desde un punto de vista transpersonal](/lectures/psychopathology-transpersonal-view/)
 

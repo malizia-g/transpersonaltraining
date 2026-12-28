@@ -38,7 +38,7 @@ Se si resta con quegli impulsi bloccati si arriva spesso alla **fase di polarizz
 
 Che cosa ci sia nel punto più profondo di questo stallo, Perls lo scoprì in tarda età, a settantatré anni, poco prima di morire, mentre riceveva dolorose sedute di lavoro strutturale sulla fascia (**Rolfing**) da Ida Rolf. Durante una sessione si irrigidì, smise temporaneamente di respirare e temette di morire, in due minuti terrificanti di paralisi completa. Quando ne uscì scrisse che «la signora Gomito» aveva sbloccato il suo cuore contratto e imploso, e che da «condannato alla vita» si sentiva ora benedetto dalla vitalità.
 
-Perls chiamò **impasse** quella strozzatura, il vicolo cieco esistenziale in cui le vecchie strategie di adattamento crollano e ci sentiamo sordi, muti e intrappolati in un vortice stretto. Spesso sopportiamo anni di silenziosa miseria pur di evitare quei due minuti insopportabili. Eppure attraversare quella stretta cruna dell'ago somiglia al passaggio stesso della nascita, e porta sull'altra sponda una liberazione duratura.
+Perls chiamò **impasse** quella strozzatura, il vicolo cieco esistenziale in cui le vecchie strategie di adattamento crollano e ci sentiamo sordi, muti e intrappolati in un vortice stretto. Spesso sopportiamo anni di silenziosa miseria pur di evitare quei due minuti insopportabili. Eppure attraversare quella stretta cruna dell'ago somiglia al [passaggio stesso della nascita](/lectures/perinatal-matrices-death-and-rebirth/), e porta sull'altra sponda una liberazione duratura.
 
 ### Perché la tristezza è viva e la depressione è intorpidita
 
@@ -50,7 +50,7 @@ Distinguere con chiarezza le emozioni impedisce evitamenti sottili. La vera **tr
 
 ### La teoria paradossale del cambiamento
 
-La maggior parte dei clienti entra in terapia decisa ad amputare le parti che non ama: ansia, bisogno affettivo, gelosia o insicurezza. Costringere una parte di sé a svanire, però, è odio verso sé stessi travestito. Chi resta rinchiuso in una cantina buia per trent'anni non ne esce mansueto e sorridente, e lo stesso vale per le parti interiori bandite, che reagiscono con ancora più forza.
+La maggior parte dei clienti entra in terapia decisa ad amputare le parti che non ama: ansia, bisogno affettivo, gelosia o insicurezza. Costringere una parte di sé a svanire, però, è odio verso sé stessi travestito. Chi resta rinchiuso in una cantina buia per trent'anni non ne esce mansueto e sorridente, e lo stesso vale per le [parti interiori](/lectures/psychosynthesis/) bandite, che reagiscono con ancora più forza.
 
 La teoria paradossale del cambiamento di Arnold Beisser si riassume in tedesco con *«Was ist, darf sein, und was sein darf, kann sich verändern»* (ciò che è può essere, e ciò che può essere può cambiare). Le trasformazioni che durano avvengono quando gli aspetti prima disprezzati vengono incontrati con calore, verità e dialogo onesto.
 
@@ -65,7 +65,7 @@ La **tecnica della sedia vuota** traduce questi principi in un dialogo spaziale 
 Il lavoro con le sedie copre bene due grandi territori:
 
 - **Relazioni esterne:** un genitore vivo o defunto, un partner, un ex coniuge, un amico o un datore di lavoro con cui la comunicazione è rimasta ingarbugliata o non detta.
-- **Parti interne e sintomi somatici:** un bambino interiore, un protettore terrorizzato, un critico severo, un atteggiamento come il disprezzo cronico, o persino un sintomo fisico o un organo. Qui si attinge al lavoro di costellazione delle parti del corpo, in cui un diaframma contratto o un dolore persistente, appena viene loro offerta una sedia, agiscono spesso con un'urgenza sorprendente e senza parole.
+- **Parti interne e sintomi somatici:** un [bambino interiore](/lectures/hypnotherapy-and-the-inner-child/), un protettore terrorizzato, un critico severo, un atteggiamento come il disprezzo cronico, o persino un sintomo fisico o un organo. Qui si attinge al [lavoro di costellazione](/lectures/family-constellations/) delle parti del corpo, in cui un diaframma contratto o un dolore persistente, appena viene loro offerta una sedia, agiscono spesso con un'urgenza sorprendente e senza parole.
 
 Una regola tiene pulite le sessioni: **tenete sempre l'«Io» seduto su una sedia che parla direttamente a una sola persona o a una sola parte sull'altra sedia.** Se si fanno dibattere tra loro due parti interiori isolate, il Sé radicato esce dalla stanza e ci si ingarbuglia in uno stallo senza fine. Allo stesso modo, mescolare due temi o due persone scollegate sulla stessa sedia intorbida la corrente emotiva.
 
@@ -101,7 +101,7 @@ Con il **disprezzo** i terapeuti sono molto più vigili. A differenza di tristez
 
 ## Perché le svolte svaniscono e come il cambiamento dura
 
-Chi lavora in profondità con metodi esperienziali si scontra prima o poi con un enigma che invita all'umiltà. Un cliente può vivere una svolta emotiva vulcanica sulla sedia o sul materassino di breathwork, irradiare libertà subito dopo, e tornare tre mesi più tardi con addosso esattamente la stessa armatura rigida.
+Chi lavora in profondità con metodi esperienziali si scontra prima o poi con un enigma che invita all'umiltà. Un cliente può vivere una svolta emotiva vulcanica sulla sedia o sul materassino di [breathwork](/holotropic-breathwork-weekends/), irradiare libertà subito dopo, e tornare tre mesi più tardi con addosso esattamente la stessa armatura rigida.
 
 L'intuizione da sola non riscrive una vita, servono anche il libero arbitrio e un sostegno stabile nel mondo reale. Chi torna dritto in una relazione rigida e priva d'amore, o in un ruolo familiare timoroso, è tentato di disfare in silenzio i propri progressi pur di non rischiare nulla di familiare. All'opposto, chi cerca di chiudere un'esperienza viva in un foglio di calcolo in dieci passi riduce il cambiamento a un miglioramento meccanico di sé.
 
@@ -111,7 +111,7 @@ Per l'integrazione vale un consiglio che si dà spesso anche nella respirazione 
 
 ### Qual è la differenza tra lavorare con una persona reale e con una parte interiore nel lavoro con le sedie della Gestalt?
 
-Con una parte interiore (come un bambino impaurito, il critico o un sintomo corporeo), i cambi di sedia regolari aiutano entrambi gli aspetti ad ascoltarsi e a integrarsi sotto l'«Io» radicato. Con una persona esterna reale (come un genitore o un partner), i terapeuti di solito lasciano che il cliente esprima prima fino in fondo rabbia, dolore o confini trattenuti, e solo dopo cambiano sedia, perché l'empatia non diventi una silenziosa autocensura prematura.
+Con una parte interiore (come un bambino impaurito, il critico o un sintomo corporeo), i cambi di sedia regolari aiutano entrambi gli aspetti ad ascoltarsi e a integrarsi sotto l'«Io» radicato. Con una persona esterna reale (come un genitore o un partner), i terapeuti di solito lasciano che il cliente esprima prima fino in fondo rabbia, dolore o confini trattenuti, e solo dopo cambiano sedia, perché l'[empatia](/lectures/counseling-skills/) non diventi una silenziosa autocensura prematura.
 
 ### Perché i terapeuti della Gestalt evitano di parlare della storia infantile per settimane prima di iniziare?
 

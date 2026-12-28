@@ -135,6 +135,12 @@ pageReviewers:
 				{%- endif %}{% endfor %}
 			</div>
 
+			<div class="detail-prose">
+				{% set relatedLinks = page.url | relatedReading('en', collections.translatedPages, lectureEvents) %}
+				{% set relatedHeading = 'Related reading' %}
+				{% include "related-reading.njk" %}
+			</div>
+
 			<div class="mt-12 flex flex-col sm:flex-row gap-4">
 				<a href="{{ '/training-overview/' | url }}" class="bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-heading)] px-6 py-3 font-medium tracking-wide transition-all text-center shadow-lg hover:shadow-xl">
 					Explore the Training Overview

@@ -55,6 +55,7 @@ module.exports = function(eleventyConfig) {
   // names its English page with `translationOf` in its front matter, and the
   // hreflang tags of both are derived from that.
   const i18n = require('./src/_data/i18n');
+  const relatedReading = require('./src/_data/relatedReading');
   const translatedArticle = require('./lib/translated-article');
   let translations = {};
   eleventyConfig.addCollection('translations', function(collectionApi) {
@@ -71,18 +72,15 @@ module.exports = function(eleventyConfig) {
     }
     return translations;
   });
-  // The pages of src/<lang>/, in the order their front matter gives.
-  eleventyConfig.addCollection('translatedPages', (api) => api.getAll().filter((p) => p.data.article && p.data.lang && p.data.lang !== 'en')
-    .sort((a, b) => (a.data.order || 0) - (b.data.order || 0) || a.url.localeCompare(b.url)));
-  // Links to other pages in the same language. A page with `related` (their
-  // `order` numbers) shows those and the two main pages; any other page, or one
-  // whose related articles are not all published, shows every page.
-  eleventyConfig.addFilter('relatedPages', (pages, url, lang, related) => {
-    const others = pages.filter((p) => p.data.lang === lang && p.url !== url);
-    const picked = others.filter((p) => !p.data.order || (related || []).includes(p.data.order));
-    const complete = related && picked.filter((p) => p.data.order).length === related.length;
-    return (complete ? picked : others).map((p) => ({ url: p.url, name: p.data.crumbName }));
-  });
+  // "Related reading" of the article with this English URL (src/_data/relatedReading.js):
+  // [{ url, name, lang }], the translation of each when there is one.
+  eleventyConfig.addCollection('translatedPages', (api) => api.getAll().filter((p) => p.data.article && p.data.translationOf));
+  eleventyConfig.addFilter('relatedReading', (url, lang, pages, lectures) => (relatedReading[url] || []).map((target) => {
+    const own = (pages || []).find((p) => p.data.translationOf === target && p.data.lang === lang);
+    if (own) return { url: own.url, name: own.data.heading, lang };
+    const slug = target.split('/')[2];
+    return { url: target, name: lectureArticles.articleLinks([slug], lectures, 'src/_data/relatedReading.js')[0].title, lang: 'en' };
+  }));
   // 'it' → 'Italiano': a language named in itself, for the links to a translation.
   eleventyConfig.addFilter('languageName', (lang) => {
     const name = new Intl.DisplayNames([lang], { type: 'language' }).of(lang);
@@ -126,6 +124,14 @@ module.exports = function(eleventyConfig) {
     linkify: true,
     typographer: true
   }));
+  // Links to other sites open in a new tab.
+  md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
+    if (/^https?:\/\/(?!(www\.)?transpersonal-training\.com)/.test(tokens[idx].attrGet('href') || '')) {
+      tokens[idx].attrSet('target', '_blank');
+      tokens[idx].attrSet('rel', 'noopener');
+    }
+    return self.renderToken(tokens, idx, options);
+  };
 
   // Filter to read and render biography Markdown files
   eleventyConfig.addFilter('getBio', function(teacherId) {

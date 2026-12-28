@@ -17,12 +17,12 @@ Dal punto di vista fisiologico il sistema nervoso umano funziona come una rete e
 
 Quando però l'intensità supera ciò che il sistema può sopportare, e accanto non c'è nessuna persona regolata, scatta un interruttore di sicurezza. Il salvavita di casa stacca la corrente per impedire ai fili di bruciare, e allo stesso modo il cervello intorpidisce le sensazioni e disconnette la coscienza dal sovraccarico. Il cervello rettiliano, più antico, assume il comando e blocca l'organismo in tre risposte arcaiche di sopravvivenza: **lotta**, **fuga** o **congelamento (freeze)**.
 
-Con l'aiuto della **teoria polivagale** di Stephen Porges i clinici collocano questi stati attorno a una zona centrale equilibrata, in cui la persona rimane curiosa, incarnata e capace di scegliere:
+Con l'aiuto della **[teoria polivagale](https://doi.org/10.3389/fnint.2022.871227)** di Stephen Porges i clinici collocano questi stati attorno a una zona centrale equilibrata, in cui la persona rimane curiosa, incarnata e capace di scegliere:
 
 - **Iperattivazione simpatica (bloccata su «acceso»):** al di sopra della finestra di equilibrio il sistema nervoso resta in allerta per la minaccia, con ansia cronica, irrequietezza, iperproduttività o insonnia. Fare cinquanta cose in un'ora serve spesso a sfuggire al dolore congelato che sta sotto la superficie.
 - **Collasso parasimpatico dorsale (bloccato su «spento»):** al di sotto della finestra, quando lottare o fuggire non funziona, l'organismo collassa in modalità di conservazione, con intorpidimento, appiattimento, nebbia mentale, rallentamento digestivo o depressione immobilizzante.
 
-Gabor Maté ricorda che queste risposte non sono mai difetti casuali, ma adattamenti intelligenti che un tempo hanno tenuto in vita una parte più giovane di noi. La difficoltà arriva più tardi, in età adulta, quando lo spegnimento protettivo continua a operare molto dopo la fine del pericolo. A quel punto blocca sia il sentire sia l'**apprendimento post-traumatico**, ovvero la maturità che arriva soltanto quando una ferita è stata davvero digerita.
+Gabor Maté ricorda che queste risposte non sono mai difetti casuali, ma adattamenti intelligenti che un tempo hanno tenuto in vita una parte più giovane di noi. La difficoltà arriva più tardi, in età adulta, quando lo spegnimento protettivo continua a operare molto dopo la fine del pericolo. A quel punto blocca sia il sentire sia l'**[apprendimento post-traumatico](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/)**, ovvero la maturità che arriva soltanto quando una ferita è stata davvero digerita.
 
 ## 2. Campi personali, ancestrali e collettivi
 
@@ -36,7 +36,7 @@ Il lavoro sistemico di Bert Hellinger non rinchiude la coscienza dentro un crani
 
 I bambini entrano in una famiglia e in una cultura come membri leali molto prima di poter pensare in modo critico. E ogni società codifica in silenzio le proprie lezioni di sopravvivenza in regole non scritte. Ci sono culture in cui la sofferenza e i pesi si portano come medaglie d'onore mentre la ricchezza suscita vergogna, culture in cui lamentarsi è incoraggiato e la colpa ricade sulle autorità esterne, società stoiche in cui il dolore non deve mai essere nominato ad alta voce.
 
-La lealtà protegge il bambino all'interno della tribù, perciò le persone assorbono d'istinto i fardelli irrisolti dei genitori e i copioni storici come se fossero il proprio destino. Chi è cresciuto accanto a un genitore instabile ma profondamente amato può passare l'età adulta a cercare di conciliare calore e pericolo, incapace di separare l'affetto dal danno. E quando una coppia si unisce tra nazioni un tempo nemiche, o tra tradizioni molto contrastanti, sotto il loro amore personale spesso si scontrano programmi ancestrali invisibili.
+La lealtà protegge il bambino all'interno della tribù, perciò le persone assorbono d'istinto i fardelli irrisolti dei genitori e i copioni storici come se fossero il proprio destino. Chi è cresciuto accanto a un genitore instabile ma profondamente amato può passare l'età adulta a cercare di conciliare calore e pericolo, incapace di separare l'affetto dal danno. E quando una coppia si unisce tra nazioni un tempo nemiche, o tra tradizioni molto contrastanti, sotto il loro amore personale spesso si scontrano [programmi ancestrali](/lectures/family-constellations/) invisibili.
 
 ## 3. Assenze, silenzio culturale e ripetizione storica
 
@@ -48,7 +48,7 @@ Il trauma collettivo irrisolto appare di rado drammatico in superficie. Molto pi
 
 L'Europa del dopoguerra ne è un esempio. Le città venivano ricostruite, la prosperità tornava e le abitudini quotidiane sembravano intatte, eppure per un'intera generazione guerra e persecuzione sparirono dietro un muro di silenzio. Quando le crude riprese d'archivio dei campi liberati furono infine proiettate nelle scuole, insegnanti traumatizzati mostrarono le immagini senza discuterne, e gli studenti restarono in silenzio sull'autobus verso casa, leali d'istinto al congelamento collettivo.
 
-Dove il trauma rimane congelato, la vita spinge verso la ripetizione. Come un taglio non rimarginato tenta di ricucirsi, così le ferite collettive continuano a rimettere in scena i ruoli storici. Le vittime di un tempo diventano i carnefici di domani, quando la paura convince un gruppo che il «mai più» esiga una forza schiacciante. Oppure antichi terrori ancestrali si riattivano ogni volta che scoppia una guerra in un'altra parte del mondo.
+Dove il trauma rimane congelato, la vita spinge verso la ripetizione. Come un taglio non rimarginato tenta di ricucirsi, così le ferite collettive continuano a rimettere in scena i ruoli storici. Le vittime di un tempo diventano i [carnefici di domani](/lectures/psychopathology-transpersonal-view/), quando la paura convince un gruppo che il «mai più» esiga una forza schiacciante. Oppure antichi terrori ancestrali si riattivano ogni volta che scoppia una guerra in un'altra parte del mondo.
 
 Le prospettive indigene parlano di **coscienza della formica** e di **coscienza dell'aquila**. La prima si concentra sul problema proprio davanti al naso e amplifica divisione e panico. La seconda si alza abbastanza da scorgere l'intera trama storica, e riconosce che il trauma isola le persone, perché le convince che chi è fuori dal proprio gruppo ristretto sia uno straniero o una minaccia.
 
@@ -56,7 +56,7 @@ Le prospettive indigene parlano di **coscienza della formica** e di **coscienza 
 
 La sola forza di volontà individuale raramente riesce a sciogliere ferite transgenerazionali o collettive profonde. Il lutto e la tristezza si possono talvolta accogliere in silenzio, da soli, ma il terrore della sopravvivenza e la rabbia bloccano il sistema nervoso sociale. Per scongelare un antico terrore serve un testimone saldo, che resti presente mentre un adulto di quarant'anni prova all'improvviso i singhiozzi impotenti di un bambino di tre, oppure mentre lo shock bellico di un antenato attraversa le spalle di un discendente.
 
-Le comunità tradizionali lo sapevano, e usavano il ritmo, i tamburi, il canto, i rituali del lutto e i riti di passaggio per sintonizzare insieme i sistemi nervosi. In un'usanza africana legata alla nascita, il membro più anziano della tribù accoglie il neonato proprio per ascoltare come uscire con grazia dalla vita verso l'interezza. La modernità, al contrario, lascia le persone isolate dentro uno sforzo privato.
+Le comunità tradizionali lo sapevano, e usavano [il ritmo, i tamburi, il canto](/lectures/music-in-holotropic-breathwork/), i rituali del lutto e i riti di passaggio per sintonizzare insieme i sistemi nervosi. In un'usanza africana legata alla nascita, il membro più anziano della tribù accoglie il neonato proprio per ascoltare come uscire con grazia dalla vita verso l'interezza. La modernità, al contrario, lascia le persone isolate dentro uno sforzo privato.
 
 Il lavoro con le costellazioni di gruppo e i cerchi di guarigione collettiva (come quelli nati in Germania attorno alla memoria dell'Olocausto, o i laboratori comunitari che esplorano migrazione ed eredità) dedica prima di tutto molto tempo a sintonizzare i sistemi nervosi del gruppo. Solo dopo tocca il materiale pesante. Nelle **costellazioni cieche** i rappresentanti entrano in elementi sistemici più ampi (la patria, i colonizzatori, coloro che sono rimasti, la terra, la ricchezza materiale, la natura) senza sapere quale ruolo incarnino. Non si ripetono le solite argomentazioni politiche: è il movimento corporeo a rivelare radici inattese, e a mostrare per esempio come conflitti inquadrati solo in termini di genere o identità poggino anche su ansie più profonde legate alla terra, alla sopravvivenza e all'eredità.
 
@@ -64,7 +64,7 @@ Il lavoro con le costellazioni di gruppo e i cerchi di guarigione collettiva (co
 >
 > *Samvedam B. Randles*
 
-Contano molto, però, anche i tempi e il contenimento. I facilitatori tracciano un confine fermo attorno al **trauma «caldo»**, ovvero alle ferite che sanguinano proprio ora a causa di guerre in corso, deportazioni o terrore immediato.
+Contano molto, però, anche i tempi e il [contenimento](/lectures/holding-space/). I facilitatori tracciano un confine fermo attorno al **trauma «caldo»**, ovvero alle ferite che sanguinano proprio ora a causa di guerre in corso, deportazioni o terrore immediato.
 
 > «Il trauma si muove quando ci sentiamo al sicuro. Non si muove quando siamo terrorizzati; questo non fa che chiuderlo ancora di più.»
 >
@@ -85,7 +85,7 @@ Anche piccole pratiche personali, se ben radicate, aiutano a ristabilire un cont
 
 ### Qual è la differenza tra trauma personale, ancestrale e collettivo?
 
-Il trauma personale deriva da eventi vissuti direttamente nella vita dell'individuo. Il trauma ancestrale (transgenerazionale) trasmette schemi di sopravvivenza non detti e pesi emotivi lungo una linea familiare, mentre il trauma collettivo colpisce nello stesso momento intere comunità, culture o nazioni attraverso guerre, persecuzioni, sfollamenti o disastri.
+Il trauma personale deriva da eventi vissuti direttamente nella vita dell'individuo. Il [trauma ancestrale (transgenerazionale)](https://doi.org/10.1002/wps.20568) trasmette schemi di sopravvivenza non detti e pesi emotivi lungo una linea familiare, mentre il trauma collettivo colpisce nello stesso momento intere comunità, culture o nazioni attraverso guerre, persecuzioni, sfollamenti o disastri.
 
 ### Perché le ferite collettive si ripetono attraverso le generazioni?
 
@@ -93,7 +93,7 @@ Quando un evento schiacciante non può essere digerito dalla generazione che lo 
 
 ### Si può lavorare sul trauma collettivo individualmente oppure occorre un gruppo?
 
-Con la terapia individuale, il lavoro somatico e le pratiche di radicamento (grounding) una persona può esplorare e sciogliere la propria risonanza personale e ancestrale rispetto alla storia collettiva. I traumi storici ad alta carica, però, superano la capacità di un singolo sistema nervoso e richiedono in genere un gruppo sintonizzato, con sicurezza e contenimento emotivo sufficienti.
+Con la terapia individuale, il lavoro somatico e le [pratiche di radicamento](/lectures/resource-based-systemic-therapy/) (grounding) una persona può esplorare e sciogliere la propria risonanza personale e ancestrale rispetto alla storia collettiva. I traumi storici ad alta carica, però, superano la capacità di un singolo sistema nervoso e richiedono in genere un gruppo sintonizzato, con sicurezza e contenimento emotivo sufficienti.
 
 ### Quando occorre evitare o rimandare il lavoro profondo sul trauma collettivo?
 

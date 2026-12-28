@@ -14,11 +14,11 @@ Weekend oddychania holotropowego jest jak wspólny rytuał poza zwykłym czasem.
 
 Magia tych weekendów to relacja, która rodzi się między ludźmi w grupie. Po kilku weekendach staje się więzią, która się nie zrywa. Zaczynamy się kochać jak przyjaciele, jak rodzeństwo. Wielu z nas nie zaznało takiej bliskości nawet we własnej rodzinie. Czujesz się jak w domu, także we własnym ciele.
 
-— *Fabio Malizia, student szkolenia*
+— *[Fabio Malizia](/board-members/#fabio-malizia), student szkolenia*
 
 ## Co dzieje się podczas weekendu
 
-Pracuje się w parach. Jedna osoba leży na macie i oddycha trochę głębiej i szybciej niż zwykle. Muzyka prowadzi przez całą sesję: od otwarcia, przez narastanie, aż po szczyt; potem przychodzi „serce” sesji i długie, ciche zakończenie. Druga osoba siedzi obok jako *sitter*: czuwa nad oddychającym, podaje wodę lub chusteczkę, odprowadza do toalety i woła facylitatora, gdy jest to potrzebne. Potem para zamienia się rolami. Podczas podwójnego weekendu każdy raz oddycha i raz towarzyszy.
+Pracuje się w parach. Jedna osoba leży na macie i oddycha trochę głębiej i szybciej niż zwykle. Muzyka prowadzi przez całą sesję: od otwarcia, przez narastanie, aż po szczyt; potem przychodzi „serce” sesji i długie, ciche zakończenie. Druga osoba siedzi obok jako *[sitter](/lectures/holding-space/)*: czuwa nad oddychającym, podaje wodę lub chusteczkę, odprowadza do toalety i woła facylitatora, gdy jest to potrzebne. Potem para zamienia się rolami. Podczas podwójnego weekendu każdy raz oddycha i raz towarzyszy.
 
 Sesja może trwać trzy godziny, czasem cztery lub pięć. Potem każdy rysuje mandalę, a grupa spotyka się, by się podzielić. Każdy mówi to, co chce powiedzieć, i nikt tego nie interpretuje.
 
@@ -123,7 +123,7 @@ Pracę z ciałem stosuje się tylko wtedy, gdy proces tego wymaga, i za zgodą o
 
 Prowadzenie innych przez intensywne stany wymaga znacznie więcej niż techniki: lat własnego doświadczenia na macie, wiedzy o traumie i psychopatologii, starannej kwalifikacji uczestników, jasnych zasad etycznych w pracy z ciałem i praktyki pod superwizją.
 
-W naszym czteroletnim szkoleniu **oddychanie holotropowe** (Holotropic Breathing) jest jedną z podstawowych praktyk. Studenci oddychają i towarzyszą podczas weekendów przez cały program, uczą się strategii sesji, muzyki, pracy z ciałem i integracji, a także asystują doświadczonym facylitatorom pod superwizją. Ostatni poziom prowadzi do certyfikatu z zaawansowanego counselingu transpersonalnego (psychoterapii [tam, gdzie prawo dopuszcza użycie tego terminu](/legal-notice/)) i facylitacji pracy z oddechem.
+W naszym czteroletnim szkoleniu **oddychanie holotropowe** (Holotropic Breathing) jest jedną z podstawowych praktyk. Studenci oddychają i towarzyszą podczas weekendów przez cały program, uczą się strategii sesji, muzyki, pracy z ciałem i integracji, a także asystują doświadczonym facylitatorom pod superwizją. Ostatni poziom prowadzi do certyfikatu z zaawansowanego counselingu transpersonalnego ([psychoterapii](/lectures/foundations-of-transpersonal-psychotherapy/) [tam, gdzie prawo dopuszcza użycie tego terminu](/legal-notice/)) i facylitacji pracy z oddechem.
 
 → [Przegląd szkolenia](/training-overview/) · [Program nauczania](/curriculum/) · [Strategia sesji oddychania holotropowego](/lectures/strategy-of-holotropic-breathwork-sessions/)
 

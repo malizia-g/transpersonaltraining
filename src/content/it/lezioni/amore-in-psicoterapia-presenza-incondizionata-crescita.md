@@ -5,11 +5,11 @@ credit: "Basato sulla lezione di Bernadette Blin (modulo 9: 31/03/2026), EastWes
 
 Sull'amore si scrivono libri, si girano film e si portano ferite silenziose, eppure la psicologia clinica classica ne ha parlato pochissimo. Perfino dopo che Sigmund Freud osservò che la psicoanalisi cura attraverso l'amore, i manuali hanno preferito un linguaggio tecnico e neutrale alla parola *amore*, per timore di confondere la cura clinica con il sentimento romantico o con un bisogno personale.
 
-La psicoterapia transpersonale invece non lo lascia fuori dalla stanza. La maggior parte delle persone inizia un percorso terapeutico proprio perché qualcosa che riguarda l'amore le ha ferite: l'abbandono, il tradimento emotivo o fisico, oppure un'infanzia segnata da scarsità o da un affetto distorto. L'amore, per la sopravvivenza umana, serve quanto il cibo e l'acqua. Plasma quindi sia le ferite che i clienti portano in terapia, sia il campo relazionale in cui la guarigione diventa possibile.
+La [psicoterapia transpersonale](/lectures/foundations-of-transpersonal-psychotherapy/) invece non lo lascia fuori dalla stanza. La maggior parte delle persone inizia un percorso terapeutico proprio perché qualcosa che riguarda l'amore le ha ferite: l'abbandono, il tradimento emotivo o fisico, oppure un'infanzia segnata da scarsità o da un affetto distorto. L'amore, per la sopravvivenza umana, serve quanto il cibo e l'acqua. Plasma quindi sia le ferite che i clienti portano in terapia, sia il campo relazionale in cui la guarigione diventa possibile.
 
 ## 1. Oltre il sentimento: l'amore come stato di coscienza
 
-Nel linguaggio quotidiano un'unica parola indica realtà interiori molto diverse: un desiderio disperato, una passione ardente, una cortese simpatia e una quieta compassione. Per fare chiarezza la psicologia transpersonale distingue l'emozione passeggera dall'**amore come stato di coscienza**.
+Nel linguaggio quotidiano un'unica parola indica realtà interiori molto diverse: un desiderio disperato, una passione ardente, una cortese simpatia e una quieta compassione. Per fare chiarezza la [psicologia transpersonale](/what-is-transpersonal-psychology/) distingue l'emozione passeggera dall'**amore come stato di coscienza**.
 
 Una bussola utile è il *Mandala of Being* di Richard Moss. Le ordinarie paure di sopravvivenza girano lungo il bordo esterno del mandala, dove la mente riproduce le ferite passate e anticipa le minacce future. Quando si approda al centro, nel momento presente, il giudizio compulsivo si acquieta e si apre una chiarezza spaziosa, che le tradizioni contemplative e le testimonianze di pre-morte descrivono come luce pura e amore.
 
@@ -23,7 +23,7 @@ Neppure una privazione estrema può estinguere quello spazio interiore. *Message
 
 ## 2. La scala dell'amore: sviluppo psicologico e coscienza
 
-Il sacerdote ortodosso francese e psicologo transpersonale Jean-Yves Leloup (*Qui aime quand je t'aime?*, scritto insieme alla psicoanalista Catherine Bensaid) ha descritto una scala in cui le tappe dell'amore rispecchiano le tappe della maturazione psicologica.
+Il sacerdote ortodosso francese e psicologo transpersonale [Jean-Yves Leloup](https://www.jeanyvesleloup.eu/) (*Qui aime quand je t'aime?*, scritto insieme alla psicoanalista Catherine Bensaid) ha descritto una scala in cui le tappe dell'amore rispecchiano le tappe della maturazione psicologica.
 
 > «Questa scala è come l'arcobaleno. In un arcobaleno, i diversi colori si sovrappongono leggermente, eppure non possono essere confusi tra loro. Il modo in cui viviamo l'amore esprime lo stadio di sviluppo della nostra coscienza.»
 >
@@ -56,7 +56,7 @@ Leloup lo riassumeva così: *«Tutto ciò che facciamo senza amore è tempo spre
 
 ## 3. Amore e transfert dentro la stanza della terapia
 
-Conoscere questi strati aiuta a capire ciò che accade sul piano clinico, perché i clienti proiettano naturalmente sul terapeuta bisogni precoci rimasti insoddisfatti. Uno arriva immerso in un transfert di tipo *porneia* e chiede salvataggio o nutrimento immediati. Un altro porta una dipendenza *pothos*, terrorizzato dalla separazione. Un altro ancora oscilla nella *pathe*, e idealizza l'attenzione del terapeuta o ne prova risentimento.
+Conoscere questi strati aiuta a capire ciò che accade sul piano clinico, perché i clienti [proiettano naturalmente sul terapeuta bisogni precoci rimasti insoddisfatti](/lectures/hypnotherapy-and-the-inner-child/). Uno arriva immerso in un transfert di tipo *porneia* e chiede salvataggio o nutrimento immediati. Un altro porta una dipendenza *pothos*, terrorizzato dalla separazione. Un altro ancora oscilla nella *pathe*, e idealizza l'attenzione del terapeuta o ne prova risentimento.
 
 Un professionista radicato non reagisce sulla difensiva e non fa la morale. Si chiede in silenzio **quanti anni abbia, in quel momento, la persona seduta davanti a lui**. Capire se una voce adulta appartiene a un neonato spaventato di tre mesi, a un bambino di quattro anni o a un ragazzino difeso di dieci rivela con precisione quale vuoto emotivo abbia bisogno di una cura stabile e delimitata, senza che il terapeuta adotti fantasie genitoriali né oltrepassi i limiti etici.
 
@@ -68,11 +68,11 @@ E **accogliere completamente il cliente non significa approvare tutto ciò che f
 >
 > *Bernadette Blin*
 
-Chi è intrappolato in strategie dannose o autolesive sta ancora proteggendo antiche ferite infantili. Separare l'accettazione incondizionata dall'approvazione personale permette al terapeuta di mettere chiaramente in discussione un comportamento distruttivo senza umiliare l'essere umano che vi sta dietro.
+Chi è intrappolato in strategie dannose o autolesive sta ancora proteggendo [antiche ferite infantili](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/). Separare l'accettazione incondizionata dall'approvazione personale permette al terapeuta di mettere chiaramente in discussione un comportamento distruttivo senza umiliare l'essere umano che vi sta dietro.
 
 ## 4. Presenza incondizionata, confini e autenticità
 
-La parola *amore* è sovraccarica di significati, perciò nella pratica clinica l'espressione **presenza incondizionata** coglie spesso l'amore terapeutico in modo più limpido: *«Io sono con te e per te, qualunque cosa tu abbia pensato, provato o fatto.»* In questo campo privo di giudizio la vigilanza nervosa lentamente si attenua, e la vergogna nascosta e il materiale d'Ombra possono emergere in sicurezza.
+La parola *amore* è sovraccarica di significati, perciò nella pratica clinica l'espressione **[presenza incondizionata](/lectures/holding-space/)** coglie spesso l'amore terapeutico in modo più limpido: *«Io sono con te e per te, qualunque cosa tu abbia pensato, provato o fatto.»* In questo campo privo di giudizio la vigilanza nervosa lentamente si attenua, e la vergogna nascosta e il [materiale d'Ombra](/lectures/analytical-psychology-c-g-jung/) possono emergere in sicurezza.
 
 > «Non saranno le nostre conoscenze, la nostra intelligenza o la nostra competenza la cosa più utile per i nostri clienti, ma la nostra capacità di essere onesti, autentici ed esprimere le qualità più elevate dell'amore nella relazione con loro.»
 >
