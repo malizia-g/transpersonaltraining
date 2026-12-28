@@ -127,7 +127,7 @@ Even when a session plunges into terrifying darkness, clients instinctively reco
 
 Renewal after perinatal integration rarely looks like permanent euphoria or dramatic spiritual performance. It settles into ordinary routines. Complaints soften, compulsive striving loses urgency, and joy begins arriving unannounced: while riding a bicycle, noticing shifting weather, watching a dog pass by, or experiencing small daily synchronicities where events align effortlessly.
 
-> "When you wake up from the dream, happiness will happen surprisingly... What you are going for is a happiness which is dwelling inside of you. You don't need something for that. It is coming without an effort."
+> "When you wake up from the dream, happiness will happen surprisingly. […] What you are going for is a happiness which is dwelling inside of you. You don't need something for that. It is coming without an effort."
 >
 > *— Dr. Ingo Benjamin Jahrsetz*
 

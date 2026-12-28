@@ -31,7 +31,7 @@ For tens of thousands of years, healing traditions have turned to **holotropic s
 
 > "Transpersonal Psychology is a transformative psychology of the whole person, embedded within a diverse, interconnected, and evolving world that pays particular attention to states of consciousness and development models, reflecting expansion beyond conventional notions of self."
 >
-> *— Kati Wortelkamp*
+> *— Kati Wortelkamp (citing Glenn Hartelius)*
 
 This movement toward wholeness has ancient roots. At the temples of Asclepius in ancient Greece, pilgrims slept in sacred sanctuaries awaiting healing dreams. In the Eleusinian Mysteries, initiates drank the psychoactive *kykeon*, walked through ritualised death and rebirth, and emerged without the same fear of mortality. Across roughly fifty millennia of shamanic practice, studied closely by historian of religion Mircea Eliade, healers entered ecstatic trance through sustained drumming, chanting, and sensory restriction to travel between psychological worlds and retrieve lost vitality.
 

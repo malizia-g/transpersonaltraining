@@ -85,7 +85,11 @@ Our bodies hold a living archive of unprocessed history. When overwhelming event
 
 As **kundalini energy** ascends from the base chakra, it pushes against whatever blocks its path. Someone sitting quietly may suddenly feel fierce anger, grief, or coldness with no obvious trigger. Jumping off the meditation cushion in panic leaves the cyst intact. Staying present long enough to feel the wave without acting it out allows the trapped energy to release.
 
-> "Our body is a history of our past. So when we've had unprocessed events in our lives, the glue that holds that unprocessed event is normally an unexpressed emotion." — Dr. Tina Lindhard"Until you get through the emotional layer, you're not going to really go anywhere spiritually. The emotions will always be there, but it's how you handle them."
+> "Our body is a history of our past. So when we've had unprocessed events in our lives, the glue that holds that unprocessed event is normally an unexpressed emotion."
+>
+> *— Dr. Tina Lindhard*
+
+> "Until you get through the emotional layer, you're not going to really go anywhere spiritually. The emotions will always be there, but it's how you handle them."
 >
 > *— Dr. Tina Lindhard*
 
@@ -123,7 +127,11 @@ Clinicians also watch carefully for ungrounded psychotic drift, such as grandios
 
 Both diagnostic extremes cause harm. Reflexively medicating away every visionary threshold silences genuine growth. Applauding ungrounded inflation abandons a vulnerable person who needs real stabilisation.
 
-> "I was told the transpersonal means beyond the ego. I have a small problem with it, because before I go beyond the ego, I need to have an ego first. I need to have an identity." — Prof. Jure Biechonski"Electricity works on plus and minus. Because we want to be positive, and we don't want to be negative, we disconnect the negative from the electricity, and then the electricity does not work anymore."
+> "I was told the transpersonal means beyond the ego. I have a small problem with it, because before I go beyond the ego, I need to have an ego first. I need to have an identity."
+>
+> *— Prof. Jure Biechonski*
+
+> "Electricity works on plus and minus. Because we want to be positive, and we don't want to be negative, we disconnect the negative from the electricity, and then the electricity does not work anymore."
 >
 > *— Prof. Jure Biechonski*
 

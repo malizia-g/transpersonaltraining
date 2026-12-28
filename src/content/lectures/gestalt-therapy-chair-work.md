@@ -35,7 +35,7 @@ Four major influences shaped this worldview:
 
 The German word *Gestalt* has no tidy single-word English equivalent; it describes a **meaningfully organised whole**. Every split inside a person already shows up in how they breathe, dodge eye contact, or phrase a sentence right now, so Gestalt practitioners typically skip weeks of formal biographical intake (*anamnesis*). Whatever unfinished pattern wants resolution is already sitting in the room.
 
-> "The breathwork and the Gestalt work, both are about accompanying someone into the crisis, and not trying to keep them out of it. Psychological problems come from contact interruptions. Whenever contact flows, things are alright."
+> "The breathwork and the Gestalt work, both are about accompanying someone into the crisis, and not trying to keep them out of it. […] Psychological problems come from contact interruptions. Whenever contact flows, things are alright."
 >
 > *— Lilian Gscheidel*
 
@@ -59,7 +59,7 @@ Perls named that bottleneck the **impasse**: the existential dead end where old 
 
 Telling emotions apart prevents subtle avoidance. **Sadness**, however painful, carries warmth, tears, movement, and connection; it is vividly alive. **Depression**, by contrast, frequently marks a shutdown of feeling, an artificial "normal or okay" numbness kept in place by constantly skimming near painful truth and backing away before anything shifts. When clients expand their **contact surface** and meet emotional pain directly, they feel alive again, provided the therapist has walked through their own darkness enough not to flinch when rage, grief, or terror enters the room.
 
-> "These feelings want to be received. They want to have someone where they can land, and even though you're so angry, somebody stays with you and does not run away and does not shame you."
+> "These feelings want to be received. They want to have someone where they can land […] and even though you're so angry, somebody stays with you and does not run away and does not shame you."
 >
 > *— Lilian Gscheidel*
 
@@ -69,7 +69,7 @@ Most clients enter therapy determined to amputate parts they dislike: anxiety, n
 
 Arnold Beisser's paradoxical theory of change can be summarised simply in German as *"Was ist, darf sein, und was sein darf, kann sich verändern"* (what is, is allowed to be, and what is allowed to be can change). Lasting shifts happen when aspects we once despised are met with warmth, truth, and honest dialogue.
 
-> "What is can be, and what can be can change. If you approach parts of yourself with curiosity and warmth rather than 'I need you to die,' this part can actually change in a way so that the previous problem went away, but it didn't kill it. It transformed it."
+> "What is can be, and what can be can change. […] If you approach parts of yourself with curiosity and warmth rather than 'I need you to die,' this part can actually change in a way so that the previous problem went away, but it didn't kill it. It transformed it."
 >
 > *— Lilian Gscheidel*
 

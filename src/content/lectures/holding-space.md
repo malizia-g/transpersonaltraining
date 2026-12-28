@@ -123,7 +123,7 @@ In somatic therapy and breathwork, the room must be an "island of respect," trea
 - **Use equal-force bodywork, never downward pressure:** When tension collects in the head or chest, offer your hands purely as equal resistance. Match the breather's exact pressure and release whenever they inhale. Strong external pressure is strictly contraindicated, even if requested, because expanded states dull pain perception.
 - **Stop when the breather stops:** For introjected throat tension, a breather may hold a rolled towel near (never pressed onto) their own neck to feel how they are recreating an old constriction. The instant they pause, the facilitator stops too and checks in gently (*"How is your breathing now?"*).
 
-> "If we press or squeeze, we are acting in violence. That is why we must understand that there is a process. When a breather stops, we also stop."
+> "If we press or squeeze, we act in violence. That is why we must understand that there is a process. When a breather stops, we also stop."
 >
 > *— Lyudmila Skartsesku*
 

@@ -50,7 +50,7 @@ Mystical traditions and modern neuroscience share an empirical observation: cons
 
 Practitioners combine breathwork, hypnotherapy, sandtray, voice dialogue, meditation, and bodywork, so transpersonal therapy cannot be reduced to one rigid protocol. It is a **constellation of modalities** held together by two essential components and three optional ones.
 
-> "In my view, transpersonal psychotherapy is the psychotherapeutic approach that uses states of consciousness purposefully in a therapeutic framework which should be transpersonal."
+> "In my view, transpersonal psychotherapy is the psychotherapeutic approach that uses states of consciousness purposefully […] in a therapeutic framework which should be transpersonal."
 >
 > *— Gabriel Fernandez-Borsot*
 
@@ -80,7 +80,7 @@ The three optional components are a choice among dozens of transpersonal techniq
 
 A common misunderstanding is that spiritual growth means fighting or annihilating the ego. Clinical practice shows the opposite. Clients rarely enter therapy to discuss enlightenment; they arrive because their ego hurts, and they are often stuck in a victim's helplessness or in relentless self-criticism.
 
-> "We do not have to destroy the ego; when the ego is functioning well, it should be the servant of the Self."
+> "We do not have to destroy the ego. […] When the ego is functioning well, it should be the servant of the Self."
 >
 > *— Bernadette Blin*
 

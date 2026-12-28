@@ -112,7 +112,7 @@ COEX constellations have direct consequences for safe clinical work and Holotrop
 - **Stay Grounded Under Projection:** Because unconscious COEX tension turns outward easily, breathers may suddenly perceive a therapist or sitter as an attacker or negligent parent. Facilitators refuse both personal defensiveness and collusion with destructive roles. They clearly anchor present-day identity while offering steady, safe corrective support.
 - **Complete and Express Emerging Energy:** Encouraging suppressed vocal sound through an open throat helps release blocked terror or rage, while careful check-ins ensure a newly opened COEX is sufficiently expressed and grounded before someone returns home.
 
-> "Do not allow yourself to be manipulated into roles that repeat the original situation. When people shout at you in a session, do not take it personally; they see someone from the old pattern."
+> "Do not allow yourself to be manipulated into roles that repeat the original situation. […] When people shout at you in a session, do not take it personally; they see someone from the old pattern."
 >
 > *— Kati Wortelkamp*
 
