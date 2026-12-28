@@ -6,6 +6,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://transpersonal-training.com/articles-from-lectures/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://transpersonal-training.com/become-a-practice-client/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -287,11 +292,6 @@
   </url>
   <url>
     <loc>https://transpersonal-training.com/lectures-schedule/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://transpersonal-training.com/lectures/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
