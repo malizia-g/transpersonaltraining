@@ -81,13 +81,13 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter('translatedArticle', (file, lang) => translatedArticle.render(file, lang, md));
   // { start, end } → "28–31 gennaio 2027"
   eleventyConfig.addFilter('localRange', (range, lang) => {
-    const { months } = i18n[lang];
+    const { months, dayMark = '' } = i18n[lang];
     const [y1, m1, d1] = range.start.split('-').map(Number);
     const [y2, m2, d2] = range.end.split('-').map(Number);
-    const last = `${d2} ${months[m2 - 1]} ${y2}`;
+    const last = `${d2}${dayMark} ${months[m2 - 1]} ${y2}`;
     if (range.start === range.end) return last;
-    if (y1 !== y2) return `${d1} ${months[m1 - 1]} ${y1} – ${last}`;
-    return m1 === m2 ? `${d1}–${last}` : `${d1} ${months[m1 - 1]} – ${last}`;
+    if (y1 !== y2) return `${d1}${dayMark} ${months[m1 - 1]} ${y1} – ${last}`;
+    return m1 === m2 ? `${d1}${dayMark}–${last}` : `${d1}${dayMark} ${months[m1 - 1]} – ${last}`;
   });
 
   // Extract the YouTube video id from any common YouTube URL form

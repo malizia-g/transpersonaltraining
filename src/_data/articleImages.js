@@ -13,6 +13,7 @@ module.exports = {
     alt: {
       en: 'Mixed-media mandala: a yellow and red core in a white circle speckled with red, held by a torn black ring',
       it: 'Mandala a tecnica mista: un nucleo giallo e rosso in un cerchio bianco punteggiato di rosso, chiuso da un anello nero strappato',
+      de: 'Mandala in Mischtechnik: ein gelb-roter Kern in einem weißen, rot gesprenkelten Kreis, umschlossen von einem gerissenen schwarzen Ring',
     },
   },
   '/what-is-transpersonal-psychology/': {
@@ -21,6 +22,7 @@ module.exports = {
     alt: {
       en: 'Painted mandala: a tree crown at the top, a red seed in the centre and roots in yellow earth below, with blue and gold waves on both sides',
       it: 'Mandala dipinto: in alto la chioma di un albero, al centro un seme rosso, in basso le radici nella terra gialla, ai lati onde blu e oro',
+      de: 'Gemaltes Mandala: oben eine Baumkrone, in der Mitte ein roter Samen, unten Wurzeln in gelber Erde, an den Seiten blaue und goldene Wellen',
     },
   },
   '/lectures/collective-and-transgenerational-trauma/': {

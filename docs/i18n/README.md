@@ -9,6 +9,8 @@ languages lectures and seminars are held in, the links lead to the English pages
 |---|---|---|
 | `/it/respirazione-olotropica/` | `/holotropic-breathwork-weekends/` | `src/content/it/respirazione-olotropica.md` |
 | `/it/psicologia-transpersonale/` | `/what-is-transpersonal-psychology/` | `src/content/it/psicologia-transpersonale.md` |
+| `/de/holotropes-atmen/` | `/holotropic-breathwork-weekends/` | `src/content/de/holotropes-atmen.md` |
+| `/de/transpersonale-psychologie/` | `/what-is-transpersonal-psychology/` | `src/content/de/transpersonale-psychologie.md` |
 
 To add a page:
 
