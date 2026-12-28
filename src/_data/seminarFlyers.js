@@ -5,8 +5,7 @@
 // Files: src/assets/documents/seminars/. The texts are Kati Wortelkamp's; as in
 // venues.js, Georgia Pownall's personal phone number is left out of the web versions.
 // `home` is the card on the homepage (lib/site-model.js, homeSeminars): the
-// price, who leads it, and a title or start date where the info sheet differs
-// from the sheet's row.
+// price, who leads it, and a title where the info sheet differs from the row.
 // `note` says what the sheet covers when that isn't the whole seminar.
 const DIR = '/assets/documents/seminars/';
 
@@ -30,6 +29,6 @@ module.exports = [
     month: '2027-04',
     file: `${DIR}rainer-pervoeltz-the-central-2027.pdf`,
     note: 'The four days with Rainer Pervöltz, 8–11 April: his approach, costs and how to get there.',
-    home: { title: 'Transpersonal Consciousness Work: The Central', start: '2027-04-08', price: '€550, plus board and lodging', leaders: 'Rainer Pervöltz' },
+    home: { title: 'Holotropic Breathwork + Transpersonal Consciousness Work: The Central', price: '€550 for 8–11 April, plus board and lodging', leaders: 'Rainer Pervöltz (8–11 April)' },
   },
 ];
