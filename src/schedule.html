@@ -167,6 +167,7 @@ description: "Residential breathwork retreats, intensives and Holotropic Breathw
                                 <span class="inline-flex items-center gap-1.5 flex-wrap"><i data-lucide="user" class="w-3.5 h-3.5 text-[color:var(--c-sec)] flex-shrink-0"></i>{% for p in s.facilitators %}{% if p.url %}<a href="{{ p.url | url }}" class="hover:text-[color:var(--c-link)] underline-offset-2 hover:underline">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if not loop.last %},&nbsp;{% endif %}{% endfor %}</span>
                                 {% endif %}
                             </div>
+                            {% if s.dateNote %}<p class="mt-2 text-sm font-medium text-[color:var(--c-heading)]">{{ s.dateNote }}</p>{% endif %}
                             {% if s.description %}<p class="mt-2 text-sm text-[color:var(--c-body-dim)] leading-relaxed line-clamp-2">{{ s.description }}</p>{% endif %}
                         </div>
                         <div class="flex flex-wrap sm:flex-col sm:items-end gap-1.5 self-start flex-shrink-0 sm:w-32">
