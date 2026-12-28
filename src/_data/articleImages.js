@@ -117,4 +117,165 @@ module.exports = {
       it: 'Dipinto in un cerchio: più volti fusi in uno solo, una mano alla bocca e un\'altra mano in una nuvola viola',
     },
   },
+
+  // Articles still without a drawing of their own show a detail of one above
+  // (files named *-detail). Each is replaced as new drawings arrive.
+  '/lectures/archetypes/': {
+    src: `${DIR}artwork-many-faces-detail`,
+    position: '50% 40%',
+    alt: {
+      en: 'Painting, detail: two profiles and a third face merged into one, under blue rain',
+      it: 'Dipinto, particolare: due profili e un terzo volto fusi in uno solo, sotto una pioggia blu',
+    },
+  },
+  '/lectures/creative-evolution-2-0/': {
+    src: `${DIR}artwork-colour-ribbons-detail`,
+    position: '50% 40%',
+    busy: true,
+    alt: {
+      en: 'Drawing, detail: ribbons of pink, green and yellow twist like DNA beside a tree',
+      it: 'Disegno, particolare: nastri rosa, verdi e gialli si intrecciano come un DNA accanto a un albero',
+    },
+  },
+  '/lectures/emotions-shame-fear-guilt/': {
+    src: `${DIR}artwork-three-figures`,
+    position: '50% 12%',
+    alt: {
+      en: 'Drawing: a woman and two children in black, with lowered eyes, in front of green mountains',
+      it: 'Disegno: una donna e due bambini vestiti di nero, con gli occhi bassi, davanti a montagne verdi',
+    },
+  },
+  '/lectures/foundations-of-transpersonal-psychotherapy/': {
+    src: `${DIR}artwork-roots-detail`,
+    position: '50% 40%',
+    alt: {
+      en: 'Painted mandala, detail: red roots spreading through a triangle of yellow earth',
+      it: 'Mandala dipinto, particolare: radici rosse in un triangolo di terra gialla',
+    },
+  },
+  '/lectures/gestalt-chair-work/': {
+    src: `${DIR}artwork-dialogue-detail`,
+    position: '50% 45%',
+    alt: {
+      en: 'Painting, detail: a large dark figure bends towards a smaller one',
+      it: 'Dipinto, particolare: una grande figura scura si china verso una più piccola',
+    },
+  },
+  '/lectures/history-of-transpersonal-psychology/': {
+    src: `${DIR}artwork-handwriting-detail`,
+    position: '50% 40%',
+    busy: true,
+    alt: {
+      en: 'Drawing, detail: lines of handwriting inside the edge of a circle, with yellow and red marks',
+      it: 'Disegno, particolare: righe scritte a mano dentro il bordo di un cerchio, con segni gialli e rossi',
+    },
+  },
+  '/lectures/holotropic-states-of-consciousness/': {
+    src: `${DIR}artwork-golden-core-detail`,
+    position: '50% 50%',
+    alt: {
+      en: 'Mixed-media mandala, detail: a golden core with red marks, speckled with dark red',
+      it: 'Mandala a tecnica mista, particolare: un nucleo dorato con segni rossi, punteggiato di rosso scuro',
+    },
+  },
+  '/lectures/hypnotherapy-and-the-inner-child/': {
+    src: `${DIR}artwork-face-and-butterfly`,
+    position: '50% 42%',
+    alt: {
+      en: 'Painting: a face with wide blue eyes, with a pink flower, a butterfly and a hand mirror around it',
+      it: 'Dipinto: un volto con grandi occhi azzurri, e intorno un fiore rosa, una farfalla e uno specchio',
+    },
+  },
+  '/lectures/love-in-the-context-of-psychotherapy/': {
+    src: `${DIR}artwork-embrace-detail`,
+    position: '50% 45%',
+    alt: {
+      en: 'Drawing, detail: two people embracing on an orange field, under a blue sphere',
+      it: 'Disegno, particolare: due persone abbracciate in un campo arancione, sotto una sfera blu',
+    },
+  },
+  '/lectures/meditation-and-heart-based-therapy/': {
+    src: `${DIR}artwork-red-heart-detail`,
+    position: '50% 55%',
+    alt: {
+      en: 'Painted mandala, detail: a red heart-like seed in the centre of blue and gold waves',
+      it: 'Mandala dipinto, particolare: un seme rosso come un cuore al centro di onde blu e oro',
+    },
+  },
+  '/lectures/music-in-holotropic-breathwork/': {
+    src: `${DIR}artwork-blue-whirl-detail`,
+    position: '50% 55%',
+    alt: {
+      en: 'Painting, detail: a blue whirl of brushstrokes with a wave of melted wax',
+      it: 'Dipinto, particolare: un vortice blu di pennellate con un\'onda di cera fusa',
+    },
+  },
+  '/lectures/practice-and-supervision/': {
+    src: `${DIR}artwork-overlapping-circles-detail`,
+    position: '50% 45%',
+    busy: true,
+    alt: {
+      en: 'Drawing, detail: two overlapping circles, each with a brain inside',
+      it: 'Disegno, particolare: due cerchi che si sovrappongono, ognuno con un cervello dentro',
+    },
+  },
+  '/lectures/psychedelics-in-therapy/': {
+    src: `${DIR}artwork-flying-saucer-detail`,
+    position: '50% 45%',
+    alt: {
+      en: 'Drawing, detail: a flying saucer and a blue sphere among curved blue lines',
+      it: 'Disegno, particolare: un disco volante e una sfera blu tra linee curve azzurre',
+    },
+  },
+  '/lectures/psychopathology-transpersonal-view/': {
+    src: `${DIR}artwork-cracked-eye-detail`,
+    position: '50% 45%',
+    busy: true,
+    alt: {
+      en: 'Drawing, detail: a weeping eye in a cracked grey face, beside bands of colour',
+      it: 'Disegno, particolare: un occhio che piange in un volto grigio e screpolato, accanto a nastri colorati',
+    },
+  },
+  '/lectures/resource-based-systemic-therapy/': {
+    src: `${DIR}artwork-trees-detail`,
+    position: '50% 35%',
+    alt: {
+      en: 'Drawing, detail: a grey brain beside two green trees and coloured beads',
+      it: 'Disegno, particolare: un cervello grigio accanto a due alberi verdi e a perle colorate',
+    },
+  },
+  '/lectures/spiritual-emergency/': {
+    src: `${DIR}artwork-flames-detail`,
+    position: '50% 40%',
+    alt: {
+      en: 'Painting, detail: red and orange flames crossed by black strokes',
+      it: 'Dipinto, particolare: fiamme rosse e arancioni attraversate da segni neri',
+    },
+  },
+  '/lectures/stanislav-grof-s-map-of-the-psyche/': {
+    src: `${DIR}artwork-threads-to-centre-detail`,
+    position: '50% 40%',
+    busy: true,
+    alt: {
+      en: 'Drawing, detail: red spheres joined by fine threads to one centre',
+      it: 'Disegno, particolare: sfere rosse unite da fili sottili a un unico centro',
+    },
+  },
+  '/lectures/strategy-of-holotropic-breathwork-sessions/': {
+    src: `${DIR}artwork-torn-edge-detail`,
+    position: '50% 45%',
+    alt: {
+      en: 'Mixed-media mandala, detail: the torn black ring and the golden core',
+      it: 'Mandala a tecnica mista, particolare: l\'anello nero strappato e il nucleo dorato',
+    },
+  },
+  '/lectures/the-hero-s-journey/': {
+    src: `${DIR}artwork-pulling-threads-detail`,
+    position: '50% 60%',
+    busy: true,
+    alt: {
+      en: 'Drawing, detail: a kneeling figure pulls a tangle of coloured threads',
+      it: 'Disegno, particolare: una figura in ginocchio tira un groviglio di fili colorati',
+    },
+  },
 };
