@@ -35,7 +35,7 @@ Quando una persona cerca di reprimere del tutto la rabbia succede una di due cos
 
 Sotto i ricordi personali c'è quello che Jung chiamò **inconscio collettivo**, un oceano condiviso in cui galleggia ogni coscienza individuale. Le tracce compaiono in culture che non hanno mai avuto contatti storici tra loro: i tamburi sciamanici risuonano in Siberia, nelle Americhe e in Africa; le piramidi si alzano in Egitto, Messico, Perù, Indonesia, India e Cina; maschere funerarie e rosari ripetono forme sorprendentemente simili. Anche il linguaggio ne porta il segno, dato che quasi tutte le lingue del mondo hanno il suono *m* nella parola per «madre».
 
-Gli abitanti di questo strato più profondo sono gli [**archetipi**](/it/lezioni/archetipi-stati-olotropici-grof-coex-guarigione/). Jung li descriveva come forme ereditate senza un contenuto fisso, ovvero capacità latenti di percezione e di azione. Quando un archetipo si attiva, dà forma a racconti, sogni e impulsi di intere civiltà.
+Gli abitanti di questo strato più profondo sono gli [**archetipi**](/lectures/archetypes/). Jung li descriveva come forme ereditate senza un contenuto fisso, ovvero capacità latenti di percezione e di azione. Quando un archetipo si attiva, dà forma a racconti, sogni e impulsi di intere civiltà.
 
 ### I principali archetipi junghiani nella psicologia analitica
 
@@ -60,7 +60,7 @@ Gli opposti muovono l'esistenza: l'elettricità ha bisogno di un polo positivo e
 
 Jung registrò il proprio confronto con l'inconscio nel *Libro rosso*, riempiendo pagine scritte a mano di dialoghi visionari e mandala vivissimi, e poi chiuse il manoscritto per decenni. La sua opera attraversa anche le generazioni. La visione irochese chiede a ogni generazione di considerarne sette indietro e sette avanti, e la parola russa per famiglia (*semya*) evoca letteralmente «sette io». Allo stesso modo l'individuazione chiede di tagliare il cordone ombelicale emotivo, perché gli schemi ereditati non passino alla cieca ai figli.
 
-Alla fine della sua vita, quando in un convegno britannico gli chiesero cosa pensasse della Società junghiana, Jung rispose seccamente: *«Grazie a Dio non sono junghiano.»* La psicologia analitica, infatti, non è mai stata pensata come una chiesa. Resta un invito aperto ed esperienziale nelle profondità della psiche, e ha posto le basi simboliche e spirituali della moderna [psicologia transpersonale](/it/psicologia-transpersonale/).
+Alla fine della sua vita, quando in un convegno britannico gli chiesero cosa pensasse della Società junghiana, Jung rispose seccamente: *«Grazie a Dio non sono junghiano.»* La psicologia analitica, infatti, non è mai stata pensata come una chiesa. Resta un invito aperto ed esperienziale nelle profondità della psiche, e ha posto le basi simboliche e spirituali della moderna [psicologia transpersonale](/what-is-transpersonal-psychology/).
 
 ## Domande frequenti
 

@@ -3,7 +3,7 @@ faqHeading: "Preguntas frecuentes"
 credit: "Basado en clases de Samvedam B. Randles, Erik Andersen y la Dra. Cathy Geils (módulos 1, 6, 9 y 10: abril de 2024 – julio de 2026), EastWest Transpersonal Training."
 ---
 
-Muchas personas llegan a la psicoterapia después de haber trabajado mucho su historia personal en terapia de palabra, [meditación](/lectures/meditation-and-heart-based-therapy/) o [breathwork](/es/respiracion-holotropica/). Aun así, ciertas ansiedades, bloqueos en las relaciones o síntomas corporales no cambian. A menudo es porque la persona no carga ese peso solo por sí misma. Por lealtad y amor inconscientes, los descendientes asumen el dolor, el miedo o la culpa que no pudieron vivir sus padres, sus abuelos o antepasados excluidos.
+Muchas personas llegan a la psicoterapia después de haber trabajado mucho su historia personal en terapia de palabra, [meditación](/lectures/meditation-and-heart-based-therapy/) o [breathwork](/holotropic-breathwork-weekends/). Aun así, ciertas ansiedades, bloqueos en las relaciones o síntomas corporales no cambian. A menudo es porque la persona no carga ese peso solo por sí misma. Por lealtad y amor inconscientes, los descendientes asumen el dolor, el miedo o la culpa que no pudieron vivir sus padres, sus abuelos o antepasados excluidos.
 
 Las constelaciones familiares trabajan directamente con estos vínculos ocultos. La familia o el mundo interior de una persona se representa en el espacio, con participantes del grupo o con marcadores en el suelo. Así se puede ver y sentir lo que normalmente actúa de forma inconsciente. Lo que quedó congelado en el silencio puede reconocerse, encontrar su lugar y ponerse de nuevo en movimiento, y la fuerza vital fluye hacia delante en vez de quedar atada al pasado.
 
@@ -31,7 +31,7 @@ En el corazón de las constelaciones en grupo hay un fenómeno que uno de los pr
 
 En una constelación en grupo, el cliente expone brevemente los hechos de su historia familiar y elige a compañeros para representarse a sí mismo, a familiares, a antepasados o a elementos abstractos como un síntoma, un acontecimiento desestabilizador o una emoción. Los facilitadores trabajan a menudo «a ciegas», sin decir a los representantes a quién representan, para que no interfieran los estereotipos sobre lo que debería sentir una madre, un padre o un soldado. Como no conocen la historia, los representantes pueden fiarse por completo de lo que notan en su cuerpo.
 
-Siguiendo la [psicología transpersonal](/es/psicologia-transpersonal/) y la tipología de la intuición de Rosemary Anderson, se distinguen varios canales por los que perciben los representantes:
+Siguiendo la [psicología transpersonal](/what-is-transpersonal-psychology/) y la tipología de la intuición de Rosemary Anderson, se distinguen varios canales por los que perciben los representantes:
 
 - **Percepción sensorial, cinestésica y visceral**: pesadez repentina, náuseas, nudo en la garganta, manos frías, ganas de agacharse, darse la vuelta o desplomarse, y cambios involuntarios en la respiración.
 - **Percepción espacial sistémica**: el lugar que ocupa cada uno respecto a los demás ya dice algo del sistema. Mirar al suelo puede indicar un vínculo no dicho con los muertos; colocarse entre los padres, una triangulación; colocarse delante de uno de ellos pone al hijo en el papel de cuidador.

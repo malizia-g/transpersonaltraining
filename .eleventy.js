@@ -75,14 +75,13 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addCollection('translatedPages', (api) => api.getAll().filter((p) => p.data.article && p.data.lang && p.data.lang !== 'en')
     .sort((a, b) => (a.data.order || 0) - (b.data.order || 0) || a.url.localeCompare(b.url)));
   // Links to other pages in the same language. A page with `related` (their
-  // `order` numbers) shows those and the two main pages, any other page shows all.
-  eleventyConfig.addFilter('relatedPages', (pages, url, lang, related) => pages
-    .filter((p) => p.data.lang === lang && p.url !== url && (!related || !p.data.order || related.includes(p.data.order)))
-    .map((p) => ({ url: p.url, name: p.data.crumbName })));
-  // 'it' → 'Italiano': a language named in itself, for the links to a translation.
-  eleventyConfig.addFilter('languageName', (lang) => {
-    const name = new Intl.DisplayNames([lang], { type: 'language' }).of(lang);
-    return name.charAt(0).toLocaleUpperCase(lang) + name.slice(1);
+  // `order` numbers) shows those and the two main pages; any other page, or one
+  // whose related articles are not all published, shows every page.
+  eleventyConfig.addFilter('relatedPages', (pages, url, lang, related) => {
+    const others = pages.filter((p) => p.data.lang === lang && p.url !== url);
+    const picked = others.filter((p) => !p.data.order || (related || []).includes(p.data.order));
+    const complete = related && picked.filter((p) => p.data.order).length === related.length;
+    return (complete ? picked : others).map((p) => ({ url: p.url, name: p.data.crumbName }));
   });
   eleventyConfig.addFilter('translationsOf', (url) => translations[url] || []);
   eleventyConfig.addFilter('t', (text, lang) => {
@@ -91,7 +90,7 @@ module.exports = function(eleventyConfig) {
     if (!translated) throw new Error(`src/_data/i18n.js: no "${lang}" translation for "${text}"`);
     return translated;
   });
-  eleventyConfig.addFilter('translatedArticle', (file, lang, authors) => translatedArticle.render(file, lang, md, authors));
+  eleventyConfig.addFilter('translatedArticle', (file, lang, authors) => translatedArticle.render(file, lang, md, authors, (url) => translations[url] || []));
   // { start, end } → "28–31 gennaio 2027"
   eleventyConfig.addFilter('localRange', (range, lang) => {
     const { months, dayMark = '', dateJoin = ' ' } = i18n[lang];

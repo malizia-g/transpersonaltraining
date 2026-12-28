@@ -3,7 +3,7 @@ faqHeading: "Questions fréquentes"
 credit: "D'après les cours de Charlotte Kihl (module 6 : 02/09/2025, 09/09/2025, 23/09/2025), EastWest Transpersonal Training."
 ---
 
-Bien avant que la [psychologie transpersonnelle](/fr/psychologie-transpersonnelle/) ne devienne une discipline universitaire, le psychiatre italien Roberto Assagioli (1888–1974), l'un des premiers psychanalystes, a senti que la psychologie des profondeurs de son époque ne connaissait que la moitié de la maison. Il s'était formé auprès de Sigmund Freud et avait contribué à introduire la psychanalyse en Italie. Mais il en était convaincu : expliquer l'être humain par ses seules pulsions et ses traumatismes refoulés, c'est l'enfermer dans la cave de sa propre psyché.
+Bien avant que la [psychologie transpersonnelle](/what-is-transpersonal-psychology/) ne devienne une discipline universitaire, le psychiatre italien Roberto Assagioli (1888–1974), l'un des premiers psychanalystes, a senti que la psychologie des profondeurs de son époque ne connaissait que la moitié de la maison. Il s'était formé auprès de Sigmund Freud et avait contribué à introduire la psychanalyse en Italie. Mais il en était convaincu : expliquer l'être humain par ses seules pulsions et ses traumatismes refoulés, c'est l'enfermer dans la cave de sa propre psyché.
 
 > « La psychosynthèse s'intéresse à tout l'immeuble. Nous essayons de construire un ascenseur qui permette à la personne d'accéder à chaque étage de sa personnalité. Après tout, un immeuble qui n'a qu'un sous-sol est très limité. Nous voulons ouvrir la terrasse, où l'on peut prendre le soleil ou regarder les étoiles. »
 >
@@ -19,7 +19,7 @@ Les personnes qui commencent une formation classique en psychosynthèse voient s
 >
 > *— Charlotte Kihl*
 
-Son **pragmatisme éclectique** compte tout autant. Les praticiens font appel au dialogue avec l'enfant intérieur, au travail gestaltiste avec les chaises, à la théorie de l'attachement, au [travail sur le souffle](/fr/respiration-holotropique/), à la pleine conscience et à l'imagerie guidée. Ils ne suivent pas de script : ils s'adaptent à ce dont la personne en face d'eux a besoin sur le moment. Assagioli gardait sur le bureau de son cabinet une seule rose, symbole de la croissance naturelle. Une de ses notes va dans le même sens : *« De l'éternel, à travers le passé, dans le présent, pour l'avenir. »*
+Son **pragmatisme éclectique** compte tout autant. Les praticiens font appel au dialogue avec l'enfant intérieur, au travail gestaltiste avec les chaises, à la théorie de l'attachement, au [travail sur le souffle](/holotropic-breathwork-weekends/), à la pleine conscience et à l'imagerie guidée. Ils ne suivent pas de script : ils s'adaptent à ce dont la personne en face d'eux a besoin sur le moment. Assagioli gardait sur le bureau de son cabinet une seule rose, symbole de la croissance naturelle. Une de ses notes va dans le même sens : *« De l'éternel, à travers le passé, dans le présent, pour l'avenir. »*
 
 ## 2. L'œuf : la carte du territoire conscient et inconscient
 

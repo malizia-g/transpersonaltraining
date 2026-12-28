@@ -3,7 +3,7 @@ faqHeading: "Preguntas frecuentes"
 credit: "Basado en clases de Charlotte Kihl (módulo 6: 02/09/2025, 09/09/2025, 23/09/2025), EastWest Transpersonal Training."
 ---
 
-Mucho antes de que la [psicología transpersonal](/es/psicologia-transpersonal/) se convirtiera en una disciplina académica, el psiquiatra italiano Roberto Assagioli (1888–1974), uno de los primeros psicoanalistas, intuyó que la psicología profunda de su época solo conocía la mitad de la casa. Había estudiado con Sigmund Freud y ayudó a llevar el psicoanálisis a Italia. Pero estaba convencido de que explicar al ser humano solo por sus impulsos y sus traumas reprimidos es encerrarlo en el sótano de su propia psique.
+Mucho antes de que la [psicología transpersonal](/what-is-transpersonal-psychology/) se convirtiera en una disciplina académica, el psiquiatra italiano Roberto Assagioli (1888–1974), uno de los primeros psicoanalistas, intuyó que la psicología profunda de su época solo conocía la mitad de la casa. Había estudiado con Sigmund Freud y ayudó a llevar el psicoanálisis a Italia. Pero estaba convencido de que explicar al ser humano solo por sus impulsos y sus traumas reprimidos es encerrarlo en el sótano de su propia psique.
 
 > «La psicosíntesis se interesa por todo el edificio. Intentamos construir un ascensor que permita a la persona acceder a cada nivel de su personalidad. Al fin y al cabo, un edificio que solo tiene sótano es muy limitado. Queremos abrir la terraza, donde se puede tomar el sol o mirar las estrellas».
 >
@@ -19,7 +19,7 @@ Quienes empiezan una formación tradicional en psicosíntesis suelen ver una sol
 >
 > *— Charlotte Kihl*
 
-Igual de importante es su **sentido práctico ecléctico**. Los profesionales recurren al diálogo con el niño interior, el trabajo gestáltico con sillas, la teoría del apego, el [trabajo con la respiración](/es/respiracion-holotropica/), el mindfulness y la imaginación guiada. No siguen un guion fijo, sino lo que necesita en cada momento la persona que tienen delante. Assagioli tenía sobre el escritorio de su consulta una sola rosa, símbolo del crecimiento natural. Va en la misma línea una nota suya: *«Desde lo eterno, a través del pasado, en el presente, para el futuro»*.
+Igual de importante es su **sentido práctico ecléctico**. Los profesionales recurren al diálogo con el niño interior, el trabajo gestáltico con sillas, la teoría del apego, el [trabajo con la respiración](/holotropic-breathwork-weekends/), el mindfulness y la imaginación guiada. No siguen un guion fijo, sino lo que necesita en cada momento la persona que tienen delante. Assagioli tenía sobre el escritorio de su consulta una sola rosa, símbolo del crecimiento natural. Va en la misma línea una nota suya: *«Desde lo eterno, a través del pasado, en el presente, para el futuro»*.
 
 ## 2. El diagrama del huevo: un mapa del territorio consciente e inconsciente
 

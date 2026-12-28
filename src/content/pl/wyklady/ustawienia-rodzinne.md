@@ -3,7 +3,7 @@ faqHeading: "Najczęstsze pytania"
 credit: "Na podstawie wykładów Samvedam B. Randles, Erika Andersena i dr Cathy Geils (moduły 1, 6, 9 i 10: kwiecień 2024 – lipiec 2026), EastWest Transpersonal Training."
 ---
 
-Ludzie często przychodzą na psychoterapię po długiej pracy nad swoją historią: w terapii rozmową, [medytacji](/lectures/meditation-and-heart-based-therapy/) czy [pracy z oddechem](/pl/oddychanie-holotropowe/). Mimo to pewne lęki, blokady w relacjach albo objawy w ciele nie ustępują. Często dzieje się tak dlatego, że człowiek nie dźwiga tego ciężaru tylko za siebie. Z nieświadomej lojalności i miłości potomkowie biorą na siebie ból, lęk lub winę, których nie mogli przeżyć ich rodzice, dziadkowie albo wykluczeni przodkowie.
+Ludzie często przychodzą na psychoterapię po długiej pracy nad swoją historią: w terapii rozmową, [medytacji](/lectures/meditation-and-heart-based-therapy/) czy [pracy z oddechem](/holotropic-breathwork-weekends/). Mimo to pewne lęki, blokady w relacjach albo objawy w ciele nie ustępują. Często dzieje się tak dlatego, że człowiek nie dźwiga tego ciężaru tylko za siebie. Z nieświadomej lojalności i miłości potomkowie biorą na siebie ból, lęk lub winę, których nie mogli przeżyć ich rodzice, dziadkowie albo wykluczeni przodkowie.
 
 Ustawienia rodzinne zajmują się tymi ukrytymi więziami bezpośrednio. Rodzinę albo wewnętrzny świat człowieka przedstawia się w przestrzeni, z pomocą reprezentantów z grupy albo znaczników na podłodze. Wtedy widać i czuć to, co zwykle działa nieświadomie. To, co zastygło w milczeniu, można uznać, znaleźć dla niego miejsce i znów wprawić w ruch. Siła życiowa płynie wtedy do przodu i nie jest już uwięziona w przeszłości.
 
@@ -31,7 +31,7 @@ W sercu ustawień grupowych jest zjawisko, które jeden z pierwszych praktyków,
 
 W ustawieniu grupowym klient krótko przedstawia fakty z historii rodziny i wybiera uczestników, którzy będą reprezentować jego samego, członków rodziny, przodków albo elementy abstrakcyjne, takie jak objaw, destabilizujące wydarzenie czy emocja. Prowadzący często pracują „na ślepo”, nie mówiąc reprezentantom, kogo reprezentują, żeby nie przeszkadzały stereotypy o tym, co powinna czuć matka, ojciec czy żołnierz. Reprezentanci nie znają historii, więc mogą w pełni zaufać temu, co czują w ciele.
 
-Na podstawie [psychologii transpersonalnej](/pl/psychologia-transpersonalna/) i typologii intuicji Rosemary Anderson można wyróżnić kilka kanałów, którymi postrzegają reprezentanci:
+Na podstawie [psychologii transpersonalnej](/what-is-transpersonal-psychology/) i typologii intuicji Rosemary Anderson można wyróżnić kilka kanałów, którymi postrzegają reprezentanci:
 
 - **Percepcja zmysłowa, kinestetyczna i trzewna**: reprezentanci zauważają nagłą ciężkość, mdłości, ucisk w gardle, zimne dłonie, chęć skulenia się, odwrócenia lub upadku oraz mimowolne zmiany oddechu.
 - **Systemowa percepcja przestrzenna**: już samo to, gdzie ktoś stoi względem innych, mówi coś o systemie. Patrzenie w podłogę może wskazywać na niewypowiedzianą więź ze zmarłymi; stanie między rodzicami — na uwikłanie w trójkąt; stanie przed rodzicem stawia dziecko w roli opiekuna.

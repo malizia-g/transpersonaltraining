@@ -5,7 +5,7 @@ credit: "D'après les cours de Kati Wortelkamp (module 5 : 06/05/2025 ; module
 
 La psychologie occidentale classique s'intéresse surtout à deux choses : ce dont nous nous souvenons depuis la naissance, et ce que nous avons oublié ou refoulé de l'enfance. Le psychiatre Stanislav Grof a observé pendant plus de soixante ans des milliers de séances en états de conscience non ordinaires, et il en a conclu que cette carte était bien trop étroite. Sans cesse, des personnes revivaient dans leur corps leur propre naissance, mais aussi des drames de leurs ancêtres, des terreurs de l'histoire, l'identification à des animaux ou l'unité mystique.
 
-Avec sa défunte épouse Christina Grof, il a créé la [**respiration holotropique**](/fr/respiration-holotropique/) et établi une cartographie élargie de la psyché humaine, qui relie en un tout cohérent le traumatisme personnel, la naissance biologique, les mythes et l'expérience transpersonnelle.
+Avec sa défunte épouse Christina Grof, il a créé la [**respiration holotropique**](/holotropic-breathwork-weekends/) et établi une cartographie élargie de la psyché humaine, qui relie en un tout cohérent le traumatisme personnel, la naissance biologique, les mythes et l'expérience transpersonnelle.
 
 ## 1. La vie derrière la carte : Prague, le Maryland, Esalen et la respiration holotropique
 
@@ -35,7 +35,7 @@ De nombreuses cultures ont conservé des descriptions précises de ce chemin :
 >
 > *— Kati Wortelkamp (citant Stanislav Grof)*
 
-On observe un effet semblable dans les expériences de mort imminente : les personnes qui « meurent avant de mourir » perdent souvent leur peur paralysante de la mort et reviennent pleines de gratitude pour la vie ordinaire. La psychologie des profondeurs occidentale n'a élargi son regard que peu à peu. Au XIXe siècle, Carl Gustav Carus reliait la conscience humaine à la nature vivante. Sigmund Freud comparait la psyché à un iceberg : nous naissons *tabula rasa*, et sous la surface restent les peurs et les désirs refoulés de l'enfance. Enfin, C. G. [Jung](/fr/cours/archetypes-jung/) a ajouté à l'inconscient personnel l'inconscient collectif, avec ses [archétypes](/lectures/archetypes/) universels.
+On observe un effet semblable dans les expériences de mort imminente : les personnes qui « meurent avant de mourir » perdent souvent leur peur paralysante de la mort et reviennent pleines de gratitude pour la vie ordinaire. La psychologie des profondeurs occidentale n'a élargi son regard que peu à peu. Au XIXe siècle, Carl Gustav Carus reliait la conscience humaine à la nature vivante. Sigmund Freud comparait la psyché à un iceberg : nous naissons *tabula rasa*, et sous la surface restent les peurs et les désirs refoulés de l'enfance. Enfin, C. G. [Jung](/lectures/analytical-psychology-c-g-jung/) a ajouté à l'inconscient personnel l'inconscient collectif, avec ses [archétypes](/lectures/archetypes/) universels.
 
 ## 3. La cartographie de la psyché de Grof en trois domaines
 

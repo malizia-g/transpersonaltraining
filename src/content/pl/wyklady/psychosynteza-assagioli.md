@@ -3,7 +3,7 @@ faqHeading: "Najczęstsze pytania"
 credit: "Na podstawie wykładów Charlotte Kihl (moduł 6: 02.09.2025, 09.09.2025, 23.09.2025), EastWest Transpersonal Training."
 ---
 
-Na długo zanim [psychologia transpersonalna](/pl/psychologia-transpersonalna/) stała się dyscypliną akademicką, włoski psychiatra i jeden z pierwszych psychoanalityków, Roberto Assagioli (1888–1974), wyczuł, że ówczesna psychologia głębi zna tylko połowę domu. Uczył się u Zygmunta Freuda i pomógł wprowadzić psychoanalizę do Włoch. Był jednak przekonany, że kto tłumaczy człowieka wyłącznie popędami i wypartą traumą, zamyka go w piwnicy jego własnej psychiki.
+Na długo zanim [psychologia transpersonalna](/what-is-transpersonal-psychology/) stała się dyscypliną akademicką, włoski psychiatra i jeden z pierwszych psychoanalityków, Roberto Assagioli (1888–1974), wyczuł, że ówczesna psychologia głębi zna tylko połowę domu. Uczył się u Zygmunta Freuda i pomógł wprowadzić psychoanalizę do Włoch. Był jednak przekonany, że kto tłumaczy człowieka wyłącznie popędami i wypartą traumą, zamyka go w piwnicy jego własnej psychiki.
 
 > „Psychosyntezę interesuje cały budynek. Próbujemy zbudować windę, która da człowiekowi dostęp do każdego poziomu jego osobowości. Budynek z samą piwnicą jest przecież bardzo ograniczony. Chcemy otworzyć taras, na którym można się opalać albo patrzeć w gwiazdy”.
 >
@@ -19,7 +19,7 @@ Osoby zaczynające tradycyjne szkolenie z psychosyntezy często widzą na ścian
 >
 > *— Charlotte Kihl*
 
-Równie ważna jest jej **eklektyczna praktyczność**. Praktycy posługują się dialogiem z wewnętrznym dzieckiem, gestaltowską pracą z krzesłami, teorią przywiązania, [pracą z oddechem](/pl/oddychanie-holotropowe/), uważnością i wyobraźnią kierowaną. Nie trzymają się stałego scenariusza, lecz tego, czego w danej chwili potrzebuje człowiek naprzeciwko. Na biurku w gabinecie Assagiolego stała jedna róża, symbol naturalnego wzrostu. Podobną myśl zawiera jego notatka: *„Z wieczności, przez przeszłość, w teraźniejszości, dla przyszłości”*.
+Równie ważna jest jej **eklektyczna praktyczność**. Praktycy posługują się dialogiem z wewnętrznym dzieckiem, gestaltowską pracą z krzesłami, teorią przywiązania, [pracą z oddechem](/holotropic-breathwork-weekends/), uważnością i wyobraźnią kierowaną. Nie trzymają się stałego scenariusza, lecz tego, czego w danej chwili potrzebuje człowiek naprzeciwko. Na biurku w gabinecie Assagiolego stała jedna róża, symbol naturalnego wzrostu. Podobną myśl zawiera jego notatka: *„Z wieczności, przez przeszłość, w teraźniejszości, dla przyszłości”*.
 
 ## 2. Diagram jaja: mapa terytorium świadomego i nieświadomego
 

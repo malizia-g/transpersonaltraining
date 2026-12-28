@@ -67,7 +67,7 @@ La vida se mueve entre opuestos: la electricidad necesita un polo positivo y uno
 
 Jung dejó constancia de su propia confrontación con el inconsciente en *El libro rojo*. Llenó páginas manuscritas de diálogos visionarios y mandalas de colores vivos, y después guardó el manuscrito bajo llave durante décadas. La individuación afecta también a otras generaciones. Los iroqueses piden a cada generación que piense en las siete anteriores y las siete siguientes, y la palabra rusa para familia (*semya*) suena como «siete yo». Por eso hay que cortar el cordón umbilical emocional, para no transmitir a ciegas a los hijos los patrones heredados.
 
-Al final de su vida, cuando en un congreso británico le preguntaron qué pensaba de la Sociedad Junguiana, Jung respondió secamente: *«Gracias a Dios, no soy junguiano»*. La psicología analítica nunca pretendió ser una iglesia rígida. Invita a explorar en primera persona las profundidades de la psique, y de ella proceden las bases simbólicas y espirituales de la [psicología transpersonal](/es/psicologia-transpersonal/) moderna.
+Al final de su vida, cuando en un congreso británico le preguntaron qué pensaba de la Sociedad Junguiana, Jung respondió secamente: *«Gracias a Dios, no soy junguiano»*. La psicología analítica nunca pretendió ser una iglesia rígida. Invita a explorar en primera persona las profundidades de la psique, y de ella proceden las bases simbólicas y espirituales de la [psicología transpersonal](/what-is-transpersonal-psychology/) moderna.
 
 ## Preguntas frecuentes
 

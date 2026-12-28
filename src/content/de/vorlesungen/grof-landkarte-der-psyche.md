@@ -5,7 +5,7 @@ credit: "Nach Vorlesungen von Kati Wortelkamp (Modul 5: 06.05.2025; Modul 6: 19.
 
 Die herkömmliche westliche Psychologie kennt vor allem zwei Bereiche: was wir seit der Geburt erinnern, und was wir aus der Kindheit vergessen oder verdrängt haben. Der Psychiater Stanislav Grof hat über mehr als sechzig Jahre Tausende Sitzungen in außergewöhnlichen Bewusstseinszuständen beobachtet und kam zu dem Schluss, dass diese Karte viel zu eng ist. Immer wieder durchlebten Menschen körperlich ihre eigene Geburt, aber auch Schicksale ihrer Ahnen, historische Schrecken, die Identifikation mit Tieren und mystische Einheit.
 
-Zusammen mit seiner verstorbenen Frau Christina Grof schuf er das [**Holotrope Atmen**](/de/holotropes-atmen/) und entwarf eine erweiterte Kartografie der menschlichen Psyche. Sie verbindet persönliches Trauma, biologische Geburt, Mythen und transpersonale Erfahrung zu einem stimmigen Ganzen.
+Zusammen mit seiner verstorbenen Frau Christina Grof schuf er das [**Holotrope Atmen**](/holotropic-breathwork-weekends/) und entwarf eine erweiterte Kartografie der menschlichen Psyche. Sie verbindet persönliches Trauma, biologische Geburt, Mythen und transpersonale Erfahrung zu einem stimmigen Ganzen.
 
 ## 1. Das Leben hinter der Landkarte: Prag, Maryland, Esalen und Holotropes Atmen
 
@@ -35,7 +35,7 @@ Traditionelle Kosmologien haben in vielen Kulturen genaue Beschreibungen dieses 
 >
 > *— Kati Wortelkamp (Stanislav Grof zitierend)*
 
-Bei modernen Nahtoderfahrungen zeigt sich eine ähnliche heilsame Wirkung: Menschen, die „sterben, bevor sie sterben“, verlieren meist ihre lähmende Todesangst und sind danach voller Dankbarkeit für das gewöhnliche Leben. Die westliche Tiefenpsychologie hat ihren Blick nur allmählich geweitet. Im 19. Jahrhundert verband Carl Gustav Carus das menschliche Bewusstsein mit der lebendigen Natur. Sigmund Freud verglich die Psyche mit einem Eisberg: Der Mensch beginnt als *Tabula rasa*, und unter der Oberfläche liegen die verdrängten Ängste und Wünsche der Kindheit. C. G. [Jungs](/de/vorlesungen/archetypen-jung/) Modell umfasst neben dem persönlichen auch das kollektive Unbewusste mit seinen universellen [Archetypen](/lectures/archetypes/).
+Bei modernen Nahtoderfahrungen zeigt sich eine ähnliche heilsame Wirkung: Menschen, die „sterben, bevor sie sterben“, verlieren meist ihre lähmende Todesangst und sind danach voller Dankbarkeit für das gewöhnliche Leben. Die westliche Tiefenpsychologie hat ihren Blick nur allmählich geweitet. Im 19. Jahrhundert verband Carl Gustav Carus das menschliche Bewusstsein mit der lebendigen Natur. Sigmund Freud verglich die Psyche mit einem Eisberg: Der Mensch beginnt als *Tabula rasa*, und unter der Oberfläche liegen die verdrängten Ängste und Wünsche der Kindheit. C. G. [Jungs](/lectures/analytical-psychology-c-g-jung/) Modell umfasst neben dem persönlichen auch das kollektive Unbewusste mit seinen universellen [Archetypen](/lectures/archetypes/).
 
 ## 3. Grofs dreiteilige Kartografie der Psyche
 

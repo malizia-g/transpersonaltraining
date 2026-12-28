@@ -3,7 +3,7 @@ faqHeading: "Häufige Fragen"
 credit: "Nach Vorlesungen von Samvedam B. Randles, Erik Andersen und Dr. Cathy Geils (Module 1, 6, 9 und 10: April 2024 – Juli 2026), EastWest Transpersonal Training."
 ---
 
-Viele Menschen kommen in die Psychotherapie, nachdem sie in Gesprächstherapie, [Meditation](/lectures/meditation-and-heart-based-therapy/) oder [Atemarbeit](/de/holotropes-atmen/) schon viel an ihrer persönlichen Geschichte gearbeitet haben. Sie merken, dass bestimmte Ängste, Blockaden in Beziehungen oder körperliche Symptome trotzdem bleiben. Oft liegt das daran, dass ein Mensch diese Last nicht nur für sich selbst trägt. Aus unbewusster Loyalität und Liebe übernehmen Nachkommen die ungelebte Trauer, Angst oder Schuld von Eltern, Großeltern oder ausgeschlossenen Vorfahren.
+Viele Menschen kommen in die Psychotherapie, nachdem sie in Gesprächstherapie, [Meditation](/lectures/meditation-and-heart-based-therapy/) oder [Atemarbeit](/holotropic-breathwork-weekends/) schon viel an ihrer persönlichen Geschichte gearbeitet haben. Sie merken, dass bestimmte Ängste, Blockaden in Beziehungen oder körperliche Symptome trotzdem bleiben. Oft liegt das daran, dass ein Mensch diese Last nicht nur für sich selbst trägt. Aus unbewusster Loyalität und Liebe übernehmen Nachkommen die ungelebte Trauer, Angst oder Schuld von Eltern, Großeltern oder ausgeschlossenen Vorfahren.
 
 Die Familienaufstellung arbeitet direkt mit diesen verborgenen Bindungen. Eine Familie oder das innere System eines Menschen wird im Raum aufgestellt, durch Stellvertreter in der Gruppe oder durch Bodenanker. So wird sichtbar und spürbar, was sonst unbewusst wirkt. Was verschwiegen wurde und erstarrt war, kann anerkannt werden, seinen Platz finden und wieder in Bewegung kommen. Die Lebenskraft kann dann nach vorn fließen, statt an die Vergangenheit gebunden zu bleiben.
 
@@ -31,7 +31,7 @@ Im Zentrum der Gruppenaufstellung steht ein Phänomen, das Albrecht Mahr, einer 
 
 In einer Gruppenaufstellung schildert die Klientin kurz die Fakten der Familiengeschichte und wählt Teilnehmende als Stellvertreter für sich selbst, für Familienmitglieder, Vorfahren oder abstrakte Elemente wie ein Symptom, ein erschütterndes Ereignis oder ein Gefühl. Die Leitenden arbeiten oft „verdeckt“ und sagen den Stellvertretern nicht, wen sie vertreten, damit keine Klischees darüber stören, wie sich eine Mutter, ein Vater oder ein Soldat zu fühlen hat. Weil die Stellvertreter die Geschichte nicht kennen, können sie sich ganz auf die Wahrnehmung ihres Körpers verlassen.
 
-In Anlehnung an die [transpersonale Psychologie](/de/transpersonale-psychologie/) und Rosemary Andersons Typologie der Intuition lassen sich mehrere Kanäle unterscheiden, über die Stellvertreter wahrnehmen:
+In Anlehnung an die [transpersonale Psychologie](/what-is-transpersonal-psychology/) und Rosemary Andersons Typologie der Intuition lassen sich mehrere Kanäle unterscheiden, über die Stellvertreter wahrnehmen:
 
 - **Sinnliche, kinästhetische und viszerale Wahrnehmung**: plötzliche Schwere, Übelkeit, Enge im Hals, kalte Hände, der Drang, sich zu kauern, abzuwenden oder zusammenzusinken, unwillkürliche Veränderungen des Atems.
 - **Systemische Raumwahrnehmung**: Wo jemand im Verhältnis zu anderen steht, sagt unmittelbar etwas über das System aus. Der Blick zum Boden kann auf eine unausgesprochene Verbindung zu Toten hinweisen; zwischen den Eltern zu stehen auf eine Dreiecksverstrickung; vor einem Elternteil zu stehen bringt das Kind in eine versorgende Rolle.

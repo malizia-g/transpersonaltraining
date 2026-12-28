@@ -5,7 +5,7 @@ credit: "Na podstawie wykładów Kati Wortelkamp (moduł 5: 06.05.2025; moduł 6
 
 Konwencjonalna psychologia zachodnia zajmuje się głównie dwiema sprawami: tym, co pamiętamy od narodzin, i tym, co z dzieciństwa zapomnieliśmy lub wyparliśmy. Psychiatra Stanislav Grof przez ponad sześćdziesiąt lat obserwował tysiące sesji w niezwykłych stanach świadomości i doszedł do wniosku, że ta mapa jest o wiele za wąska. Ludzie raz po raz przeżywali w ciele własne narodziny, a także dramaty przodków, grozę historii, utożsamienie ze zwierzętami czy mistyczną jedność.
 
-Razem ze swoją nieżyjącą już żoną Christiną Grof stworzył [**oddychanie holotropowe**](/pl/oddychanie-holotropowe/) i opracował rozszerzoną kartografię ludzkiej psychiki, która łączy w spójną całość osobistą traumę, biologiczne narodziny, mity i doświadczenie transpersonalne.
+Razem ze swoją nieżyjącą już żoną Christiną Grof stworzył [**oddychanie holotropowe**](/holotropic-breathwork-weekends/) i opracował rozszerzoną kartografię ludzkiej psychiki, która łączy w spójną całość osobistą traumę, biologiczne narodziny, mity i doświadczenie transpersonalne.
 
 ## 1. Życie za mapą: Praga, Maryland, Esalen i oddychanie holotropowe
 
@@ -35,7 +35,7 @@ Tradycyjne kosmologie zachowały w różnych kulturach drobiazgowe mapy drogi:
 >
 > *— Kati Wortelkamp (cytując Stanislava Grofa)*
 
-Podobny uzdrawiający wpływ mają współczesne doświadczenia z pogranicza śmierci: ludzie, którzy „umierają przed śmiercią”, zwykle tracą paraliżujący lęk przed śmiercią i wracają z głęboką wdzięcznością za zwykłe życie. Zachodnia psychologia głębi poszerzała swoje spojrzenie stopniowo. W XIX wieku Carl Gustav Carus łączył ludzką świadomość z żywą naturą. Zygmunt Freud porównywał psychikę do góry lodowej: rodzimy się jako *tabula rasa*, a pod powierzchnią gromadzą się wyparte lęki i pragnienia z dzieciństwa. W koncepcji C. G. [Junga](/pl/wyklady/archetypy-junga/) do nieświadomości osobistej doszła zbiorowa, w której mieszkają uniwersalne [archetypy](/lectures/archetypes/).
+Podobny uzdrawiający wpływ mają współczesne doświadczenia z pogranicza śmierci: ludzie, którzy „umierają przed śmiercią”, zwykle tracą paraliżujący lęk przed śmiercią i wracają z głęboką wdzięcznością za zwykłe życie. Zachodnia psychologia głębi poszerzała swoje spojrzenie stopniowo. W XIX wieku Carl Gustav Carus łączył ludzką świadomość z żywą naturą. Zygmunt Freud porównywał psychikę do góry lodowej: rodzimy się jako *tabula rasa*, a pod powierzchnią gromadzą się wyparte lęki i pragnienia z dzieciństwa. W koncepcji C. G. [Junga](/lectures/analytical-psychology-c-g-jung/) do nieświadomości osobistej doszła zbiorowa, w której mieszkają uniwersalne [archetypy](/lectures/archetypes/).
 
 ## 3. Trójdzielna kartografia psychiki Grofa
 

@@ -67,7 +67,7 @@ La vie a besoin des opposés : l'électricité a besoin d'un pôle positif et d
 
 Jung a consigné sa propre confrontation avec l'inconscient dans *Le Livre rouge*. Il a rempli des pages manuscrites de dialogues visionnaires et de mandalas éclatants, puis a gardé le manuscrit sous clé pendant des décennies. L'individuation concerne aussi les autres générations. Les Iroquois demandent à chaque génération de penser aux sept précédentes et aux sept suivantes, et le mot russe pour famille (*semya*) sonne comme « sept moi ». C'est pourquoi il faut couper le cordon ombilical émotionnel, pour ne pas transmettre aveuglément à ses enfants les schémas dont on a hérité.
 
-À la fin de sa vie, interrogé lors d'une conférence britannique sur ce qu'il pensait de la Société jungienne, Jung répondit sèchement : *« Dieu merci, je ne suis pas jungien. »* La psychologie analytique n'a jamais été conçue comme une Église rigide. Elle invite à explorer par soi-même les profondeurs de la psyché, et c'est d'elle que viennent les bases symboliques et spirituelles de la [psychologie transpersonnelle](/fr/psychologie-transpersonnelle/) moderne.
+À la fin de sa vie, interrogé lors d'une conférence britannique sur ce qu'il pensait de la Société jungienne, Jung répondit sèchement : *« Dieu merci, je ne suis pas jungien. »* La psychologie analytique n'a jamais été conçue comme une Église rigide. Elle invite à explorer par soi-même les profondeurs de la psyché, et c'est d'elle que viennent les bases symboliques et spirituelles de la [psychologie transpersonnelle](/what-is-transpersonal-psychology/) moderne.
 
 ## Questions fréquentes
 

@@ -5,7 +5,7 @@ credit: "Basado en clases de Kati Wortelkamp (módulo 5: 06/05/2025; módulo 6: 
 
 La psicología occidental convencional se ocupa sobre todo de dos cosas: lo que recordamos desde el nacimiento y lo que olvidamos o reprimimos de la infancia. El psiquiatra Stanislav Grof observó durante más de sesenta años miles de sesiones en estados de conciencia no ordinarios y llegó a la conclusión de que ese mapa era demasiado estrecho. Una y otra vez, las personas revivían en el cuerpo su propio nacimiento, y también dramas de sus antepasados, terrores históricos, la identificación con animales o la unidad mística.
 
-Junto con su difunta esposa Christina Grof, creó la [**respiración holotrópica**](/es/respiracion-holotropica/) y trazó una cartografía ampliada de la psique humana, que reúne en un todo coherente el trauma personal, el nacimiento biológico, los mitos y la experiencia transpersonal.
+Junto con su difunta esposa Christina Grof, creó la [**respiración holotrópica**](/holotropic-breathwork-weekends/) y trazó una cartografía ampliada de la psique humana, que reúne en un todo coherente el trauma personal, el nacimiento biológico, los mitos y la experiencia transpersonal.
 
 ## 1. La vida detrás del mapa: Praga, Maryland, Esalen y la respiración holotrópica
 
@@ -35,7 +35,7 @@ En muchas culturas se conservan descripciones detalladas de ese camino:
 >
 > *— Kati Wortelkamp (citando a Stanislav Grof)*
 
-En las experiencias cercanas a la muerte de hoy se observa un efecto parecido: quienes «mueren antes de morir» suelen perder su miedo paralizante a la muerte y vuelven profundamente agradecidos por la vida corriente. La psicología profunda occidental amplió su mirada poco a poco. En el siglo XIX, Carl Gustav Carus unió la conciencia humana con la naturaleza viva. Sigmund Freud comparó la psique con un iceberg: nacemos como una *tabula rasa* y bajo la superficie quedan los miedos y deseos reprimidos de la infancia. Por último, C. G. [Jung](/es/clases/arquetipos-de-jung/) añadió al inconsciente personal el colectivo, con sus [arquetipos](/lectures/archetypes/) universales.
+En las experiencias cercanas a la muerte de hoy se observa un efecto parecido: quienes «mueren antes de morir» suelen perder su miedo paralizante a la muerte y vuelven profundamente agradecidos por la vida corriente. La psicología profunda occidental amplió su mirada poco a poco. En el siglo XIX, Carl Gustav Carus unió la conciencia humana con la naturaleza viva. Sigmund Freud comparó la psique con un iceberg: nacemos como una *tabula rasa* y bajo la superficie quedan los miedos y deseos reprimidos de la infancia. Por último, C. G. [Jung](/lectures/analytical-psychology-c-g-jung/) añadió al inconsciente personal el colectivo, con sus [arquetipos](/lectures/archetypes/) universales.
 
 ## 3. La cartografía de la psique de Grof en tres dominios
 

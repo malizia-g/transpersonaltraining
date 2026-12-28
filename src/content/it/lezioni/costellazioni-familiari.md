@@ -3,7 +3,7 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulle lezioni di Samvedam B. Randles, Erik Andersen e della dott.ssa Cathy Geils (moduli 1, 6, 9 e 10: aprile 2024 – luglio 2026), EastWest Transpersonal Training."
 ---
 
-Molte persone arrivano in psicoterapia dopo aver già lavorato a lungo sulla propria storia personale, con la terapia della parola, la [meditazione](/it/lezioni/arka-dhyana-terapia-basata-sul-cuore/) o il [breathwork](/it/respirazione-olotropica/), e scoprono che certe ansie, certi blocchi nelle relazioni o certi sintomi nel corpo restano ostinatamente uguali. Quando uno schema resiste al lavoro individuale, spesso è perché la persona quel peso non lo porta solo per sé: per lealtà e per amore, senza saperlo, i discendenti si fanno carico di un dolore, di una paura o di una colpa che genitori, nonni o antenati esclusi non hanno potuto vivere.
+Molte persone arrivano in psicoterapia dopo aver già lavorato a lungo sulla propria storia personale, con la terapia della parola, la [meditazione](/lectures/meditation-and-heart-based-therapy/) o il [breathwork](/holotropic-breathwork-weekends/), e scoprono che certe ansie, certi blocchi nelle relazioni o certi sintomi nel corpo restano ostinatamente uguali. Quando uno schema resiste al lavoro individuale, spesso è perché la persona quel peso non lo porta solo per sé: per lealtà e per amore, senza saperlo, i discendenti si fanno carico di un dolore, di una paura o di una colpa che genitori, nonni o antenati esclusi non hanno potuto vivere.
 
 Le costellazioni familiari lavorano direttamente su questa architettura nascosta. Un sistema familiare o personale viene portato nello spazio fisico, con rappresentanti nel gruppo o con segnaposto sul pavimento, e così dinamiche che di solito agiscono fuori dalla consapevolezza diventano visibili e tangibili. Ciò che era congelato nel silenzio può essere riconosciuto, rimesso al suo posto e tornare a muoversi, e la forza vitale può scorrere in avanti senza restare legata al passato.
 
@@ -33,7 +33,7 @@ Al cuore delle costellazioni in gruppo c'è un fenomeno che uno dei primi facili
 
 In una costellazione di gruppo il cliente espone brevemente i fatti della storia familiare e sceglie alcuni partecipanti per rappresentare sé stesso, i familiari, gli antenati o elementi astratti come un sintomo, un evento destabilizzante o un'emozione. I facilitatori lavorano spesso «alla cieca», ovvero non dicono ai rappresentanti chi stanno rappresentando, così che gli stereotipi su cosa dovrebbero provare una madre, un padre o un soldato non interferiscano. Liberi dalle aspettative del racconto, i rappresentanti usano il proprio corpo come uno strumento di precisione.
 
-Partendo dalla [psicologia transpersonale](/it/psicologia-transpersonale/) e dalla tipologia dell'intuizione di Rosemary Anderson, si possono distinguere diversi canali attraverso cui si sviluppa la percezione dei rappresentanti:
+Partendo dalla [psicologia transpersonale](/what-is-transpersonal-psychology/) e dalla tipologia dell'intuizione di Rosemary Anderson, si possono distinguere diversi canali attraverso cui si sviluppa la percezione dei rappresentanti:
 
 - **Consapevolezza sensoriale, cinestesica e viscerale**: pesantezza improvvisa, nausea, nodo alla gola, mani fredde, impulso ad accovacciarsi, a voltarsi o a crollare, cambiamenti involontari del respiro.
 - **Consapevolezza spaziale sistemica**: la posizione di ciascuno rispetto agli altri ha subito un peso diagnostico. Guardare il pavimento può indicare un legame non detto con i morti, stare tra i genitori un coinvolgimento triangolare, mentre stare davanti a un genitore mette il figlio nel ruolo di chi si prende cura.
@@ -41,7 +41,7 @@ Partendo dalla [psicologia transpersonale](/it/psicologia-transpersonale/) e dal
 - **Risonanza attraverso le proprie ferite**: i rappresentanti vengono spesso scelti per ruoli che riecheggiano schemi della loro stessa linea familiare, come una corda di violoncello che vibra per simpatia quando un'altra suona la stessa nota.
 - **Conoscenza diretta, immagini e quiete spirituale**: frammenti di immagini, frasi spontanee, canti o un'ampia quiete a livello dell'anima (in termini cabalistici *ruach*, vento e spirito) emergono senza deduzione logica.
 
-Anche non sentire nulla, tra l'altro, è un dato sistemico prezioso, e così il vuoto o la disconnessione. Nelle famiglie segnate da guerra, shock o tabù l'intorpidimento è stato proprio il modo di sopravvivere, quindi un rappresentante o un osservatore che si sente assente o incapace di entrare in contatto spesso sta registrando la [dissociazione](/it/lezioni/alchimia-del-trauma-intuizione-dissociazione-guarigione/) iscritta nel sistema stesso.
+Anche non sentire nulla, tra l'altro, è un dato sistemico prezioso, e così il vuoto o la disconnessione. Nelle famiglie segnate da guerra, shock o tabù l'intorpidimento è stato proprio il modo di sopravvivere, quindi un rappresentante o un osservatore che si sente assente o incapace di entrare in contatto spesso sta registrando la [dissociazione](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) iscritta nel sistema stesso.
 
 ## Gli ordini dell'amore: leggi naturali dell'equilibrio sistemico
 

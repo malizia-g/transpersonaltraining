@@ -67,7 +67,7 @@ Trwający całe życie ruch ku psychicznej całości Jung nazwał **indywiduacj�
 
 Swoje spotkanie z nieświadomością Jung zapisał w *Czerwonej Księdze*. Zapełnił ręcznie zapisane strony wizyjnymi dialogami i barwnymi mandalami, a potem na dziesięciolecia zamknął rękopis pod kluczem. Indywiduacja dotyczy też innych pokoleń. U Irokezów każde pokolenie ma myśleć o siedmiu poprzednich i siedmiu następnych, a rosyjskie słowo oznaczające rodzinę (*siemja*) brzmi jak „siedem ja”. Dlatego trzeba przeciąć emocjonalną pępowinę, żeby odziedziczone wzorce nie przechodziły ślepo na dzieci.
 
-Pod koniec życia, zapytany na brytyjskiej konferencji, co myśli o Towarzystwie Jungowskim, Jung odpowiedział sucho: *„Dzięki Bogu, nie jestem jungistą”*. Psychologia analityczna nigdy nie miała być sztywnym kościołem. Zaprasza do osobistego poznawania głębi psychiki, a na jej symbolicznych i duchowych podstawach zbudowano współczesną [psychologię transpersonalną](/pl/psychologia-transpersonalna/).
+Pod koniec życia, zapytany na brytyjskiej konferencji, co myśli o Towarzystwie Jungowskim, Jung odpowiedział sucho: *„Dzięki Bogu, nie jestem jungistą”*. Psychologia analityczna nigdy nie miała być sztywnym kościołem. Zaprasza do osobistego poznawania głębi psychiki, a na jej symbolicznych i duchowych podstawach zbudowano współczesną [psychologię transpersonalną](/what-is-transpersonal-psychology/).
 
 ## Najczęstsze pytania
 

@@ -5,7 +5,7 @@ credit: "Basato sulle lezioni di Kati Wortelkamp (modulo 5: 06/05/2025; modulo 6
 
 La psicologia occidentale convenzionale disegna la mappa della mente intorno a due punti di riferimento: ciò che si ricorda dopo la nascita biologica e ciò che dell'infanzia è stato dimenticato o rimosso. Lo psichiatra Stanislav Grof ha osservato per oltre sessant'anni migliaia di sessioni in stati di coscienza non ordinari, e ne ha concluso che questa mappa è troppo stretta. Le persone rivivevano di continuo impronte fisiologiche vivissime della propria nascita, insieme a drammi degli antenati, terrori storici collettivi, identificazione con animali e unità mistica.
 
-Con la moglie Christina, oggi scomparsa, Grof ha creato la [**respirazione olotropica**](/it/respirazione-olotropica/) e ha costruito una cartografia allargata della psiche umana, che tiene insieme in un'unica cornice trauma personale, nascita biologica, mitologie delle culture e consapevolezza transpersonale.
+Con la moglie Christina, oggi scomparsa, Grof ha creato la [**respirazione olotropica**](/holotropic-breathwork-weekends/) e ha costruito una cartografia allargata della psiche umana, che tiene insieme in un'unica cornice trauma personale, nascita biologica, mitologie delle culture e consapevolezza transpersonale.
 
 ## 1. La vita dietro la mappa: Praga, il Maryland, Esalen e la respirazione olotropica
 
@@ -35,7 +35,7 @@ Le cosmologie tradizionali hanno conservato mappe del cammino molto precise:
 >
 > *Kati Wortelkamp (citando Stanislav Grof)*
 
-Le esperienze di pre-morte moderne mostrano lo stesso schema: chi «muore prima di morire» di solito perde la paura paralizzante della morte e torna profondamente grato per la vita di tutti i giorni. La psicologia del profondo occidentale, invece, ha allargato il suo sguardo solo a poco a poco. Si va dalla filosofia ottocentesca di Carl Gustav Carus, che legava la coscienza umana alla natura vivente, all'iceberg biografico e meccanico della *tabula rasa* di Sigmund Freud, con le sue paure e i suoi desideri infantili rimossi, fino all'inconscio personale e collettivo di C. G. [Jung](/it/lezioni/archetipi-junghiani/), popolato da [archetipi](/it/lezioni/archetipi-stati-olotropici-grof-coex-guarigione/) universali.
+Le esperienze di pre-morte moderne mostrano lo stesso schema: chi «muore prima di morire» di solito perde la paura paralizzante della morte e torna profondamente grato per la vita di tutti i giorni. La psicologia del profondo occidentale, invece, ha allargato il suo sguardo solo a poco a poco. Si va dalla filosofia ottocentesca di Carl Gustav Carus, che legava la coscienza umana alla natura vivente, all'iceberg biografico e meccanico della *tabula rasa* di Sigmund Freud, con le sue paure e i suoi desideri infantili rimossi, fino all'inconscio personale e collettivo di C. G. [Jung](/lectures/analytical-psychology-c-g-jung/), popolato da [archetipi](/lectures/archetypes/) universali.
 
 ## 3. La cartografia della psiche di Grof in tre ambiti
 
@@ -66,7 +66,7 @@ La zona perinatale fa da ponte tra la biografia personale e la memoria transpers
 
 ### L'ambito transpersonale
 
-Qui la coscienza attraversa i confini dello spazio, della pelle e del tempo lineare. Si apre agli schemi familiari degli antenati, al trauma storico collettivo (a volte rivissuto da culture del tutto estranee alle proprie origini), a drammi karmici, ai miti universali e alle divinità. Si apre anche alla **coscienza filogenetica**, che è il sentire fisicamente l'andatura e la forza delle spalle di un leone che caccia, o una memoria cellulare. Infine c'è l'**astrologia archetipica**, sviluppata con Richard Tarnas, che legge i cicli di Nettuno, Saturno, Plutone e Urano come sincronicità che riecheggiano le quattro [matrici perinatali](/it/lezioni/esperienza-perinatale-morte-e-rinascita/) dentro l'*Anima Mundi*, senza attribuire loro un ruolo di causa fisica.
+Qui la coscienza attraversa i confini dello spazio, della pelle e del tempo lineare. Si apre agli schemi familiari degli antenati, al trauma storico collettivo (a volte rivissuto da culture del tutto estranee alle proprie origini), a drammi karmici, ai miti universali e alle divinità. Si apre anche alla **coscienza filogenetica**, che è il sentire fisicamente l'andatura e la forza delle spalle di un leone che caccia, o una memoria cellulare. Infine c'è l'**astrologia archetipica**, sviluppata con Richard Tarnas, che legge i cicli di Nettuno, Saturno, Plutone e Urano come sincronicità che riecheggiano le quattro [matrici perinatali](/lectures/perinatal-matrices-death-and-rebirth/) dentro l'*Anima Mundi*, senza attribuire loro un ruolo di causa fisica.
 
 ## 4. I sistemi COEX: perché un unico filo emotivo attraversa tutta una vita
 

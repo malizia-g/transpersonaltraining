@@ -67,7 +67,7 @@ Das Leben braucht Gegensätze: Strom fließt zwischen Plus und Minus, Arten best
 
 Seine eigene Auseinandersetzung mit dem Unbewussten hielt Jung im *Roten Buch* fest: Er füllte handgeschriebene Seiten mit visionären Dialogen und leuchtenden Mandalas und schloss das Manuskript dann jahrzehntelang weg. Individuation betrifft auch die Generationen vor und nach uns. Bei den Irokesen soll jede Generation sieben Generationen zurück und sieben voraus denken, und das russische Wort für Familie (*semja*) klingt wie „sieben Ich“. Zur Individuation gehört deshalb, die emotionale Nabelschnur zu durchtrennen, damit wir ererbte Muster nicht blind an unsere Kinder weitergeben.
 
-Spät im Leben wurde Jung auf einer britischen Konferenz gefragt, was er von der Jungianischen Gesellschaft halte, und antwortete trocken: *„Gott sei Dank bin ich kein Jungianer.“* Die analytische Psychologie sollte nie eine starre Kirche sein. Sie lädt dazu ein, die Tiefen der Psyche selbst zu erfahren, und ist das symbolische und spirituelle Fundament der modernen [transpersonalen Psychologie](/de/transpersonale-psychologie/).
+Spät im Leben wurde Jung auf einer britischen Konferenz gefragt, was er von der Jungianischen Gesellschaft halte, und antwortete trocken: *„Gott sei Dank bin ich kein Jungianer.“* Die analytische Psychologie sollte nie eine starre Kirche sein. Sie lädt dazu ein, die Tiefen der Psyche selbst zu erfahren, und ist das symbolische und spirituelle Fundament der modernen [transpersonalen Psychologie](/what-is-transpersonal-psychology/).
 
 ## Häufige Fragen
 

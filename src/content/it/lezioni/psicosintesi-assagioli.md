@@ -3,7 +3,7 @@ faqHeading: "Domande frequenti"
 credit: "Basato sulle lezioni di Charlotte Kihl (modulo 6: 02/09/2025, 09/09/2025, 23/09/2025), EastWest Transpersonal Training."
 ---
 
-Molto prima che la [psicologia transpersonale](/it/psicologia-transpersonale/) diventasse una disciplina accademica, lo psichiatra Roberto Assagioli (1888–1974), psicoanalista della prima ora, intuì che la psicologia del profondo stava mappando solo metà della casa umana. Aveva studiato con Sigmund Freud e contribuito a portare la psicoanalisi in Italia, ma restò convinto che ridurre le motivazioni umane a pulsioni biologiche e traumi rimossi lasciasse le persone bloccate nella cantina della propria psiche.
+Molto prima che la [psicologia transpersonale](/what-is-transpersonal-psychology/) diventasse una disciplina accademica, lo psichiatra Roberto Assagioli (1888–1974), psicoanalista della prima ora, intuì che la psicologia del profondo stava mappando solo metà della casa umana. Aveva studiato con Sigmund Freud e contribuito a portare la psicoanalisi in Italia, ma restò convinto che ridurre le motivazioni umane a pulsioni biologiche e traumi rimossi lasciasse le persone bloccate nella cantina della propria psiche.
 
 > «La psicosintesi si interessa all'intero edificio. Cerchiamo di costruire un ascensore che permetta alla persona di accedere a ogni piano della sua personalità. Dopotutto, un edificio con solo il seminterrato è molto limitato. Vogliamo aprire la terrazza, dove si può prendere il sole o guardare le stelle.»
 >
@@ -19,7 +19,7 @@ Chi inizia una formazione tradizionale in psicosintesi trova spesso una sola fra
 >
 > *Charlotte Kihl*
 
-Altrettanto importante è la sua **praticità eclettica**. I professionisti usano con naturalezza il dialogo con il bambino interiore, il lavoro gestaltico con le sedie, la teoria dell'attaccamento, il [lavoro sul respiro](/it/respirazione-olotropica/), la mindfulness e l'immaginazione guidata, e non seguono un copione fisso, si adattano momento per momento a ciò che serve alla persona che hanno davanti. Assagioli teneva sulla scrivania dello studio una sola rosa, simbolo silenzioso di una crescita organica che si dispiega, come nella sua annotazione: *«Dall'eterno, attraverso il passato, nel presente, per il futuro.»*
+Altrettanto importante è la sua **praticità eclettica**. I professionisti usano con naturalezza il dialogo con il bambino interiore, il lavoro gestaltico con le sedie, la teoria dell'attaccamento, il [lavoro sul respiro](/holotropic-breathwork-weekends/), la mindfulness e l'immaginazione guidata, e non seguono un copione fisso, si adattano momento per momento a ciò che serve alla persona che hanno davanti. Assagioli teneva sulla scrivania dello studio una sola rosa, simbolo silenzioso di una crescita organica che si dispiega, come nella sua annotazione: *«Dall'eterno, attraverso il passato, nel presente, per il futuro.»*
 
 ## 2. L'ovoide: la mappa del territorio conscio e inconscio
 
@@ -31,7 +31,7 @@ Al centro della psicosintesi c'è il diagramma dell'**ovoide di Assagioli**. Va 
 4. **Il campo di coscienza (4):** tutto ciò che si vive ora, comprese sensazioni, immagini, stati d'animo passeggeri, desideri e giudizi. La terapia mira ad allargare questo cerchio centrale con la presenza consapevole.
 5. **L'io cosciente o «io» (5):** il punto puro, senza contenuti, di consapevolezza e volontà che sta tranquillo al centro del campo. Osserva, sceglie e coordina senza farsi travolgere dalle tempeste di passaggio.
 6. **Il Sé superiore o transpersonale (6):** posto al vertice, dove il personale incontra l'universale, non toccato dal trauma. È la fonte immortale di saggezza e amore da cui l'«io» personale si riflette nella personalità di ogni giorno.
-7. **L'inconscio collettivo (7):** circonda l'intero ovoide e contiene il patrimonio culturale condiviso dell'umanità, gli [archetipi](/it/lezioni/archetipi-stati-olotropici-grof-coex-guarigione/), la saggezza collettiva e l'ombra collettiva.
+7. **L'inconscio collettivo (7):** circonda l'intero ovoide e contiene il patrimonio culturale condiviso dell'umanità, gli [archetipi](/lectures/archetypes/), la saggezza collettiva e l'ombra collettiva.
 
 Seguire dove si muove una sessione dentro l'ovoide aiuta il clinico a tenere la terapia in equilibrio. Da una parte impedisce di scavalcare il trauma infantile per inseguire gli stati elevati del supercosciente, dall'altra ricorda che anche le storie di sintomi non risolti portano il desiderio dell'anima di un significato più ampio.
 
@@ -45,12 +45,12 @@ La sofferenza quotidiana si intensifica quando la consapevolezza si incolla del 
 
 La psicosintesi distingue tre identità: il **falso sé**, fatto di maschere condizionate e ruoli difensivi; il **sé attuale**, ovvero una percezione onesta delle proprie capacità e dei propri limiti di oggi; e il **sé futuro** o **modello ideale**, una visione ispirante e realistica che guida la crescita.
 
-Per sciogliere la fusione ipnotica con i ruoli passeggeri Assagioli ideò la sua classica [meditazione](/it/lezioni/arka-dhyana-terapia-basata-sul-cuore/) del mattino, pensata come un «secondo risveglio» simbolico quotidiano. Procede in due passi:
+Per sciogliere la fusione ipnotica con i ruoli passeggeri Assagioli ideò la sua classica [meditazione](/lectures/meditation-and-heart-based-therapy/) del mattino, pensata come un «secondo risveglio» simbolico quotidiano. Procede in due passi:
 
 1. **Disidentificazione (*«Ho..., non sono...»*):** si afferma lentamente, una cosa dopo l'altra, *«Ho un corpo, ma non sono il mio corpo»*, che vuol dire onorare il corpo come strumento d'azione senza far coincidere il proprio valore con la malattia o la stanchezza; *«Ho delle emozioni, ma non sono le mie emozioni»*, cioè osservare rabbia o tristezza che salgono e passano come il tempo atmosferico; *«Ho una mente, ma non sono la mia mente»*, ovvero riconoscere i pensieri come strumenti mutevoli che spesso non obbediscono.
 2. **Autoidentificazione (*«Sono un centro di pura autocoscienza e di volontà»*):** si riposa in ciò che resta quando ogni contenuto passeggero si fa da parte, un testimone stabile, capace di osservare, armonizzare e scegliere liberamente, spesso ancorato a un simbolo o a un'immagine interiore personale.
 
-C'è però una precauzione clinica che i facilitatori esperti tengono presente. Con clienti inclini alla [dissociazione](/it/lezioni/alchimia-del-trauma-intuizione-dissociazione-guarigione/) da trauma, dire con leggerezza *«Non sono il mio corpo»* può innescare un distacco difensivo, se la frase non è accompagnata con cura da radicamento somatico, respiro lento e chiara presenza corporea. Ben radicata, invece, la disidentificazione è l'esatto opposto dell'intorpidimento, perché apre una chiarezza amorevole e spaziosa dentro l'esperienza vissuta.
+C'è però una precauzione clinica che i facilitatori esperti tengono presente. Con clienti inclini alla [dissociazione](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) da trauma, dire con leggerezza *«Non sono il mio corpo»* può innescare un distacco difensivo, se la frase non è accompagnata con cura da radicamento somatico, respiro lento e chiara presenza corporea. Ben radicata, invece, la disidentificazione è l'esatto opposto dell'intorpidimento, perché apre una chiarezza amorevole e spaziosa dentro l'esperienza vissuta.
 
 ## 4. La volontà: dalla costrizione al direttore d'orchestra
 

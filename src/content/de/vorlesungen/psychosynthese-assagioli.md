@@ -3,7 +3,7 @@ faqHeading: "Häufige Fragen"
 credit: "Nach Vorlesungen von Charlotte Kihl (Modul 6: 02.09.2025, 09.09.2025, 23.09.2025), EastWest Transpersonal Training."
 ---
 
-Lange bevor die [transpersonale Psychologie](/de/transpersonale-psychologie/) zu einer akademischen Disziplin wurde, spürte der italienische Psychiater und frühe Psychoanalytiker Roberto Assagioli (1888–1974), dass die damalige Tiefenpsychologie nur die Hälfte des Hauses kannte. Er hatte bei Sigmund Freud gelernt und half, die Psychoanalyse nach Italien zu bringen. Zugleich war er überzeugt: Wer den Menschen nur aus Trieben und verdrängtem Trauma erklärt, sperrt ihn in den Keller seiner eigenen Psyche.
+Lange bevor die [transpersonale Psychologie](/what-is-transpersonal-psychology/) zu einer akademischen Disziplin wurde, spürte der italienische Psychiater und frühe Psychoanalytiker Roberto Assagioli (1888–1974), dass die damalige Tiefenpsychologie nur die Hälfte des Hauses kannte. Er hatte bei Sigmund Freud gelernt und half, die Psychoanalyse nach Italien zu bringen. Zugleich war er überzeugt: Wer den Menschen nur aus Trieben und verdrängtem Trauma erklärt, sperrt ihn in den Keller seiner eigenen Psyche.
 
 > „Die Psychosynthese interessiert sich für das ganze Gebäude. Wir versuchen, einen Aufzug zu bauen, der einem Menschen Zugang zu jeder Ebene seiner Persönlichkeit gibt. Ein Gebäude, das nur einen Keller hat, ist schließlich sehr begrenzt. Wir wollen die Terrasse öffnen, auf der man sich sonnen oder die Sterne betrachten kann.“
 >
@@ -19,7 +19,7 @@ Wer eine klassische Ausbildung in Psychosynthese beginnt, sieht oft einen einzig
 >
 > *— Charlotte Kihl*
 
-Ebenso wichtig ist ihre **eklektische Praxisnähe**. Praktizierende nutzen den Dialog mit dem inneren Kind, die Stuhlarbeit aus der Gestalttherapie, die Bindungstheorie, [Atemarbeit](/de/holotropes-atmen/), Achtsamkeit und geführte Imagination. Sie folgen keinem festen Ablauf, sondern richten sich danach, was ihr Gegenüber gerade braucht. Auf dem Schreibtisch in Assagiolis Praxis stand eine einzelne Rose als Sinnbild des natürlichen Wachstums. Dazu passt seine Notiz: *„Aus dem Ewigen, durch die Vergangenheit, in der Gegenwart, für die Zukunft.“*
+Ebenso wichtig ist ihre **eklektische Praxisnähe**. Praktizierende nutzen den Dialog mit dem inneren Kind, die Stuhlarbeit aus der Gestalttherapie, die Bindungstheorie, [Atemarbeit](/holotropic-breathwork-weekends/), Achtsamkeit und geführte Imagination. Sie folgen keinem festen Ablauf, sondern richten sich danach, was ihr Gegenüber gerade braucht. Auf dem Schreibtisch in Assagiolis Praxis stand eine einzelne Rose als Sinnbild des natürlichen Wachstums. Dazu passt seine Notiz: *„Aus dem Ewigen, durch die Vergangenheit, in der Gegenwart, für die Zukunft.“*
 
 ## 2. Das Ei-Diagramm: eine Landkarte des bewussten und unbewussten Raums
 
