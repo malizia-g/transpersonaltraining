@@ -3,22 +3,24 @@
    page ends with. Page fields come from its front matter; the text from
    src/content/<article>; the fixed strings from src/_data/i18n.js. #}
 {% set L = i18n[lang] %}
-{% set doc = article | translatedArticle(lang) %}
+{% set doc = article | translatedArticle(lang, pageAuthors) %}
 {% include "detail-hero.njk" %}
 
 <div class="bg-[color:var(--c-paper-card)] border-b border-[color:var(--c-line)]">
     <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-10 text-sm text-[color:var(--c-body-dim)]">
         <p class="max-w-3xl leading-relaxed">{{ L.notice.translated }} <a href="{{ '/lectures-schedule/' | url }}" hreflang="en" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.notice.lectures }}</a> {{ L.notice.live }} <a href="{{ '/schedule/' | url }}" hreflang="en" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.notice.seminars }}</a> {{ L.notice.languages }}</p>
-        <a href="{{ translationOf | url }}" hreflang="en" class="shrink-0 font-medium text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.readInEnglish }}</a>
+        {% if translationOf %}<a href="{{ translationOf | url }}" hreflang="en" class="shrink-0 font-medium text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ L.readInEnglish }}</a>{% endif %}
     </div>
 </div>
 
 <section class="py-16 md:py-20 bg-[color:var(--c-paper-hi)]">
     <div class="container mx-auto px-6">
         <div class="{% if showWeekends %}max-w-6xl grid lg:grid-cols-[1fr_minmax(0,320px)] gap-10 lg:gap-14 items-start{% else %}max-w-4xl{% endif %} mx-auto">
-            <article class="min-w-0 detail-prose weekend-prose">
+            <article class="min-w-0 detail-prose {{ 'weekend-prose' if doc.sections.length else 'lecture-article' }}">
                 {{ doc.openHtml | safe }}
                 {% if doc.foldTitle %}<h2>{{ doc.foldTitle }}</h2>{% endif %}
+                {% if doc.creditHtml %}<p class="lecture-article-credit">{{ doc.creditHtml | safe }}</p>{% endif %}
+                {% if doc.sections.length %}
                 <div class="mt-10 divide-y divide-[color:var(--c-line)] border-y border-[color:var(--c-line)]">
                     {%- for s in doc.sections %}
                     <details id="{{ s.id }}" class="group scroll-mt-24">
@@ -60,6 +62,7 @@
                         openFromHash();
                     })();
                 </script>
+                {% endif %}
             </article>
 
             {% if showWeekends %}
@@ -91,6 +94,22 @@
         </div>
     </div>
 </section>
+
+{% set more = collections.translatedPages | relatedPages(page.url, lang, related) %}
+{% if more.length %}
+<nav aria-labelledby="more-articles" class="py-12 md:py-16 bg-[color:var(--c-paper-card)] border-t border-[color:var(--c-line)]">
+    <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 id="more-articles" class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)] mb-6">{{ L.more }}</h2>
+            <ul class="grid sm:grid-cols-2 gap-x-10 gap-y-3">
+                {% for p in more %}
+                <li><a href="{{ p.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ p.name }}</a></li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</nav>
+{% endif %}
 
 <section class="py-16 md:py-20 bg-[color:var(--c-deep)] text-[color:var(--c-on-dark-2)]">
     <div class="container mx-auto px-6">

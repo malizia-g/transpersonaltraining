@@ -92,6 +92,11 @@ module.exports = {
     alt: {
       en: 'Drawing in a circle: on one side a cracked grey face with a weeping eye, on the other flowing bands of bright colour',
       it: 'Disegno in un cerchio: da un lato un volto grigio e screpolato con un occhio che piange, dall\'altro nastri di colori vivaci',
+      de: 'Zeichnung in einem Kreis: auf der einen Seite ein graues, rissiges Gesicht mit einem weinenden Auge, auf der anderen leuchtende Farbbänder',
+      es: 'Dibujo en un círculo: a un lado un rostro gris y agrietado con un ojo que llora, al otro cintas de colores vivos',
+      fr: 'Dessin dans un cercle : d’un côté un visage gris et craquelé avec un œil qui pleure, de l’autre des rubans de couleurs vives',
+      pl: 'Rysunek w kręgu: po jednej stronie szara, popękana twarz z płaczącym okiem, po drugiej wstęgi żywych kolorów',
+      ru: 'Рисунок в круге: с одной стороны серое потрескавшееся лицо с плачущим глазом, с другой — ленты ярких цветов',
     },
   },
   '/lectures/biotransenergetics/': {
@@ -109,6 +114,11 @@ module.exports = {
     alt: {
       en: 'Drawing: small figures linked by arrows, a hand, a brain that becomes roots, a tree and a string of coloured beads',
       it: 'Disegno: piccole figure unite da frecce, una mano, un cervello che diventa radici, un albero e una collana di perle colorate',
+      de: 'Zeichnung: kleine, durch Pfeile verbundene Figuren, eine Hand, ein Gehirn, das zu Wurzeln wird, ein Baum und eine Kette bunter Perlen',
+      es: 'Dibujo: pequeñas figuras unidas por flechas, una mano, un cerebro que se convierte en raíces, un árbol y un collar de cuentas de colores',
+      fr: 'Dessin : de petites figures reliées par des flèches, une main, un cerveau qui devient racines, un arbre et un collier de perles colorées',
+      pl: 'Rysunek: małe postacie połączone strzałkami, dłoń, mózg przechodzący w korzenie, drzewo i sznur kolorowych koralików',
+      ru: 'Рисунок: маленькие фигуры, соединённые стрелками, рука, мозг, переходящий в корни, дерево и нить цветных бусин',
     },
   },
   '/lectures/regression-therapy/': {
@@ -125,6 +135,11 @@ module.exports = {
     alt: {
       en: 'Painting in a circle: several faces merged into one, a hand at the mouth and another hand in a violet cloud',
       it: 'Dipinto in un cerchio: più volti fusi in uno solo, una mano alla bocca e un\'altra mano in una nuvola viola',
+      de: 'Gemälde in einem Kreis: mehrere Gesichter, zu einem verschmolzen, eine Hand am Mund und eine weitere Hand in einer violetten Wolke',
+      es: 'Pintura en un círculo: varios rostros fundidos en uno solo, una mano en la boca y otra mano en una nube violeta',
+      fr: 'Peinture dans un cercle : plusieurs visages fondus en un seul, une main sur la bouche et une autre dans un nuage violet',
+      pl: 'Obraz w kręgu: kilka twarzy zlanych w jedną, dłoń przy ustach i druga dłoń w fioletowej chmurze',
+      ru: 'Картина в круге: несколько лиц, слитых в одно, рука у рта и другая рука в фиолетовом облаке',
     },
   },
 
@@ -269,6 +284,11 @@ module.exports = {
     alt: {
       en: 'Drawing, detail: red spheres joined by fine threads to one centre',
       it: 'Disegno, particolare: sfere rosse unite da fili sottili a un unico centro',
+      de: 'Zeichnung, Ausschnitt: rote Kugeln, durch feine Fäden mit einer Mitte verbunden',
+      es: 'Dibujo, detalle: esferas rojas unidas por hilos finos a un único centro',
+      fr: 'Dessin, détail : des sphères rouges reliées par des fils fins à un même centre',
+      pl: 'Rysunek, fragment: czerwone kule połączone cienkimi nićmi z jednym środkiem',
+      ru: 'Рисунок, фрагмент: красные сферы, соединённые тонкими нитями с одним центром',
     },
   },
   '/lectures/strategy-of-holotropic-breathwork-sessions/': {

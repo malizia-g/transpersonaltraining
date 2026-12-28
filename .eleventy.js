@@ -71,6 +71,14 @@ module.exports = function(eleventyConfig) {
     }
     return translations;
   });
+  // The pages of src/<lang>/, in the order their front matter gives.
+  eleventyConfig.addCollection('translatedPages', (api) => api.getAll().filter((p) => p.data.article && p.data.lang && p.data.lang !== 'en')
+    .sort((a, b) => (a.data.order || 0) - (b.data.order || 0) || a.url.localeCompare(b.url)));
+  // Links to other pages in the same language. A page with `related` (their
+  // `order` numbers) shows those and the two main pages, any other page shows all.
+  eleventyConfig.addFilter('relatedPages', (pages, url, lang, related) => pages
+    .filter((p) => p.data.lang === lang && p.url !== url && (!related || !p.data.order || related.includes(p.data.order)))
+    .map((p) => ({ url: p.url, name: p.data.crumbName })));
   eleventyConfig.addFilter('translationsOf', (url) => translations[url] || []);
   eleventyConfig.addFilter('t', (text, lang) => {
     if (!lang || lang === 'en') return text;
@@ -78,7 +86,7 @@ module.exports = function(eleventyConfig) {
     if (!translated) throw new Error(`src/_data/i18n.js: no "${lang}" translation for "${text}"`);
     return translated;
   });
-  eleventyConfig.addFilter('translatedArticle', (file, lang) => translatedArticle.render(file, lang, md));
+  eleventyConfig.addFilter('translatedArticle', (file, lang, authors) => translatedArticle.render(file, lang, md, authors));
   // { start, end } → "28–31 gennaio 2027"
   eleventyConfig.addFilter('localRange', (range, lang) => {
     const { months, dayMark = '', dateJoin = ' ' } = i18n[lang];
