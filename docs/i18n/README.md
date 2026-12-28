@@ -51,10 +51,10 @@ languages lectures and seminars are held in, the links lead to the English pages
 | `/it/lezioni/psichedelici-stati-espansi-e-terapia/` | `/lectures/psychedelics-in-therapy/` | `src/content/it/lezioni/psichedelici-stati-espansi-e-terapia.md` |
 | `/it/lezioni/psicopatologia-transpersonale-carnefice-vittima/` | `/lectures/psychopathology-transpersonal-view/` | `src/content/it/lezioni/psicopatologia-transpersonale-carnefice-vittima.md` |
 | `/it/lezioni/psicosintesi-assagioli/` | `/lectures/psychosynthesis/` | `src/content/it/lezioni/psicosintesi-assagioli.md` |
-| `/it/lezioni/risveglio-kundalini/` | none yet | `src/content/it/lezioni/risveglio-kundalini.md` |
+| `/it/lezioni/risveglio-kundalini/` | `/lectures/kundalini-awakening/` | `src/content/it/lezioni/risveglio-kundalini.md` |
 | `/it/lezioni/stati-olotropici-di-coscienza-potenziale-guarigione/` | `/lectures/holotropic-states-of-consciousness/` | `src/content/it/lezioni/stati-olotropici-di-coscienza-potenziale-guarigione.md` |
 | `/it/lezioni/strategia-respirazione-olotropica/` | `/lectures/strategy-of-holotropic-breathwork-sessions/` | `src/content/it/lezioni/strategia-respirazione-olotropica.md` |
-| `/it/lezioni/tenere-lo-spazio-holding-space/` | none yet | `src/content/it/lezioni/tenere-lo-spazio-holding-space.md` |
+| `/it/lezioni/tenere-lo-spazio-holding-space/` | `/lectures/holding-space/` | `src/content/it/lezioni/tenere-lo-spazio-holding-space.md` |
 | `/it/lezioni/terapia-della-gestalt-lavoro-con-le-sedie/` | `/lectures/gestalt-chair-work/` | `src/content/it/lezioni/terapia-della-gestalt-lavoro-con-le-sedie.md` |
 | `/it/lezioni/terapia-orientata-al-processo-corpo-sognante-canali-soglie/` | `/lectures/process-oriented-therapy/` | `src/content/it/lezioni/terapia-orientata-al-processo-corpo-sognante-canali-soglie.md` |
 | `/it/lezioni/terapia-regressiva-ipnosi-lavoro-ancestrale-somatico/` | `/lectures/regression-therapy/` | `src/content/it/lezioni/terapia-regressiva-ipnosi-lavoro-ancestrale-somatico.md` |
