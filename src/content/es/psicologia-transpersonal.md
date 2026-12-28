@@ -90,7 +90,7 @@ La psicología transpersonal se apoya en los enfoques convencionales. Valora, po
 
 ## La terapia transpersonal en la práctica: métodos y técnicas
 
-> «En mi opinión, la psicoterapia transpersonal es el enfoque psicoterapéutico que utiliza los estados de conciencia de forma intencionada, dentro de un marco terapéutico que debería ser transpersonal».
+> «En mi opinión, la psicoterapia transpersonal es el enfoque psicoterapéutico que utiliza los estados de conciencia de forma intencionada […] dentro de un marco terapéutico que debería ser transpersonal».
 >
 > [*Gabriel Fernandez-Borsot, PhD*](/teachers/gabriel-fernandez-borsot/)
 

@@ -90,7 +90,7 @@ Die transpersonale Psychologie baut auf den etablierten Ansätzen auf. Die kogni
 
 ## Transpersonale Therapie in der Praxis: Methoden und Techniken
 
-> „Meiner Ansicht nach ist transpersonale Psychotherapie der psychotherapeutische Ansatz, der Bewusstseinszustände gezielt in einem therapeutischen Rahmen nutzt, der transpersonal sein sollte.“
+> „Meiner Ansicht nach ist transpersonale Psychotherapie der psychotherapeutische Ansatz, der Bewusstseinszustände gezielt […] in einem therapeutischen Rahmen nutzt, der transpersonal sein sollte.“
 >
 > [*Gabriel Fernandez-Borsot, PhD*](/teachers/gabriel-fernandez-borsot/)
 
