@@ -51,6 +51,21 @@
                 </a>
                 {% endif %}
 
+                {# ── Info sheet (PDF), see _data/seminarFlyers.js ── #}
+                {% if v and s.range and not s.isPast %}
+                {% for flyer in seminarFlyers %}
+                {% if flyer.venue == v.key and s.range.start.slice(0, 7) == flyer.month %}
+                <a href="{{ flyer.file | url }}" download class="group mt-8 flex items-start gap-4 p-5 bg-[color:var(--c-paper-card)] border border-[color:var(--c-line)] hover:border-[color:var(--c-acc)] transition-colors">
+                    <i data-lucide="file-down" class="w-6 h-6 text-[color:var(--c-sec)] flex-shrink-0 mt-0.5"></i>
+                    <span>
+                        <span class="block font-serif text-lg font-bold text-[color:var(--c-heading)] group-hover:text-[color:var(--c-link)]">Download the seminar info sheet (PDF)</span>
+                        <span class="block text-sm text-[color:var(--c-body)] mt-1">{{ flyer.note }}</span>
+                    </span>
+                </a>
+                {% endif %}
+                {% endfor %}
+                {% endif %}
+
                 {# ── Getting there ── #}
                 <h2 id="getting-there" class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)] mt-12 mb-4">Getting there</h2>
                 {% if v and v.arrival %}
