@@ -29,6 +29,6 @@ module.exports = [
     month: '2027-04',
     file: `${DIR}rainer-pervoeltz-the-central-2027.pdf`,
     note: 'The four days with Rainer Pervöltz, 8–11 April: his approach, costs and how to get there.',
-    home: { title: 'Holotropic Breathwork + Transpersonal Consciousness Work: The Central', price: '€550 for 8–11 April, plus board and lodging', leaders: 'Rainer Pervöltz (8–11 April)' },
+    home: { title: 'Holotropic Breathwork + Transpersonal Consciousness Work: The Central', price: '€550, plus board and lodging', leaders: 'Rainer Pervöltz (8–11 April)' },
   },
 ];
