@@ -95,7 +95,7 @@ Znajomość systemów COEX pomaga bezpieczniej pracować klinicznie i towarzyszy
 - **Pozostań uziemiony wobec projekcji:** ponieważ nieświadome napięcie COEX łatwo kieruje się na zewnątrz, oddychający może nagle zobaczyć w terapeucie albo sitterze napastnika lub zaniedbującego rodzica. Uziemiony facylitator nie broni się i nie daje się wciągnąć w dawną rolę. Pozostaje tym, kim jest dzisiaj, i daje spokojne, pewne oparcie. Dzięki temu możliwe staje się nowe, korygujące doświadczenie.
 - **Dokończ i wyraź wyłaniającą się energię:** wydobycie stłumionego głosu przez otwarte gardło pomaga uwolnić zablokowane przerażenie czy gniew. Zanim ktoś wróci do domu, warto spokojnie zapytać, jak się czuje, i upewnić się, że to, co się otworzyło, znalazło wyraz, a on sam znów czuje się stabilnie.
 
-> „Nie daj się wmanewrować w role, które powtarzają pierwotną sytuację. Gdy ludzie krzyczą na ciebie podczas sesji, nie bierz tego do siebie: widzą kogoś ze starego wzorca”.
+> „Nie daj się wmanewrować w role, które powtarzają pierwotną sytuację. […] Gdy ludzie krzyczą na ciebie podczas sesji, nie bierz tego do siebie: widzą kogoś ze starego wzorca”.
 >
 > *— Kati Wortelkamp*
 

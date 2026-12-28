@@ -95,7 +95,7 @@ Connaître les systèmes COEX aide à travailler avec plus de sécurité, en cli
 - **Rester ancré face à la projection :** parce que la tension inconsciente d'un COEX se tourne facilement vers l'extérieur, la personne qui respire peut soudain voir dans le thérapeute ou l'accompagnant un agresseur ou un parent négligent. Un facilitateur ancré ne se défend pas et ne se laisse pas non plus entraîner dans l'ancien rôle. Il reste qui il est aujourd'hui et offre un soutien calme et fiable. Une expérience nouvelle, réparatrice, devient alors possible.
 - **Achever et exprimer l'énergie qui émerge :** laisser sortir, gorge ouverte, les sons retenus aide à libérer la terreur ou la rage bloquées. Avant que la personne rentre chez elle, on prend le temps de lui demander comment elle va et de vérifier que ce qui s'est ouvert a pu s'exprimer et qu'elle se sent de nouveau stable.
 
-> « Ne vous laissez pas manipuler au point d'endosser des rôles qui répètent la situation d'origine. Quand on vous crie dessus pendant une séance, ne le prenez pas personnellement : les gens voient quelqu'un de l'ancien schéma. »
+> « Ne vous laissez pas manipuler au point d'endosser des rôles qui répètent la situation d'origine. […] Quand on vous crie dessus pendant une séance, ne le prenez pas personnellement : les gens voient quelqu'un de l'ancien schéma. »
 >
 > *— Kati Wortelkamp*
 

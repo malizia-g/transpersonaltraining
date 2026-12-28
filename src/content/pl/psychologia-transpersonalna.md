@@ -90,7 +90,7 @@ Psychologia transpersonalna opiera się na dorobku głównego nurtu. Ceni na prz
 
 ## Terapia transpersonalna w praktyce: metody i techniki
 
-> „Moim zdaniem psychoterapia transpersonalna to podejście psychoterapeutyczne, które celowo wykorzystuje stany świadomości w ramach terapeutycznych, a ramy te powinny być transpersonalne”.
+> „Moim zdaniem psychoterapia transpersonalna to podejście psychoterapeutyczne, które celowo wykorzystuje stany świadomości […] w ramach terapeutycznych, a ramy te powinny być transpersonalne”.
 >
 > [*Gabriel Fernandez-Borsot, PhD*](/teachers/gabriel-fernandez-borsot/)
 

@@ -90,7 +90,7 @@ La psychologie transpersonnelle s'appuie sur les approches classiques. Elle appr
 
 ## La thérapie transpersonnelle en pratique : méthodes et techniques
 
-> « À mon sens, la psychothérapie transpersonnelle est l'approche psychothérapeutique qui utilise les états de conscience de façon délibérée, dans un cadre thérapeutique qui devrait être transpersonnel. »
+> « À mon sens, la psychothérapie transpersonnelle est l'approche psychothérapeutique qui utilise les états de conscience de façon délibérée […] dans un cadre thérapeutique qui devrait être transpersonnel. »
 >
 > [*Gabriel Fernandez-Borsot, PhD*](/teachers/gabriel-fernandez-borsot/)
 

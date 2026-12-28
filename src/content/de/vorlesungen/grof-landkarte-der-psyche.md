@@ -95,7 +95,7 @@ Wer COEX-Systeme versteht, kann in der klinischen Arbeit und als Sitter beim Hol
 - **Unter Projektion geerdet bleiben:** Weil unbewusste COEX-Spannung sich leicht nach außen richtet, kann die atmende Person in der Therapeutin oder im Sitter plötzlich einen Angreifer oder vernachlässigenden Elternteil sehen. Geerdete Begleitende verteidigen sich dann nicht und lassen sich auch nicht in die alte Rolle drängen. Sie bleiben, wer sie heute sind, und geben ruhige, verlässliche Unterstützung. So wird eine neue, korrigierende Erfahrung möglich.
 - **Auftauchende Energie vollenden und ausdrücken:** Wer ermutigt wird, zurückgehaltene Laute mit offener Kehle herauszulassen, kann blockiertes Entsetzen oder Wut lösen. Sorgfältiges Nachfragen stellt sicher, dass ein neu geöffnetes COEX-System genug Ausdruck gefunden hat und die Person wieder geerdet ist, bevor sie nach Hause fährt.
 
-> „Lass dich nicht in Rollen hineinmanipulieren, die die ursprüngliche Situation wiederholen. Wenn du in einer Sitzung angeschrien wirst, nimm es nicht persönlich: Die Menschen sehen jemanden aus dem alten Muster.“
+> „Lass dich nicht in Rollen hineinmanipulieren, die die ursprüngliche Situation wiederholen. […] Wenn du in einer Sitzung angeschrien wirst, nimm es nicht persönlich: Die Menschen sehen jemanden aus dem alten Muster.“
 >
 > *— Kati Wortelkamp*
 

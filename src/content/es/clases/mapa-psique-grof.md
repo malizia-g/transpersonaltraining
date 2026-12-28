@@ -95,7 +95,7 @@ Conocer los sistemas COEX ayuda a trabajar con más seguridad en la clínica y a
 - **Mantenerse enraizado ante la proyección:** como la tensión inconsciente de un COEX se vuelca fácilmente hacia fuera, quien respira puede ver de pronto en el terapeuta o en el acompañante a un agresor o a un padre negligente. El facilitador enraizado no se defiende ni se deja arrastrar al viejo papel. Sigue siendo quien es hoy y ofrece un apoyo tranquilo y fiable, y eso permite vivir una experiencia nueva y reparadora.
 - **Completar y expresar la energía que surge:** dejar salir con la garganta abierta los sonidos contenidos ayuda a liberar el terror o la rabia bloqueados. Antes de que la persona vuelva a casa, conviene preguntarle con calma cómo está y comprobar que lo que se ha abierto ha podido expresarse y que vuelve a sentirse estable.
 
-> «No te dejes manipular para asumir papeles que repiten la situación original. Cuando te griten en una sesión, no te lo tomes como algo personal: están viendo a alguien del viejo patrón».
+> «No te dejes manipular para asumir papeles que repiten la situación original. […] Cuando te griten en una sesión, no te lo tomes como algo personal: están viendo a alguien del viejo patrón».
 >
 > *— Kati Wortelkamp*
 
