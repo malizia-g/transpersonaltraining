@@ -111,8 +111,18 @@
 </nav>
 {% endif %}
 
-<section class="py-16 md:py-20 bg-[color:var(--c-deep)] text-[color:var(--c-on-dark-2)]">
-    <div class="container mx-auto px-6">
+{# The closing band sits on the picture of the page's own hero (chosen as in
+   detail-hero.njk), under a veil that keeps the text readable. #}
+{% set heroArt = articleImages[translationOf or page.url] %}
+<section class="closing-art relative overflow-hidden py-20 md:py-28 bg-[color:var(--c-deep)] text-[color:var(--c-on-dark-1)]">
+    <div class="absolute inset-0 z-0" aria-hidden="true">
+        <picture>
+            <source srcset="{{ ((heroArt.src or heroImage) + '.webp') | url }}" type="image/webp">
+            <img src="{{ ((heroArt.src or heroImage) + '.jpg') | url }}" alt="" loading="lazy" class="w-full h-full object-cover {{ heroPosition or 'object-center' if not heroArt }}"{% if heroArt %} style="object-position: {{ heroArt.position }}"{% endif %}>
+        </picture>
+        <div class="absolute inset-0 closing-art-scrim"></div>
+    </div>
+    <div class="relative z-10 container mx-auto px-6">
         <div class="max-w-3xl mx-auto text-center">
             <p class="p4-kicker text-[color:var(--c-acc)] mb-4">{{ L.closing.kicker }}</p>
             <h2 class="p4-display text-3xl md:text-4xl font-medium text-[color:var(--c-paper-hi)] mb-6">{{ L.closing.heading }}</h2>
@@ -120,7 +130,7 @@
             <p class="text-lg leading-relaxed mt-4">{{ L.closing.invite }}</p>
             <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
                 <a href="{{ '/' | url }}#contact" hreflang="en" class="bg-[color:var(--c-acc)] hover:bg-[color:var(--c-acc-dark)] text-[color:var(--c-deep)] px-8 py-3 font-medium tracking-wide transition-colors">{{ L.closing.contact }}</a>
-                <a href="{{ '/' | url }}" hreflang="en" class="border border-[color:var(--c-acc-40)] hover:border-[color:var(--c-acc)] text-[color:var(--c-paper-hi)] px-8 py-3 font-medium tracking-wide transition-colors">{{ L.closing.site }}</a>
+                <a href="{{ '/' | url }}" hreflang="en" class="border border-[color:var(--c-acc)] hover:bg-[color:var(--c-deep)] bg-[color:var(--c-deep-60)] text-[color:var(--c-paper-hi)] px-8 py-3 font-medium tracking-wide transition-colors">{{ L.closing.site }}</a>
             </div>
         </div>
     </div>

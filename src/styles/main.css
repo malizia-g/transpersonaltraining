@@ -606,6 +606,21 @@ body.mobile-menu-open { overflow: hidden; }
     .hero-clear.hero-drawing { height: auto; min-height: max(30rem, min(46vw, 80vh)); }
 }
 .hero-drawing-busy .hero-clear-scrim { background-color: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .5); }
+/* Closing band of the translated articles, on the same drawing: darker in the
+   middle, where the text is, and lighter towards the sides */
+.closing-art-scrim {
+    background:
+        radial-gradient(ellipse 60% 85% at 50% 50%,
+            hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .62) 0%,
+            hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .5) 55%,
+            transparent 100%),
+        hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .46);
+}
+@media (max-width: 767px) {
+    .closing-art-scrim { background: hsl(var(--deep-h) var(--deep-s) var(--deep-l) / .8); }
+}
+.closing-art h2,
+.closing-art p { text-shadow: 0 1px 3px rgb(0 0 0 / .6), 0 0 14px rgb(0 0 0 / .45); }
 .hero-clear h1 {
     text-shadow: 0 1px 2px rgb(0 0 0 / .55), 0 2px 16px rgb(0 0 0 / .45);
 }
