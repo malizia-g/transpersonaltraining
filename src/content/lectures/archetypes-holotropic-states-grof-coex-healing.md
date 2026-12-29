@@ -23,6 +23,8 @@ source: >-
 ---
 In everyday life, recurring fears or intense emotional themes often seem strictly personal, tied to childhood events or current stress. Yet across thousands of non-ordinary and holotropic sessions, people of completely different backgrounds go through remarkably similar mythological, cosmic, and somatic dramas. **Archetypes**, which [Carl Gustav Jung](/lectures/analytical-psychology-c-g-jung/) first described in depth psychology as universal organising patterns of the collective unconscious, appear here as living forces that a person steps into and lives through.
 
+Stanislav Grof, who developed Holotropic Breathwork with his wife Christina, met these same patterns again and again in his clinical work, as Kati Wortelkamp explains:
+
 > "He saw in thousands of sessions with LSD or holotropic breathwork that always the same patterns appear. Our psyche acts it out."
 >
 > *— Kati Wortelkamp*
