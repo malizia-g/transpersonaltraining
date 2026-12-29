@@ -3,11 +3,11 @@ faqHeading: "Domande frequenti"
 credit: "Basato su una lezione del prof. Jure Biechonski (modulo 1, 05/03/2024), EastWest Transpersonal Training."
 ---
 
-La psicologia si definisce scienza della mente, eppure la mente sfugge alla misurazione diretta. Carl Gustav Jung descriveva la psiche come un paese straniero e inesplorato, di cui abbiamo solo una conoscenza indiretta, filtrata da funzioni consce che possono ingannarsi senza fine. Quando si lavora con la sofferenza umana, quindi, è molto più sicuro andare dal noto all'ignoto e partire dal corpo, perché il corpo non mente mai.
+La psicologia si definisce scienza della mente, eppure la mente sfugge alla misurazione diretta. Carl Gustav Jung descriveva la psiche come un paese straniero e inesplorato, di cui abbiamo solo una conoscenza indiretta, filtrata da funzioni consce che si ingannano facilmente. Quando si lavora con la sofferenza umana, quindi, è molto più sicuro andare dal noto all'ignoto e partire dal corpo, perché il corpo non mente mai.
 
 Nato in Svizzera nel 1875, figlio di un pastore protestante, Jung crebbe in una casa silenziosa, sotto la pressione sociale non detta che grava sul figlio di un uomo di chiesa. Dopo un trauma cranico nell'infanzia i medici gli diagnosticarono l'epilessia e lo tennero lontano da scuola per sette mesi, e ci tornò per pura forza di volontà. Lo attiravano l'antropologia, lo spiritismo e la medicina, e la psichiatria gli permise di unire questi mondi.
 
-All'inizio della carriera Jung adattò il metodo delle libere associazioni di Freud, misurando con un cronometro quanto un paziente esitava prima di rispondere a una parola stimolo: quei minimi ritardi indicavano complessi emotivi nascosti. Quando andò a Vienna per presentare questo lavoro a Sigmund Freud, i due parlarono per tredici ore di fila. In seguito Freud lo nominò presidente della società psicoanalitica, ma il sodalizio si ruppe durante il viaggio verso la Clark University, in America. Freud, dopo aver analizzato un sogno di Jung, si rifiutò infatti di raccontare il proprio, perché non voleva cedere la sua autorità.
+All'inizio della carriera Jung adattò il metodo delle libere associazioni di Freud, misurando con un cronometro quanto un paziente esitava prima di rispondere a una parola stimolo: quei minimi ritardi indicavano complessi emotivi nascosti. Quando andò a Vienna per presentare questo lavoro a Sigmund Freud, i due parlarono per tredici ore di fila. La prima crepa seria nel loro sodalizio arrivò nel 1909, durante il viaggio in nave verso la Clark University, in America: Freud, dopo aver analizzato un sogno di Jung, si rifiutò di raccontare il proprio, perché non voleva cedere la sua autorità. Nel 1910 lo volle comunque come primo presidente dell'Associazione psicoanalitica internazionale, ma nel 1913 i due avevano ormai rotto i rapporti.
 
 ## Le quattro funzioni della mente e i tipi psicologici
 
@@ -15,7 +15,7 @@ Jung descrisse la percezione cosciente attraverso quattro funzioni di base: **pe
 
 Per capire la differenza si possono immaginare quattro viaggiatori davanti alle piramidi d'Egitto. **Il pensiero** studia come sono stati tagliati i blocchi e come sono stati impilati uno sull'altro. **Il sentimento** si meraviglia di quanto sia straordinario e bello il monumento. **La sensazione** conserva la trama netta della pietra e della sabbia come un'immagine concreta. **L'intuizione** vive il luogo come qualcosa di antico e mistico. Nelle coppie i conflitti nascono spesso proprio così, con due partner uno accanto all'altro davanti allo stesso monumento, che usano funzioni completamente diverse.
 
-Accanto alle quattro funzioni Jung distinse due atteggiamenti di fondo, l'**introversione** e l'**estroversione**. Gli introversi si ricaricano nella solitudine, riflettono prima di agire, non amano le chiacchiere e dopo la folla hanno bisogno di un recupero tranquillo. Gli estroversi si ricaricano nel contatto con gli altri, pensano ad alta voce, decidono in fretta e cercano uno scambio vivace. Combinando atteggiamento e funzione si ottengono otto tipi psicologici, che in seguito hanno ispirato strumenti come il Myers-Briggs Type Indicator (MBTI). Raramente, però, le persone restano chiuse in una sola scatola: qualcuno può tenere una conferenza da estroverso sul palco e poi, a casa, ritirarsi in una profonda introversione. Molto dipende dal contesto, quindi, e poco da un'etichetta fissa.
+Accanto alle quattro funzioni Jung distinse due atteggiamenti di fondo, l'**introversione** e l'**estroversione**. Gli introversi si ricaricano nella solitudine, riflettono prima di agire, non amano le chiacchiere e dopo la folla hanno bisogno di un recupero tranquillo. Gli estroversi si ricaricano nel contatto con gli altri, pensano ad alta voce, decidono in fretta e cercano uno scambio vivace. Combinando atteggiamento e funzione si ottengono otto tipi psicologici, che in seguito hanno ispirato strumenti come il Myers-Briggs Type Indicator (MBTI). Raramente, però, le persone restano chiuse in una sola scatola: qualcuno può tenere una conferenza da estroverso sul palco e poi, a casa, ritirarsi in una profonda introversione.
 
 ## Persona, ombra e inconscio personale
 
@@ -39,7 +39,7 @@ Gli abitanti di questo strato più profondo sono gli [**archetipi**](/lectures/a
 
 ### I principali archetipi junghiani nella psicologia analitica
 
-- **L'Ombra:** ogni storia umana avvincente ha bisogno di un conflitto tra luce e buio. Se si racconta *Cappuccetto Rosso* senza il lupo, non c'è più nessuna storia. Il Mahatma Gandhi disse la stessa cosa: gli unici diavoli del mondo sono quelli che corrono nei nostri cuori.
+- **L'Ombra:** ogni storia umana avvincente ha bisogno di un conflitto tra luce e buio. Se si racconta *Cappuccetto Rosso* senza il lupo, non c'è più nessuna storia. Il Mahatma Gandhi disse qualcosa di simile: gli unici diavoli del mondo sono quelli che corrono nei nostri cuori.
 - **Anima e animus:** ogni uomo porta in sé un aspetto femminile interiore (*anima*) e ogni donna un aspetto maschile interiore (*animus*). Il polo che viene negato non trova equilibrio dentro e finisce proiettato sui partner.
 - **Il Fanciullo divino:** celebrato nei miti della nascita e nelle feste invernali di rinnovamento, indica i nuovi inizi e un'energia vitale non condizionata.
 - **L'Eroe:** dai miti antichi ai personaggi del cinema moderno come Superman, [l'eroe lascia la casa](/lectures/the-hero-s-journey/) a causa di un trauma o di una prova, riceve un aiuto soprannaturale, affronta un nemico e torna trasformato.
@@ -58,7 +58,7 @@ Jung chiamò **individuazione** il movimento, lungo tutta una vita, verso l'inte
 
 Gli opposti muovono l'esistenza: l'elettricità ha bisogno di un polo positivo e di uno negativo, le specie continuano attraverso il maschile e il femminile, la vita umana dipende dal giorno e dalla notte. Anche la morte emotiva, in una relazione o in una carriera ferme, spesso libera spazio per una rinascita. E la sofferenza stessa, come per le figure bibliche di Daniele nella fossa dei leoni o di Giobbe nella prova, costringe alla profondità quando il comfort non ci riesce.
 
-Jung registrò il proprio confronto con l'inconscio nel *[Libro rosso](https://www.loc.gov/exhibits/red-book-of-carl-jung/)*, riempiendo pagine scritte a mano di dialoghi visionari e mandala vivissimi, e poi chiuse il manoscritto per decenni. La sua opera attraversa anche le generazioni. La visione irochese chiede a ogni generazione di considerarne sette indietro e sette avanti, e la parola russa per famiglia (*semya*) evoca letteralmente «sette io». Allo stesso modo l'individuazione chiede di tagliare il cordone ombelicale emotivo, perché gli [schemi ereditati](/lectures/collective-and-transgenerational-trauma/) non passino alla cieca ai figli.
+Jung registrò il proprio confronto con l'inconscio nel *[Libro rosso](https://www.loc.gov/exhibits/red-book-of-carl-jung/)*, riempiendo pagine scritte a mano di dialoghi visionari e mandala vivissimi, e poi chiuse il manoscritto per decenni. Anche l'individuazione attraversa le generazioni. La visione irochese chiede a ogni generazione di considerarne sette indietro e sette avanti, e la parola russa per famiglia (*semya*) evoca letteralmente «sette io». Allo stesso modo chi si individua è chiamato a tagliare il cordone ombelicale emotivo, perché gli [schemi ereditati](/lectures/collective-and-transgenerational-trauma/) non passino alla cieca ai figli.
 
 Alla fine della sua vita, quando in un convegno britannico gli chiesero cosa pensasse della Società junghiana, Jung rispose seccamente: *«Grazie a Dio non sono junghiano.»* La psicologia analitica, infatti, non è mai stata pensata come una chiesa. Resta un invito aperto ed esperienziale nelle profondità della psiche, e ha posto le basi simboliche e spirituali della moderna [psicologia transpersonale](/what-is-transpersonal-psychology/).
 
@@ -66,7 +66,7 @@ Alla fine della sua vita, quando in un convegno britannico gli chiesero cosa pen
 
 ### Perché Carl Jung consigliava di partire dal corpo invece di analizzare direttamente i pensieri?
 
-Perché la mente si inganna facilmente con spiegazioni logiche e racconti educati. Chiedere dove si trova un sentimento nel corpo aggira la razionalizzazione e rivela le reazioni emotive reali.
+Perché la mente si inganna facilmente con spiegazioni logiche e racconti educati. Chiedere dove si trova un sentimento nel corpo aggira la razionalizzazione e porta alla reazione emotiva reale, perché il corpo non mente mai.
 
 ### Integrare l'ombra significa dare sfogo agli impulsi distruttivi?
 

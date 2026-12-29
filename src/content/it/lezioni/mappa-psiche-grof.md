@@ -11,7 +11,7 @@ Con la moglie Christina, oggi scomparsa, Grof ha creato la [**respirazione olotr
 
 Stanislav Grof è nato nel luglio 1931 in Cecoslovacchia ed è cresciuto a Praga con il fratello minore Paul (diventato poi uno psichiatra convenzionale), in una famiglia intellettualmente aperta e non religiosa. La sua prima ambizione non aveva nulla a che fare con la medicina. Affascinato da Walt Disney, dai cartoni animati e dal cinema del quartiere, sognava di diventare regista di film d'animazione, e per tutta la scuola disegnò insegnanti e idee, un talento visivo che poi riversò nei suoi famosi schemi perinatali.
 
-La sua adolescenza si svolse sotto una pressione storica estrema. Le truppe tedesche occuparono Praga quando aveva otto anni, poi vennero le brutali rappresaglie naziste e, quando ne aveva quattordici, l'arrivo dei sovietici. A diciassette anni, arrestato per aver distribuito volantini anticomunisti, sopportò quattordici giorni e notti di interrogatori senza dormire, e proprio lì, senza aspettarselo, entrò per la prima volta in uno [stato olotropico di coscienza](/lectures/holotropic-states-of-consciousness/).
+La sua infanzia e la sua adolescenza si svolsero sotto una pressione storica estrema. Le truppe tedesche occuparono Praga quando aveva sette anni, poi vennero le brutali rappresaglie naziste e, quando ne aveva tredici, l'arrivo dei sovietici. A diciassette anni, arrestato per aver distribuito volantini anticomunisti, sopportò quattordici giorni e notti di interrogatori senza dormire, e proprio lì, senza aspettarselo, entrò per la prima volta in uno [stato olotropico di coscienza](/lectures/holotropic-states-of-consciousness/).
 
 La lettura tutta d'un fiato dell'*Introduzione alla psicoanalisi* di Freud lo portò a studiare medicina e filosofia all'Università Carlo di Praga e a formarsi come psicoanalista freudiano. Intanto si ritraeva davanti agli interventi psichiatrici brutali degli anni Cinquanta, come l'elettroshock e il coma insulinico. Sette anni sul lettino analitico, però, lo convinsero che l'analisi convenzionale con la parola procedeva troppo lentamente rispetto alla sofferenza umana acuta.
 
@@ -35,11 +35,11 @@ Le cosmologie tradizionali hanno conservato mappe del cammino molto precise:
 >
 > *Kati Wortelkamp (citando Stanislav Grof)*
 
-Le [esperienze di pre-morte](https://doi.org/10.1016/S0140-6736(01)07100-8) moderne mostrano lo stesso schema: chi «muore prima di morire» di solito perde la paura paralizzante della morte e torna profondamente grato per la vita di tutti i giorni. La psicologia del profondo occidentale, invece, ha allargato il suo sguardo solo a poco a poco. Si va dalla filosofia ottocentesca di Carl Gustav Carus, che legava la coscienza umana alla natura vivente, all'iceberg biografico e meccanico della *tabula rasa* di Sigmund Freud, con le sue paure e i suoi desideri infantili rimossi, fino all'inconscio personale e collettivo di C. G. [Jung](/lectures/analytical-psychology-c-g-jung/), popolato da [archetipi](/lectures/archetypes/) universali.
+Le [esperienze di pre-morte](https://doi.org/10.1016/S0140-6736(01)07100-8) moderne mostrano lo stesso schema: chi «muore prima di morire» di solito perde la paura paralizzante della morte e torna profondamente grato per la vita di tutti i giorni. La psicologia del profondo occidentale, invece, ha allargato il suo sguardo solo a poco a poco. Nell'Ottocento la filosofia di Carl Gustav Carus legava la coscienza umana alla natura vivente. Il modello di Sigmund Freud era meccanico e biografico: alla nascita una *tabula rasa*, poi un iceberg di paure e desideri infantili rimossi. C. G. [Jung](/lectures/analytical-psychology-c-g-jung/) distinse infine l'inconscio personale da quello collettivo, popolato da [archetipi](/lectures/archetypes/) universali.
 
 ## 3. La cartografia della psiche di Grof in tre ambiti
 
-L'esperienza interiore non si può verificare in identiche capsule di Petri di laboratorio, quindi la mappa di Grof si regge su sessant'anni di osservazioni esperienziali convergenti. I clinici la trattano comunque solo come un aiuto per orientarsi.
+L'esperienza interiore non si può verificare in laboratorio, in condizioni sempre identiche, quindi la mappa di Grof si regge su sessant'anni di osservazioni esperienziali convergenti. I clinici la trattano comunque solo come un aiuto per orientarsi.
 
 > «La mappa è il menù, non il cibo. Vuol dire che di questi stati di coscienza non basta leggere: bisogna farne esperienza.»
 >
@@ -72,7 +72,7 @@ Qui la coscienza attraversa i confini dello spazio, della pelle e del tempo line
 
 Studiando sessioni psichedeliche successive (in parallelo alle prime ricerche psicolitiche tedesche di Hanscarl Leuner), Grof notò che, una volta superata una **barriera sensoriale** iniziale fatta di colori cangianti e figure geometriche, le sessioni non saltavano a caso. Gli stessi grappoli di emozioni, posture e sintomi del corpo tornavano di volta in volta come un **leitmotiv** in una sinfonia, e ogni volta scavavano più a fondo.
 
-Chiamò queste reti a più strati **sistemi COEX**, ovvero «systems of condensed experience». La psiche, infatti, non conserva gli eventi dolorosi come istantanee isolate, ma archivia in un'unica costellazione magnetica i ricordi che condividono lo stesso tono emotivo o la stessa sensazione fisica.
+Chiamò queste reti a più strati **sistemi COEX**, ovvero «systems of condensed experience». Secondo lui la psiche archivia in un'unica costellazione magnetica i ricordi che condividono lo stesso tono emotivo o la stessa sensazione fisica, dove noi ci aspetteremmo tante istantanee isolate.
 
 Un COEX negativo si ancora spesso a un nucleo infantile di impotenza: essere tenuti fermi fisicamente, subire contenzioni precoci in ospedale, aver rischiato di annegare o crescere in una disciplina di **doppio legame**, in cui la punizione arriva travestita da amore. Da lì continua a raccogliere eventi simili nella vita adulta. I **sistemi COEX positivi**, all'opposto, legano momenti di calore fisico, cure attente, sicurezza nella natura e accoglienza incondizionata. Le costellazioni negative tendono però a prevalere, perché uno shock che minaccia la vita lascia solchi di sopravvivenza più profondi.
 
@@ -95,7 +95,7 @@ Capire le costellazioni COEX orienta direttamente un lavoro clinico sicuro e il 
 - **Restare radicati sotto la proiezione:** la tensione inconscia di un COEX si rivolge facilmente all'esterno, quindi chi respira può vedere all'improvviso nel terapeuta o nel sitter un aggressore o un genitore trascurante. Un facilitatore radicato rifiuta sia la difesa personale sia la collusione con ruoli distruttivi, resta ancorato alla propria identità presente e offre un sostegno correttivo stabile e sicuro.
 - **Completare ed esprimere l'energia che emerge:** incoraggiare il suono trattenuto a uscire da una gola aperta aiuta a liberare terrore o rabbia bloccati, e verifiche attente assicurano che un COEX appena aperto sia stato espresso e radicato a sufficienza prima che la persona torni a casa.
 
-> «Non lasciarti manipolare in ruoli che ripetono la situazione originaria. Quando qualcuno ti urla contro in una sessione, non prenderla sul personale: sta vedendo qualcuno del vecchio schema.»
+> «Non lasciarti manipolare in ruoli che ripetono la situazione originaria. […] Quando qualcuno ti urla contro in una sessione, non prenderla sul personale: sta vedendo qualcuno del vecchio schema.»
 >
 > *Kati Wortelkamp*
 
