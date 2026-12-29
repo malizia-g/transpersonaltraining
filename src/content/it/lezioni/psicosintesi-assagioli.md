@@ -9,7 +9,7 @@ Molto prima che la [psicologia transpersonale](/what-is-transpersonal-psychology
 >
 > *Roberto Assagioli (citato da Charlotte Kihl)*
 
-Spesso descritta come una «psicologia con l'anima», la **psicosintesi** considera gli esseri umani scintille spirituali che vivono attraverso una forma fisica, emotiva e mentale. Non costringe i clienti dentro una dottrina rigida, è piuttosto un atteggiamento inclusivo riassunto in tre parole: **conosci, possiedi e trasforma te stesso**.
+Spesso descritta come una «psicologia con l'anima», la **psicosintesi** considera gli esseri umani scintille spirituali che vivono attraverso una forma fisica, emotiva e mentale. Più che una dottrina è un atteggiamento inclusivo, riassunto in tre parole: **conosci, possiedi e trasforma te stesso**.
 
 ## 1. Un atteggiamento vivo, non un dogma rigido
 
@@ -45,7 +45,7 @@ La sofferenza quotidiana si intensifica quando la consapevolezza si incolla del 
 
 La psicosintesi distingue tre identità: il **falso sé**, fatto di maschere condizionate e ruoli difensivi; il **sé attuale**, ovvero una percezione onesta delle proprie capacità e dei propri limiti di oggi; e il **sé futuro** o **modello ideale**, una visione ispirante e realistica che guida la crescita.
 
-Per sciogliere la fusione ipnotica con i ruoli passeggeri Assagioli ideò la sua classica [meditazione](/lectures/meditation-and-heart-based-therapy/) del mattino, pensata come un «secondo risveglio» simbolico quotidiano. Procede in due passi:
+Per sciogliere la fusione con i ruoli passeggeri Assagioli ideò la sua classica [meditazione](/lectures/meditation-and-heart-based-therapy/) del mattino, pensata come un «secondo risveglio» simbolico quotidiano. Procede in due passi:
 
 1. **Disidentificazione (*«Ho..., non sono...»*):** si afferma lentamente, una cosa dopo l'altra, *«Ho un corpo, ma non sono il mio corpo»*, che vuol dire onorare il corpo come strumento d'azione senza far coincidere il proprio valore con la malattia o la stanchezza; *«Ho delle emozioni, ma non sono le mie emozioni»*, cioè osservare rabbia o tristezza che salgono e passano come il tempo atmosferico; *«Ho una mente, ma non sono la mia mente»*, ovvero riconoscere i pensieri come strumenti mutevoli che spesso non obbediscono.
 2. **Autoidentificazione (*«Sono un centro di pura autocoscienza e di volontà»*):** si riposa in ciò che resta quando ogni contenuto passeggero si fa da parte, un testimone stabile, capace di osservare, armonizzare e scegliere liberamente, spesso ancorato a un simbolo o a un'immagine interiore personale.
@@ -54,7 +54,7 @@ C'è però una precauzione clinica che i facilitatori esperti tengono presente. 
 
 ## 4. La volontà: dalla costrizione al direttore d'orchestra
 
-Nell'epoca vittoriana di Assagioli forza di volontà significava autorepressione rigida e forza bruta. La psicosintesi ribalta questa caricatura e presenta la **volontà** come una forza attivante, organica e gioiosa, inseparabile dall'identità autentica. Nella sua iconografia la raffigura con una spada unita a un cuore.
+Nell'epoca vittoriana di Assagioli forza di volontà significava autorepressione rigida e forza bruta. La psicosintesi ribalta questa caricatura e presenta la **volontà** come una forza attivante, organica e gioiosa, inseparabile dall'identità autentica. La raffigura come una spada unita a un cuore.
 
 Sul piano clinico il risveglio della volontà si svolge in quattro tappe:
 

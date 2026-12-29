@@ -80,7 +80,7 @@ La psicologia transpersonale non rifiuta gli approcci tradizionali, ci costruisc
 
 ## La terapia transpersonale in pratica: metodi e tecniche
 
-> «Secondo me la psicoterapia transpersonale è l'approccio psicoterapeutico che usa intenzionalmente gli stati di coscienza dentro una cornice terapeutica che dovrebbe essere transpersonale.»
+> «Secondo me la psicoterapia transpersonale è l'approccio psicoterapeutico che usa intenzionalmente gli stati di coscienza […] dentro una cornice terapeutica che dovrebbe essere transpersonale.»
 >
 > [*Gabriel Fernandez-Borsot, PhD*](/teachers/gabriel-fernandez-borsot/)
 
@@ -98,7 +98,7 @@ I metodi insegnati nella nostra formazione comprendono:
 - **Ipnoterapia, regressione e lavoro con il bambino interiore**: risalire dai sintomi di oggi alle loro radici emotive. → [Ipnoterapia e bambino interiore](/lectures/hypnotherapy-and-the-inner-child/) · [Terapia regressiva](/lectures/regression-therapy/)
 - **Lavoro orientato al processo**: seguire il «corpo che sogna» e i segnali dell'inconscio attraverso diversi canali percettivi. → [Process Oriented Therapy](/lectures/process-oriented-therapy/)
 - **Approcci orientati alle risorse e somatici**: radicamento, titolazione e lavoro attraverso il corpo. → [Terapia sistemica orientata alle risorse (ROST)](/lectures/resource-based-systemic-therapy/)
-- **Meditazione e terapia basata sul cuore**: coltivare la presenza. → [Meditazione e terapia del cuore (Arka Dhyana)](/lectures/meditation-and-heart-based-therapy/)
+- **Meditazione e terapia basata sul cuore**: coltivare la presenza e la coerenza cardiaca. → [Meditazione e terapia del cuore (Arka Dhyana)](/lectures/meditation-and-heart-based-therapy/)
 - **Lavoro sul trauma**: personale, ancestrale e collettivo. → [L'alchimia del trauma](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) · [Trauma collettivo e transgenerazionale](/lectures/collective-and-transgenerational-trauma/)
 
 Per una panoramica completa, vedi la nostra pagina sulle [tecniche della terapia transpersonale](/techniques/).
