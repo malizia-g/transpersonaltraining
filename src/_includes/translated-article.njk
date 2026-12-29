@@ -63,6 +63,9 @@
                     })();
                 </script>
                 {% endif %}
+                {% set relatedLinks = translationOf | relatedReading(lang, collections.translatedPages, lectureEvents) %}
+                {% set relatedHeading = L.related %}
+                {% include "related-reading.njk" %}
             </article>
 
             {% if showWeekends %}
@@ -94,22 +97,6 @@
         </div>
     </div>
 </section>
-
-{% set more = collections.translatedPages | relatedPages(page.url, lang, related) %}
-{% if more.length %}
-<nav aria-labelledby="more-articles" class="py-12 md:py-16 bg-[color:var(--c-paper-card)] border-t border-[color:var(--c-line)]">
-    <div class="container mx-auto px-6">
-        <div class="max-w-4xl mx-auto">
-            <h2 id="more-articles" class="p4-display text-2xl md:text-3xl font-medium text-[color:var(--c-heading)] mb-6">{{ L.more }}</h2>
-            <ul class="grid sm:grid-cols-2 gap-x-10 gap-y-3">
-                {% for p in more %}
-                <li><a href="{{ p.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-4">{{ p.name }}</a></li>
-                {% endfor %}
-            </ul>
-        </div>
-    </div>
-</nav>
-{% endif %}
 
 {# The closing band sits on the picture of the page's own hero (chosen as in
    detail-hero.njk), under a veil that keeps the text readable. #}

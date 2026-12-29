@@ -15,13 +15,13 @@ keywords:
 credit: >-
   By Manal Al-Hammadi, EastWest Transpersonal Training.
 ---
-The history of [transpersonal psychology](/what-is-transpersonal-psychology/) is the story of Western psychology slowly warming up to something that contemplative traditions understood long ago: the human psyche has dimensions and depths that cannot be captured by studying only behaviour or pathology. Tracing how the field emerged helps us understand not just where it came from, but why the demand for transpersonal therapy continues to grow.
+The history of [transpersonal psychology](/what-is-transpersonal-psychology/) is the story of Western psychology slowly warming up to something that contemplative traditions understood long ago: the human psyche has dimensions and depths that cannot be captured by studying only behaviour or pathology. Tracing how the field emerged helps us understand not just where it came from, but why the demand for [transpersonal therapy](/lectures/foundations-of-transpersonal-psychotherapy/) continues to grow.
 
 Its roots go further back than any university department. Shamanic healing and the ancient mysteries already used [non-ordinary states of consciousness](/lectures/holotropic-states-of-consciousness/) to heal and to transform; the lecture on this topic follows those older roots as well. This article covers the modern part of the story, from 1900 to today.
 
 ## 1. The pioneers: James, Jung and Assagioli (1901 – 1940s)
 
-**William James** is often considered the grandfather of transpersonal psychology. His book *The Varieties of Religious Experience* (1902) argued that subjective spiritual experiences deserved serious psychological attention: a genuinely radical idea at a time when the field valued only the measurable. Remarkably, James used the term "trans-personal" in a 1905 lecture, long before anyone else picked it up in an academic context.
+**William James** is often considered the grandfather of transpersonal psychology. His book *[The Varieties of Religious Experience](https://www.gutenberg.org/ebooks/621)* (1902) argued that subjective spiritual experiences deserved serious psychological attention: a genuinely radical idea at a time when the field valued only the measurable. Remarkably, James used the term "trans-personal" in a 1905 lecture, long before anyone else picked it up in an academic context.
 
 **Carl Jung**, meanwhile, was developing his ideas about the [archetypes](/lectures/archetypes/), the collective unconscious and individuation: concepts that would later become pillars of transpersonal thought. See the lecture on [analytical psychology (C. G. Jung)](/lectures/analytical-psychology-c-g-jung/).
 
@@ -29,20 +29,20 @@ Its roots go further back than any university department. Shamanic healing and t
 
 ## 2. The hunger for something more: Maslow and the "fourth force" (1950s – 1960s)
 
-**Abraham Maslow**, a central figure in humanistic psychology, grew increasingly fascinated by what he called **peak experiences**: moments of intense joy, unity and transcendence that the existing frameworks could not fully explain. By the late 1960s, Maslow sensed that even humanistic psychology, with all its emphasis on self-actualisation, did not go far enough in honouring the spiritual dimension of human potential.
+**Abraham Maslow**, a central figure in [humanistic psychology](/lectures/psychotherapeutic-approaches/), grew increasingly fascinated by what he called **peak experiences**: moments of intense joy, unity and transcendence that the existing frameworks could not fully explain. By the late 1960s, Maslow sensed that even humanistic psychology, with all its emphasis on self-actualisation, did not go far enough in honouring the spiritual dimension of human potential.
 
 Together with **Anthony Sutich** and **Stanislav Grof**, he began working towards a **"fourth force"** in psychology, after psychoanalysis, behaviourism and humanistic psychology (Grof, 2008). This period also saw growing interest in experiential practices: [psychedelics](/lectures/psychedelics-in-therapy/) as a catalyst for expansion, breathwork, and other experiences that were being explored seriously in clinical contexts.
 
 ## 3. The formal foundation: journals, associations and degrees (1969 – 1990s)
 
-In 1969 the *Journal of Transpersonal Psychology* published its first issue, with Maslow and Sutich as founding editors. The Association for Transpersonal Psychology followed in 1972, and in 1978 Stanislav Grof founded the International Transpersonal Association. For the first time there was an organised institutional home (journals, associations, conferences) for studying spiritual experience, consciousness and human growth with scholarly accuracy. This foundation made it possible for transpersonal psychology courses and education programmes to develop over the following decades.
+In 1969 the *Journal of Transpersonal Psychology* published its first issue, with Maslow and Sutich as founding editors. The [Association for Transpersonal Psychology](https://www.atpweb.org/) followed in 1972, and in 1978 Stanislav Grof founded the International Transpersonal Association. For the first time there was an organised institutional home (journals, associations, conferences) for studying spiritual experience, consciousness and human growth with scholarly accuracy. This foundation made it possible for transpersonal psychology courses and education programmes to develop over the following decades.
 
 In those decades the field grew considerably:
 
 * **Universities:** the California Institute of Integral Studies, Naropa University, Saybrook Graduate School and JFK University began offering dedicated transpersonal psychology degree programmes.
 * **Grof and Holotropic Breathwork:** Stanislav Grof's research into non-ordinary states of consciousness, and in particular the development of [Holotropic Breathwork](/holotropic-breathwork-weekends/) with Christina Grof, brought body-centred experiential methods into clinical practice and laid the groundwork for modern breathwork. See [Stanislav Grof's map of the psyche](/lectures/stanislav-grof-s-map-of-the-psyche/).
-* **Ken Wilber** contributed a wide-reaching philosophical model mapping human development from pre-personal to transpersonal stages: see [Ken Wilber and integral theory](/lectures/ken-wilber-integral-theory/).
-* **Psychiatry:** in 1993 a new diagnostic category, "Religious or Spiritual Problem", was approved for inclusion in the DSM-IV. It was a real landmark: mainstream psychiatry was beginning to acknowledge what transpersonal practitioners had been working with for decades, including [spiritual emergency](/lectures/spiritual-emergency/).
+* **Ken Wilber** contributed a wide-reaching philosophical model [mapping human development](/lectures/creative-evolution-2-0/) from pre-personal to transpersonal stages: see [Ken Wilber and integral theory](/lectures/ken-wilber-integral-theory/).
+* **Psychiatry:** in 1993 a new diagnostic category, ["Religious or Spiritual Problem"](https://doi.org/10.1097/00005053-199211000-00001), was approved for inclusion in the DSM-IV. It was a real landmark: mainstream psychiatry was beginning to acknowledge what transpersonal practitioners had been working with for decades, including [spiritual emergency](/lectures/spiritual-emergency/).
 
 Through all of this, holistic psychotherapy programmes deepened their emphasis on self-inquiry alongside clinical skill, as a non-negotiable asset for transpersonal practitioners.
 

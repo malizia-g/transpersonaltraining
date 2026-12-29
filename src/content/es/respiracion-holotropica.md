@@ -14,13 +14,15 @@ Un fin de semana de respiración holotrópica es como un ritual colectivo, fuera
 
 La magia de estos fines de semana es la relación que crece entre las personas del grupo. A lo largo de varios fines de semana se convierte en un vínculo que no se rompe. Acabamos queriéndonos como amigos y hermanos, con una cercanía que muchas veces no encontramos ni en nuestra familia de origen. Te sientes en casa, también dentro de tu propio cuerpo.
 
-— *Fabio Malizia, estudiante de la formación*
+— *[Fabio Malizia](/board-members/#fabio-malizia), estudiante de la formación*
 
 ## Qué ocurre en un fin de semana
 
-Se trabaja por parejas. Una persona se tumba en una colchoneta y respira, un poco más profundo y más rápido de lo habitual, con una música que acompaña toda la sesión: la apertura, la subida, el punto más alto, la fase del corazón y un final largo y tranquilo. La otra persona se sienta a su lado como *sitter* (acompañante): cuida de quien respira, le acerca agua o un pañuelo, le acompaña al baño y llama a un facilitador cuando hace falta. Después intercambian los papeles. En un fin de semana doble, cada persona respira una vez y acompaña una vez.
+Se trabaja por parejas. Una persona se tumba en una colchoneta y respira, un poco más profundo y más rápido de lo habitual, con una música que acompaña toda la sesión: la apertura, la subida, el punto más alto, la fase del corazón y un final largo y tranquilo. La otra persona se sienta a su lado como *[sitter](/lectures/holding-space/)* (acompañante): cuida de quien respira, le acerca agua o un pañuelo, le acompaña al baño y llama a un facilitador cuando hace falta. Después intercambian los papeles. En un fin de semana doble, cada persona respira una vez y acompaña una vez.
 
 Una sesión puede durar tres horas, a veces cuatro o cinco. Después cada persona dibuja un mandala y el grupo se reúne para compartir. Cada uno dice lo que quiere decir y nadie lo interpreta.
+
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Collage de dibujos y mandalas hechos después de sesiones de respiración holotrópica" loading="lazy"></p>
 
 Los facilitadores apoyan el proceso sin decidir hacia dónde debe ir. Primero viene la experiencia y después la comprensión. Quien mejor conoce lo que ha vivido es la persona que respira. En los días posteriores al fin de semana es posible hablar con un facilitador si lo necesitas.
 
@@ -121,7 +123,7 @@ El «breathwork» o trabajo con la respiración abarca muchos métodos. Algunos,
 
 Acompañar a otras personas en estados intensos exige mucho más que una técnica: años de experiencia propia en la colchoneta, conocimientos de trauma y psicopatología, una valoración previa cuidadosa de los participantes, una ética clara del trabajo corporal y práctica supervisada.
 
-En nuestra formación de cuatro años en counselling transpersonal, la **respiración holotrópica** (Holotropic Breathing) es una de las prácticas centrales. Los estudiantes respiran y acompañan en los fines de semana a lo largo de todo el programa, estudian la estrategia de las sesiones, la música, el trabajo corporal y la integración, y asisten a facilitadores con experiencia bajo supervisión. El último nivel conduce a un certificado en counselling transpersonal avanzado (psicoterapia, [donde la ley permite usar el término](/legal-notice/)) y facilitación de breathwork.
+En nuestra formación de cuatro años en counselling transpersonal, la **respiración holotrópica** (Holotropic Breathing) es una de las prácticas centrales. Los estudiantes respiran y acompañan en los fines de semana a lo largo de todo el programa, estudian la estrategia de las sesiones, la música, el trabajo corporal y la integración, y asisten a facilitadores con experiencia bajo supervisión. El último nivel conduce a un certificado en counselling transpersonal avanzado ([psicoterapia](/lectures/foundations-of-transpersonal-psychotherapy/), [donde la ley permite usar el término](/legal-notice/)) y facilitación de breathwork.
 
 → [Presentación de la formación](/training-overview/) · [Plan de estudios](/curriculum/) · [Estrategia de las sesiones de respiración holotrópica](/lectures/strategy-of-holotropic-breathwork-sessions/)
 

@@ -19,19 +19,19 @@ Osoby zaczynające tradycyjne szkolenie z psychosyntezy często widzą na ścian
 >
 > *— Charlotte Kihl*
 
-Równie ważna jest jej **eklektyczna praktyczność**. Praktycy posługują się dialogiem z wewnętrznym dzieckiem, gestaltowską pracą z krzesłami, teorią przywiązania, [pracą z oddechem](/holotropic-breathwork-weekends/), uważnością i wyobraźnią kierowaną. Nie trzymają się stałego scenariusza, lecz tego, czego w danej chwili potrzebuje człowiek naprzeciwko. Na biurku w gabinecie Assagiolego stała jedna róża, symbol naturalnego wzrostu. Podobną myśl zawiera jego notatka: *„Z wieczności, przez przeszłość, w teraźniejszości, dla przyszłości”*.
+Równie ważna jest jej **eklektyczna praktyczność**. Praktycy posługują się [dialogiem z wewnętrznym dzieckiem](/lectures/hypnotherapy-and-the-inner-child/), [gestaltowską pracą z krzesłami](/lectures/gestalt-chair-work/), teorią przywiązania, [pracą z oddechem](/holotropic-breathwork-weekends/), uważnością i wyobraźnią kierowaną. Nie trzymają się stałego scenariusza, lecz tego, czego w danej chwili potrzebuje człowiek naprzeciwko. Na biurku w gabinecie Assagiolego stała jedna róża, symbol naturalnego wzrostu. Podobną myśl zawiera jego notatka: *„Z wieczności, przez przeszłość, w teraźniejszości, dla przyszłości”*.
 
 ## 2. Diagram jaja: mapa terytorium świadomego i nieświadomego
 
 W sercu psychosyntezy leży **diagram jaja Assagiolego**. Można go sobie wyobrazić jako żywą mandalę. Jej linie są przerywane, bo są przepuszczalne i energia stale krąży między poszczególnymi obszarami:
 
-- **Nieświadomość niższa (1):** dawne uwarunkowania, ślady narodzin, pierwotne popędy, wyparte traumy, obrony przetrwania i odszczepione **subosobowości**. Uzdrawianie oznacza tu delikatne wydobywanie zakopanego bólu na światło dzienne.
+- **Nieświadomość niższa (1):** dawne uwarunkowania, [ślady narodzin](/lectures/perinatal-matrices-death-and-rebirth/), pierwotne popędy, wyparte traumy, obrony przetrwania i odszczepione **subosobowości**. Uzdrawianie oznacza tu delikatne wydobywanie zakopanego bólu na światło dzienne.
 - **Nieświadomość środkowa (2):** codzienne wspomnienia, nawyki i umiejętności, o których teraz nie myślimy, ale do których łatwo sięgnąć. To jakby poczekalnia, w której myśli dojrzewają, zanim wejdą do świadomości.
 - **Nieświadomość wyższa, czyli nadświadomość (3):** przyszły potencjał rozwoju, intuicja, natchnienie artystyczne, impulsy altruistyczne, wartości, cel życia i doświadczenia szczytowe. Kto ze strachu przed „nienormalnością” tłumi to górne piętro, może cierpieć tak samo jak ten, kto tłumi ból z dzieciństwa.
 - **Pole świadomości (4):** wszystko, czego doświadczamy w tej chwili: doznania, obrazy, nastroje, pragnienia i oceny. Terapia stara się poszerzać ten centralny krąg przez uważną obecność.
 - **Świadome ja, czyli „ja” (5):** czysty, pozbawiony treści punkt świadomości i woli, stojący spokojnie w środku pola. Obserwuje, wybiera i koordynuje, nie dając się porwać wewnętrznym burzom.
 - **Wyższe, czyli transpersonalne Ja (6):** znajduje się na szczycie, tam gdzie osobiste spotyka się z uniwersalnym. Trauma go nie dosięga. Uważa się je za nieśmiertelne źródło mądrości i miłości, a osobiste „ja” jest jego odbiciem w codziennym życiu.
-- **Nieświadomość zbiorowa (7):** otacza całe jajo i przechowuje wspólne dziedzictwo kulturowe ludzkości, [archetypy](/lectures/archetypes/), zbiorową mądrość i zbiorowy cień.
+- **[Nieświadomość zbiorowa](/lectures/analytical-psychology-c-g-jung/) (7):** otacza całe jajo i przechowuje wspólne dziedzictwo kulturowe ludzkości, [archetypy](/lectures/archetypes/), zbiorową mądrość i zbiorowy cień.
 
 Gdy zastanawiamy się nad sesją, warto zapytać, w którym obszarze jaja się toczy. Widać wtedy, czy ktoś nie omija traumy z dzieciństwa w pogoni za uniesieniami. Łatwiej też pamiętać, że za uporczywym objawem może się kryć tęsknota za głębszym sensem.
 
@@ -50,7 +50,7 @@ Psychosynteza rozróżnia trzy tożsamości: **fałszywe ja** (uwarunkowane mask
 - **Dezidentyfikacja (*„Mam..., nie jestem...”*):** powoli mówić kolejno: *„Mam ciało, ale nie jestem swoim ciałem”* (szanować ciało jako narzędzie działania, ale nie mierzyć własnej wartości chorobą czy zmęczeniem); *„Mam emocje, ale nie jestem swoimi emocjami”* (patrzeć, jak gniew czy smutek przychodzą i odchodzą jak pogoda); *„Mam umysł, ale nie jestem swoim umysłem”* (rozpoznawać myśli jako zmienne narzędzia, które często nie słuchają).
 - **Autoidentyfikacja (*„Jestem ośrodkiem czystej samoświadomości i woli”*):** spocząć w tym, co zostaje, gdy wszystko przemijające usuwa się na bok: w spokojnym wewnętrznym świadku, który potrafi obserwować, harmonizować i swobodnie wybierać. Często pomaga w tym osobisty symbol lub obraz.
 
-Doświadczeni prowadzący są tu ostrożni: u klientów skłonnych do traumatycznej [dysocjacji](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) rzucone mimochodem *„Nie jestem swoim ciałem”* może wywołać obronne odcięcie, jeśli nie towarzyszą mu ugruntowanie, powolny oddech i wyraźne czucie ciała. Dobrze ugruntowana dezidentyfikacja nie znieczula. Nadal przeżywamy to, co się dzieje, tylko jaśniej i z większą czułością.
+Doświadczeni prowadzący są tu ostrożni: u klientów skłonnych do traumatycznej [dysocjacji](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) rzucone mimochodem *„Nie jestem swoim ciałem”* może wywołać obronne odcięcie, jeśli nie towarzyszą mu [ugruntowanie](/lectures/resource-based-systemic-therapy/), powolny oddech i wyraźne czucie ciała. Dobrze ugruntowana dezidentyfikacja nie znieczula. Nadal przeżywamy to, co się dzieje, tylko jaśniej i z większą czułością.
 
 ## 4. Wola: od przymusu do dyrygenta orkiestry
 
@@ -70,13 +70,13 @@ Dojrzała wola równoważy cztery odrębne jakości:
 - **Silna wola:** determinacja, skupienie i wytrwałość mimo oporu.
 - **Dobra wola:** empatia, miłość i współpraca na rzecz dobra innych.
 - **Zręczna wola:** wyczucie właściwej chwili i najlepszej drogi, by nie marnować energii.
-- **Wola transpersonalna:** wyjście poza *„ja”* ku *„my”*, działanie w służbie innych i planety, w zgodzie z rozwojem ludzkości.
+- **Wola transpersonalna:** wyjście poza *„ja”* ku *„my”*, działanie w służbie innych i planety, w zgodzie z [rozwojem ludzkości](/lectures/creative-evolution-2-0/).
 
 Gdy jakiś plan utknie, warto przyjrzeć się sześciu etapom aktu woli: **cel** (wizja), **namysł** (ważenie wyborów), **decyzja**, **afirmacja** (powiedzenie „tak” i zmobilizowanie energii), **planowanie** krok po kroku i fizyczne **wykonanie**. Kto pomija decyzję, wciąż się waha; kto działa gorączkowo i bez celu, wypala się. W pracy z wyobraźnią kierowaną spotyka się symbol własnej woli, na przykład ciężkie, zardzewiałe lub nieużywane ostrze, i wyczuwa, jak chce się ono poruszać. Często widać wtedy, gdzie tłumimy swoją siłę, a gdzie eksploatujemy ją bez odpoczynku.
 
 ## 5. Subosobowości: przemienić wewnętrzne części we wspólnotę
 
-Nie jesteśmy jedną jednolitą osobowością: na co dzień, zwykle nawet tego nie zauważając, przechodzimy przez dziesiątki półautonomicznych **subosobowości**. Powstały we wczesnym dzieciństwie, żeby zapewnić nam bezpieczeństwo, miłość lub ochronę. Każda jest jak muzyk, który gra zawsze tę samą partyturę i nic nie wie o reszcie orkiestry. Częste role to **Zadowalacz** (boi się odrzucenia przy każdym „nie”), **Kameleon** (zmienia się pod każdą publiczność), **Kontroler**, **Perfekcjonista**, **Ofiara**, **Sabotażysta** oraz trio: **Wewnętrzny Krytyk**, **Sędzia** i **Mądrala**.
+Nie jesteśmy jedną jednolitą osobowością: na co dzień, zwykle nawet tego nie zauważając, przechodzimy przez dziesiątki półautonomicznych **subosobowości**. Powstały we wczesnym dzieciństwie, żeby zapewnić nam bezpieczeństwo, miłość lub ochronę. Każda jest jak muzyk, który gra zawsze tę samą partyturę i nic nie wie o reszcie orkiestry. Częste role to **Zadowalacz** (boi się odrzucenia przy każdym „nie”), **Kameleon** (zmienia się pod każdą publiczność), **Kontroler**, **Perfekcjonista**, **[Ofiara](/lectures/psychopathology-transpersonal-view/)**, **Sabotażysta** oraz trio: **Wewnętrzny Krytyk**, **Sędzia** i **Mądrala**.
 
 > „Ostatecznym celem pracy z subosobowościami nie jest wyeliminowanie tych postaci, lecz stworzenie harmonijnej wewnętrznej wspólnoty, w której każda część wnosi swój dar, służąc większej całości”.
 >

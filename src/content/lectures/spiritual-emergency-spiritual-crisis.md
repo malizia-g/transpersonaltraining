@@ -19,7 +19,7 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/16wp-Dj2GGOM5UuQmx6zqMtcyVpYhwagfSpU7K7U4cDM/edit
 ---
-When intense non-ordinary experiences, existential collapse, or sudden openings of awareness disrupt ordinary life, clinicians and clients can go wrong in two directions. One is psychiatric pathologisation: treating fluid emotional shifts, near-death thresholds, or acute spiritual crises as mere instability or psychosis to be silenced and medicated. The other is spiritual bypassing: using lofty concepts, compulsory positivity, or altered states to evade unresolved childhood wounds and ordinary human responsibility.
+When intense non-ordinary experiences, existential collapse, or sudden openings of awareness disrupt ordinary life, clinicians and clients can go wrong in two directions. One is psychiatric pathologisation: treating fluid emotional shifts, near-death thresholds, or acute spiritual crises as mere instability or psychosis to be silenced and medicated. The other is spiritual bypassing: using lofty concepts, compulsory positivity, or [altered states](/lectures/holotropic-states-of-consciousness/) to evade [unresolved childhood wounds](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) and ordinary human responsibility.
 
 [Transpersonal psychotherapy](/lectures/foundations-of-transpersonal-psychotherapy/) walks between these two errors. It honours crisis as a potential catalyst for development and insists that any genuine awakening stay tied to lived reality, relational honesty, and the truth of the body.
 
@@ -45,14 +45,14 @@ Both dynamics require discernment. Severe physical illness or existential shock 
 
 ## 2. Signs of Spiritual Bypassing in Clients, Groups, and Clinicians
 
-Buddhist teacher and psychotherapist John Welwood coined the term **spiritual bypassing** in the mid-1980s for the tendency to use spiritual ideas and practices to sidestep unresolved emotional issues, psychological wounds, and unfinished developmental tasks. It is a subtle defence mechanism that turns growth-oriented tools into an escape hatch from daily life.
+Buddhist teacher and psychotherapist [John Welwood](https://www.johnwelwood.com/) coined the term **spiritual bypassing** in the mid-1980s for the tendency to use spiritual ideas and practices to sidestep unresolved emotional issues, psychological wounds, and unfinished developmental tasks. It is a subtle defence mechanism that turns growth-oriented tools into an escape hatch from daily life.
 
 In clinical practice and spiritual communities alike, bypassing tends to follow recurring patterns:
 
 - **Compulsory positivity ("good vibes only"):** Treating anger, sadness, or fear as signs of spiritual failure. An electrical circuit requires both positive and negative poles to function. Cutting off "negative" emotions shuts down vitality and leaves emotional life deadened.
 - **Premature forgiveness:** Declaring "because I am spiritual, I forgive my parents" before examining how childhood injuries still shape adult intimacy and boundaries. Real forgiveness cannot be forced from the top down; anger is often a necessary station along the road toward it.
 - **Weaponised detachment and non-duality:** Claiming "I am not attached, therefore I am not affected," or reciting that "there is no winning and losing" to excuse neglect, avoidance, or poor craft in everyday work.
-- **Addiction to "understanding" and peak states:** Turning into a relentless meaning-making machine that tries to solve pain intellectually, or relying exclusively on repeated [breathwork](/holotropic-breathwork-weekends/) sessions and regular psychedelic journeys as a substitute for relational change.
+- **Addiction to "understanding" and peak states:** Turning into a relentless meaning-making machine that tries to solve pain intellectually, or relying exclusively on repeated [breathwork](/holotropic-breathwork-weekends/) sessions and regular [psychedelic journeys](/lectures/psychedelics-in-therapy/) as a substitute for relational change.
 - **Performative perfection and "McDonald's therapy":** Insisting "I never lie" or acting as though spiritual maturity eliminates ordinary human survival impulses. It often comes with fast-food clinical fixes that hand clients tidy answers and never stay with uncertainty.
 
 Clinicians are not immune to these habits. Whenever a therapist hides behind technical jargon, an academic persona, or rigid spiritual rules to avoid feeling out of depth with a suffering person, bypassing enters the consulting room from the practitioner's side.
@@ -65,7 +65,7 @@ Human development follows an organic sequence. One enters kindergarten before pr
 >
 > *— Prof. Jure Biechonski*
 
-From a transpersonal perspective, crisis frequently serves development precisely because it interrupts false adaptations. What feels like breakdown or unbearable discomfort often forces an individual out of deadening habits, unfulfilling work, or unspoken self-betrayal.
+From a [transpersonal perspective](/what-is-transpersonal-psychology/), crisis frequently serves development precisely because it interrupts false adaptations. What feels like breakdown or unbearable discomfort often forces an individual out of deadening habits, unfulfilling work, or unspoken self-betrayal.
 
 Welcoming that pull means making room for the shadow without sanitising it:
 
@@ -87,9 +87,9 @@ When spiritual crises go unrecognised or meet fear-based pathologisation, people
 >
 > *— Prof. Jure Biechonski*
 
-Only a decade later, when he came across published accounts of near-death experiences, did the event begin to make sense. A twenty-year process of integration followed and redirected his entire life from an unfulfilling routine into psychotherapy. Had that crisis simply been medicated into silence as pathology, its developmental message would have been lost.
+Only a decade later, when he came across published accounts of [near-death experiences](https://doi.org/10.1016/S0140-6736(01)07100-8), did the event begin to make sense. A twenty-year process of integration followed and redirected his entire life from an unfulfilling routine into psychotherapy. Had that crisis simply been medicated into silence as pathology, its developmental message would have been lost.
 
-Grounding remains essential all the same. When intense breathwork or crisis brings forward fantastical imagery, such as angels descending a rainbow with cryptic messages, a careful clinician stays alert. They neither take the imagery literally nor impose an external diagnosis. The anchor is always personal meaning and physiological impact.
+[Grounding](/lectures/resource-based-systemic-therapy/) remains essential all the same. When intense breathwork or crisis brings forward fantastical imagery, such as angels descending a rainbow with cryptic messages, a careful clinician stays alert. They neither take the imagery literally nor impose an external diagnosis. The anchor is always personal meaning and physiological impact.
 
 > "For me, transpersonal means no interpretations and no diagnosis. The main question is, what does it mean to you?"
 >
@@ -99,7 +99,7 @@ The practitioner returns attention from grandiose or frightening imagery to how 
 
 ## 5. Clinical Holding: Embodied Listening, Timing, and "I Don't Know"
 
-Supporting clients through spiritual crisis or gently unwinding spiritual bypassing depends less on clever technique than on the quality of clinical holding. Several practical principles guide this work:
+Supporting clients through spiritual crisis or gently unwinding spiritual bypassing depends less on clever technique than on the quality of [clinical holding](/lectures/holding-space/). Several practical principles guide this work:
 
 - **Integrate three dimensions of existence:** Good therapy links *where the person comes from* (childhood conditioning, family patterns, inherited habits), *where they stand in the present*, and *where they want to go tomorrow*. Spirituality divorced from past and future turns into avoidance; analysis of the past divorced from future purpose turns into stagnation.
 - **Follow somatic truth, not mental noise:** Because "the body never lies," traditional prompts like *"How do you feel about that?"* often misfire and send the client's eyes upward into analytical thought (reflecting [Carl Jung](/lectures/analytical-psychology-c-g-jung/)'s distinction between thinking/feeling and direct intuition/sensing). A sharper clinical question is: *"What is happening inside you right now as you hear this?"*
@@ -125,7 +125,7 @@ When anger is treated as unspiritual and suppressed, people often turn blame inw
 
 ### Why can an unintegrated near-death or mystical experience feel like psychosis?
 
-Without supportive cultural or clinical context, intense non-ordinary states such as near-death visions or sudden perceptual shifts can terrify the person experiencing them. When medical or psychiatric settings frame these events solely as disorder or instability, individuals frequently conclude they are "going crazy". They conceal the experience for years and never integrate its meaning.
+Without [supportive cultural or clinical context](https://spiritualcrisisnetwork.uk/), intense non-ordinary states such as near-death visions or sudden perceptual shifts can terrify the person experiencing them. When medical or psychiatric settings frame these events solely as disorder or instability, individuals frequently conclude they are "going crazy". They conceal the experience for years and never integrate its meaning.
 
 ### What keeps transpersonal therapy grounded when working with non-ordinary states?
 

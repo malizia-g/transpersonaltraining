@@ -137,7 +137,7 @@ Comme toute méthode thérapeutique, la psychothérapie transpersonnelle ne conv
 
 **Crise existentielle et crise de sens.** Les personnes qui s'interrogent sur le but de leur vie, la mort, leur identité ou leur quête spirituelle trouvent souvent dans le travail transpersonnel ce que les thérapies centrées sur les symptômes ne leur donnent pas. Ici, ces questions ont toute leur place.
 
-**Urgences spirituelles et éveil.** Les expériences mystiques, les éveils de la kundalini ou les crises psychospirituelles peuvent effrayer si elles sont mal comprises. Un thérapeute formé à la psychothérapie spirituelle sait distinguer une urgence spirituelle d'un épisode psychotique. Cette distinction a de lourdes conséquences cliniques, et la formation traditionnelle ne l'aborde souvent pas.
+**Urgences spirituelles et éveil.** Les expériences mystiques, les [éveils de la kundalini](/lectures/kundalini-awakening/) ou les crises psychospirituelles peuvent effrayer si elles sont mal comprises. Un thérapeute formé à la psychothérapie spirituelle sait distinguer une urgence spirituelle d'un épisode psychotique. Cette distinction a de lourdes conséquences cliniques, et la formation traditionnelle ne l'aborde souvent pas.
 
 **Deuil, perte et transitions de vie.** Le travail transpersonnel tient compte de la dimension spirituelle du deuil et du changement. Il recourt au rituel et à la pratique contemplative, et accepte que tout n'ait pas de réponse. Il convient donc particulièrement aux personnes qui traversent un deuil, un divorce, le départ à la retraite ou un autre grand changement.
 
@@ -157,7 +157,7 @@ Comme toute méthode thérapeutique, la psychothérapie transpersonnelle ne conv
 
 **Contournement spirituel.** Cette contre-indication est souvent sous-estimée. Le « contournement spirituel » consiste à utiliser des pratiques spirituelles pour éviter d'affronter des émotions douloureuses, des blessures relationnelles ou des difficultés personnelles. Un praticien transpersonnel bien formé reconnaîtra cette tendance et ramènera doucement l'attention vers les questions personnelles qui demandent à être travaillées.
 
-**Formation insuffisante du praticien.** Les méthodes transpersonnelles peuvent déclencher des processus psychiques très intenses. Seules des personnes qui savent vraiment ce qu'elles font devraient les proposer. C'est pourquoi il importe de choisir une formation accréditée en psychologie transpersonnelle : elle apporte la compétence, l'ancrage éthique et la capacité d'accueillir en sécurité ce qui émerge, même le plus difficile.
+**Formation insuffisante du praticien.** Les méthodes transpersonnelles peuvent déclencher des processus psychiques très intenses. Seules des personnes qui savent vraiment ce qu'elles font devraient les proposer. C'est pourquoi il importe de choisir une formation accréditée en psychologie transpersonnelle : elle apporte la compétence, l'ancrage éthique et la capacité d'[accueillir en sécurité ce qui émerge](/lectures/holding-space/), même le plus difficile.
 
 → [Urgence spirituelle, crise spirituelle et contournement spirituel](/lectures/spiritual-emergency/) · [La psychopathologie d'un point de vue transpersonnel](/lectures/psychopathology-transpersonal-view/)
 

@@ -22,7 +22,7 @@ source: >-
 ---
 Most medical and psychological models treat a headache, a sudden argument, or chronic exhaustion as a fault to eliminate. **Process Oriented Therapy**, widely known as **Process Work**, begins from a different premise. Everything in human experience is a flowing process, not a static condition, and even the most stubborn disturbance already carries the seed of its own resolution.
 
-Process Work was founded in the late 1960s and early 1970s by Arnold Mindell, a trained physicist who later qualified as a Jungian psychoanalyst in Switzerland. It brings together depth psychology, quantum physics, Taoism, shamanic traditions, and [meditation](/lectures/meditation-and-heart-based-therapy/). Classical analysis often looks back for causes inside an individual personality structure. Process Oriented Therapy tracks the live flow of signals as they unfold in a person, a relationship, or a group.
+Process Work was founded in the late 1960s and early 1970s by [Arnold Mindell](https://en.wikipedia.org/wiki/Arnold_Mindell), a trained physicist who later qualified as a Jungian psychoanalyst in Switzerland. It brings together depth psychology, quantum physics, Taoism, shamanic traditions, and [meditation](/lectures/meditation-and-heart-based-therapy/). Classical analysis often looks back for causes inside an individual personality structure. Process Oriented Therapy tracks the live flow of signals as they unfold in a person, a relationship, or a group.
 
 In Mindell's writing, particularly in *Quantum Mind*, human connection resembles quantum entanglement: once two particles interact, they remain linked regardless of distance. In clinical work, this means treating inner states, bodily symptoms, night dreams, and collective social tensions as strands of a single informational field.
 
@@ -114,13 +114,13 @@ Skilled practitioners track whichever channel is active and know when to amplify
 
 Because Process Work treats awareness itself as the therapeutic instrument, individuals can use these maps outside formal sessions through **inner work**. A personal channel inventory quickly shows where attention rests effortlessly (for instance, noticing visual clutter or lighting immediately, while rarely tuning into subtle movement or physical comfort) and suggests simple ways to awaken neglected senses.
 
-Working with expanded awareness also requires reliable **grounding**. Practices that widen consciousness into vast, quiet stillness can leave a person reluctant to return to ordinary responsibilities. Simple physical anchors restore balance: pressing both feet firmly into the floor, resting a hand against a solid tree or metal radiator, lowering the gaze, or wrapping both arms calmly around the torso.
+Working with expanded awareness also requires reliable **[grounding](/lectures/resource-based-systemic-therapy/)**. Practices that widen consciousness into vast, quiet stillness can leave a person reluctant to return to ordinary responsibilities. Simple physical anchors restore balance: pressing both feet firmly into the floor, resting a hand against a solid tree or metal radiator, lowering the gaze, or wrapping both arms calmly around the torso.
 
-Process Work widens its lens further into **World Work**, which examines how collective **charged fields** live inside individual bodies. Anyone who has sat completely sober inside a lively room of wine drinkers and begun to feel strangely lightheaded has felt a charged field firsthand. Cities, too, have their own energetic climates, from brisk and demanding to unhurried and airy, which alter posture, breathing, and muscle tension on arrival.
+Process Work widens its lens further into **World Work**, which examines how collective **[charged fields](/lectures/collective-and-transgenerational-trauma/)** live inside individual bodies. Anyone who has sat completely sober inside a lively room of wine drinkers and begun to feel strangely lightheaded has felt a charged field firsthand. Cities, too, have their own energetic climates, from brisk and demanding to unhurried and airy, which alter posture, breathing, and muscle tension on arrival.
 
 Global crises, environmental pollution, social inequality, epidemics, war, and rapid demographic change register in the body as fear, constriction, or fatigue, whether consciously tracked or not. Tibetan medicine distinguishes internal elemental imbalances from external disruptive influences. Process Oriented Therapy, in a similar spirit, keeps personal symptoms in conversation with the wider collective field.
 
-The same view applies within **family systems**, where victim and creator roles frequently split across different relatives.
+The same view applies within **[family systems](/lectures/family-constellations/)**, where victim and creator roles frequently split across different relatives.
 
 > "Depending on what myths there are in a particular family, certain symptoms manifest themselves. Symptoms in different family members essentially reflect and show the whole myth of the family system."
 >

@@ -32,7 +32,7 @@ Further revolutions followed. Agriculture expanded small matriarchal bands into 
 
 To map how growth accelerates or stalls, Creative Evolution 2.0 uses [Ken Wilber](/lectures/ken-wilber-integral-theory/)'s four-quadrant integral model: the inner singular world of **I**, the relational world of **We**, the objective world of **It**, and the systemic world of **Its**. In all four, evolution has one aim: becoming more real.
 
-Inside the "I" quadrant, people witness experience through what Gregory Bateson called a "reality editor": an unconscious filter shaped by language, family history, culture, and early trauma. Grammatical gender alone alters how reality feels. In Russian the sun is neuter and the moon feminine, whereas in Lithuanian the sun is feminine and the moon masculine, which inverts childhood [archetypes](/lectures/archetypes/). [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) added that birth trauma imprints four Basic Perinatal Matrices onto perception, and that these form the architecture of psychopathology.
+Inside the "I" quadrant, people witness experience through what Gregory Bateson called a "reality editor": an unconscious filter shaped by language, family history, culture, and [early trauma](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/). Grammatical gender alone alters how reality feels. In Russian the sun is neuter and the moon feminine, whereas in Lithuanian the sun is feminine and the moon masculine, which inverts childhood [archetypes](/lectures/archetypes/). [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) added that birth trauma imprints four Basic Perinatal Matrices onto perception, and that these form the architecture of psychopathology.
 
 Grof also compared the brain to a television set receiving signals. When perception narrows, adults stay stuck on one channel, watching an endless home-theatre film called *My Life* in which they are director, writer, and actor at once. Childhood days stretch wide with novelty; adult decades collapse into *samsara* or *Groundhog Day*.
 
@@ -40,11 +40,11 @@ Grof also compared the brain to a television set receiving signals. When percept
 >
 > *— Vladimir Maykov*
 
-Non-ordinary states, entered through holotropic breathwork, meditation, or ecstatic practice, break perceptual inertia and reveal other channels. Between peak experiences, George Gurdjieff's distinction between *personality* (social roles) and *essence* offers daily grounding through "self-remembering" reminders.
+[Non-ordinary states](/lectures/holotropic-states-of-consciousness/), entered through [holotropic breathwork](/holotropic-breathwork-weekends/), [meditation](/lectures/meditation-and-heart-based-therapy/), or ecstatic practice, break perceptual inertia and reveal other channels. Between peak experiences, George Gurdjieff's distinction between *personality* (social roles) and *essence* offers daily grounding through "self-remembering" reminders.
 
 Three catalysts drive inner growth:
 
-1. **Radical truthfulness:** Self-deception corrupts perception at its root. Writing a "spiritual autobiography" (following Marcus Aurelius, Augustine, Montaigne, and Tolstoy) builds honest contact with oneself, which [Eugene Gendlin's research](https://focusing.org/gendlin/docs/gol_2049.html) showed is decisive for psychotherapeutic success.
+1. **Radical truthfulness:** Self-deception corrupts perception at its root. Writing a "spiritual autobiography" (following Marcus Aurelius, Augustine, Montaigne, and Tolstoy) builds honest contact with oneself, which [Eugene Gendlin's research](https://doi.org/10.1037/10546-012) linked to better outcomes in psychotherapy.
 2. **Lively feedback:** Play and dialogue keep inner structures responsive.
 3. **Self-compassion and discernment:** Harsh coercion freezes growth. In Buddhist psychology, mercy toward oneself loosens ego attachment and turns black-and-white judgement into discerning wisdom, which perceives fifty or a million shades of character where we once saw only friend or enemy.
 
@@ -52,7 +52,7 @@ Three catalysts drive inner growth:
 
 Inner richness stays invisible until it takes form in the shared world of **We**. People only perceive what others express through voice, gesture, craft, or presence, so self-expression is an evolutionary duty. When Amadeo Modigliani painted elongated portraits with tilted heads, viewers began spotting "Modigliani faces" in the street; when Fyodor Dostoevsky wrote *The Brothers Karamazov*, readers gained shared names for enduring human types. Artists objectify subjective experience so that humanity can see clearly.
 
-Dialogue does the same work. In the Greek *agora*, citizens debated public life daily and so forged democracy, while Socratic *dia-logos* meant two spirits conversing from essence. The Greeks also named four loves: *eros* (passion), *philia* (friendship), *agape* (sacrificial spiritual love), and *storge* (parental care). In Orthodox hesychasm, dialogue deepens into *synergy*, pairing the Jesus Prayer with breath until effort meets grace.
+Dialogue does the same work. In the Greek *agora*, citizens debated public life daily and so forged democracy, while Socratic *dia-logos* meant two spirits conversing from essence. The Greeks also named [four loves](/lectures/love-in-the-context-of-psychotherapy/): *eros* (passion), *philia* (friendship), *agape* (sacrificial spiritual love), and *storge* (parental care). In Orthodox hesychasm, dialogue deepens into *synergy*, pairing the Jesus Prayer with breath until effort meets grace.
 
 Relationships evolve through truthfulness and playful feedback. Chronic dishonesty correlates closely with psychosomatic illness, though truth demands tact. Playfulness, explored in Johan Huizinga's *Homo Ludens* and Soviet organisational action games, keeps contact alive; flirting works like sonar, reading the immediate reply.
 
@@ -89,20 +89,20 @@ Rejoicing in a rival's success dissolves envy and fuels effective action. Cultiv
 
 ## Vertical Growth, Primordial Psychotherapy, and the Path of the Healer
 
-Creative Evolution 2.0 joins Western developmental psychology with Eastern spiritual cartography. Wilber built the Wilber-Combs lattice by bringing together Jean Piaget, Abraham Maslow (whose late-life hierarchy peaked at *self-transcendence*), Robert Kegan's five orders of mind, Susanne Cook-Greuter's ego stages, and Howard Gardner's multiple intelligences. Vertical *levels* mark centres of gravity along cognitive, moral, emotional, and psychosexual *lines*. Growth rises through "transcend and include" transformations, which are distinct from horizontal *translation*. Spiritual *states* shift from waking through dreaming, deep sleep, the pure witness (*Turiya*), and non-duality (*Turiyatita*). Mature spirituality strengthens the ego as a stable base before opening into non-dual awareness.
+Creative Evolution 2.0 joins Western developmental psychology with Eastern spiritual cartography. Wilber built the Wilber-Combs lattice by bringing together Jean Piaget, [Abraham Maslow](/lectures/history-of-transpersonal-psychology/) (whose late-life hierarchy peaked at *self-transcendence*), Robert Kegan's five orders of mind, Susanne Cook-Greuter's ego stages, and Howard Gardner's multiple intelligences. Vertical *levels* mark centres of gravity along cognitive, moral, emotional, and psychosexual *lines*. Growth rises through "transcend and include" transformations, which are distinct from horizontal *translation*. Spiritual *states* shift from waking through dreaming, deep sleep, the pure witness (*Turiya*), and non-duality (*Turiyatita*). Mature spirituality strengthens the ego as a stable base before opening into non-dual awareness.
 
 Even the finest map stalls without energy and healing. A luxury car goes nowhere without an ignition key, fuel, driving skill, a navigator, and a road, and insight fails in the same way while blockages remain. Clearing those obstacles is the work of **Primordial Psychotherapy**, twelve ancient practices of soul care predating Freud and Breuer:
 
 - **Shamanic soul retrieval and rhythm:** Reclaiming split-off vitality through drumming at 120 to 180 beats per minute, echoing the fetal heartbeat of the first [perinatal matrix](/lectures/perinatal-matrices-death-and-rebirth/).
 - **Pagan dream temples and archetypes:** Asclepian sleep sanctuaries, myths, and animation speaking directly to the pre-rational soul.
-- **Presence and Focusing:** Carl Rogers' undivided attention and [Eugene Gendlin's finding](https://focusing.org/gendlin/docs/gol_2049.html) that felt self-contact outweighs therapeutic school or technique.
+- **Presence and Focusing:** Carl Rogers' undivided attention and Eugene Gendlin's finding that [felt self-contact](https://doi.org/10.1080/10503307.2016.1152409) outweighs therapeutic school or technique.
 - **The "All Is Well" state:** Transmitted in Tibetan Dzogchen (*Kuntu Zangpo*) and cosmic humour, it loosens anxious fixation on minor crises.
 - **Breathwork and emotional anatomy:** Charging cellular mitochondria via the Krebs cycle while softening diaphragmatic armour that channels chronic anger or fear into illness.
-- **Alchemical metamorphosis:** Rituals such as the Eleusinian Mysteries and Arnold Mindell's theatrical process work turn symptoms into conscious play.
+- **Alchemical metamorphosis:** Rituals such as the Eleusinian Mysteries and Arnold Mindell's theatrical [process work](/lectures/process-oriented-therapy/) turn symptoms into conscious play.
 
 ## Heroic Energy, the Creative Shadow, and Media Slavery
 
-What fuels all these tracks? Traditions call this energy [*kundalini*](/lectures/kundalini-awakening/), *prana*, *qi*, *libido*, or Viktor Frankl's *will to meaning*. Joseph Campbell showed how myths channel this drive through a 17-stage monomyth, later adapted by Hollywood screenwriters and George Lucas in *Star Wars*. Over 90 percent of the highest-grossing films follow this formula, which makes cinema a mass ritual of heroic recharging.
+What fuels all these tracks? Traditions call this energy [*kundalini*](/lectures/kundalini-awakening/), *prana*, *qi*, *libido*, or Viktor Frankl's *will to meaning*. [Joseph Campbell](https://www.jcf.org/) showed how myths channel this drive through a 17-stage [monomyth](/lectures/the-hero-s-journey/), later adapted by Hollywood screenwriters and George Lucas in *Star Wars*. Over 90 percent of the highest-grossing films follow this formula, which makes cinema a mass ritual of heroic recharging.
 
 Reducing life to Campbell's single formula, however, creates two distortions. First, it feeds **global media slavery**: reality factories such as Hollywood, Disneyland, Las Vegas, and click-driven algorithms flatten complexity into predictable clashes of hero against villain. Second, it hides the differences between three classes of heroic journey:
 

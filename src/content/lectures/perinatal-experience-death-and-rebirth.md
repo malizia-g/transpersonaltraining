@@ -29,7 +29,7 @@ In [transpersonal psychology](/what-is-transpersonal-psychology/), waking up is 
 
 Everyday culture runs on idealised scripts of fulfilment. People imagine that permanent security will arrive once they build the right family, find an endlessly attentive partner, achieve material comfort, or sustain peak romantic passion. Even sexuality, for all its cultural promises of ecstasy, delivers relatively brief moments of contentment when measured realistically against the rest of the week.
 
-When those scripts crack under conflict, exhaustion, or disappointment, most people do not pause to grieve the illusion itself. Anger flares outward. Partners blame one another, retreat into victimhood, end relationships in search of a better match, and soon discover the identical pattern repeating with someone new. Even personal wounds and dramatic suffering can become part of the dream, clung to fiercely because they reinforce a familiar identity.
+When those scripts crack under conflict, exhaustion, or disappointment, most people do not pause to grieve the illusion itself. Anger flares outward. Partners blame one another, [retreat into victimhood](/lectures/psychopathology-transpersonal-view/), end relationships in search of a better match, and soon discover the identical pattern repeating with someone new. Even personal wounds and dramatic suffering can become part of the dream, clung to fiercely because they reinforce a familiar identity.
 
 At the root of this loop lies a refusal to respect impermanence. Classical Buddhist teaching locates suffering in two habits: fighting unwanted realities we cannot alter, and clinging desperately to pleasant situations that are bound to change. Human life follows cycles as unavoidable as night following day or winter following summer. Illness, ageing, disability, relational friction, and death belong to embodied existence itself.
 
@@ -41,13 +41,13 @@ When rationalisations finally collapse under helplessness, a raw bodily and emot
 
 ### From Personal Responsibility to a Broader Horizon
 
-Before consciousness opens into deeper transpersonal territory, it passes through a **first level of awakening**: taking honest responsibility for one's actual, imperfect life. This means living one's authentic feelings, tending to concrete commitments, repairing or reconciling ties with parents and ancestors where possible, and accepting that ordinary biography will never supply absolute perfection.
+Before consciousness opens into deeper transpersonal territory, it passes through a **first level of awakening**: taking honest responsibility for one's actual, imperfect life. This means living one's authentic feelings, tending to concrete commitments, repairing or reconciling ties with [parents and ancestors](/lectures/family-constellations/) where possible, and accepting that ordinary biography will never supply absolute perfection.
 
 Once a person stops demanding that partner, family, or status deliver endless bliss, perspective widens, much like climbing a mountain and seeing distant peaks and open sky beyond a narrow valley. Personal wishes do not vanish, yet they no longer dictate every breath. At that point a deeper longing arises: to encounter reality as it is, guided by an **intelligent healing force** or inner wisdom operating beyond conscious ego control.
 
 ## The Perinatal Domain: Biological Memory Meets Symbolic Rebirth
 
-Psychiatrist [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) mapped how non-ordinary states of awareness, entered through [Holotropic Breathwork](/holotropic-breathwork-weekends/) or psychedelic therapy, reliably open a layer of the psyche between personal biography and the wider transpersonal field. He called it the **perinatal domain** and structured it around four Basic Perinatal Matrices (BPM I to IV), which correspond to pregnancy, the onset of labour, passage through the birth canal, and delivery.
+Psychiatrist [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/) mapped how [non-ordinary states of awareness](/lectures/holotropic-states-of-consciousness/), entered through [Holotropic Breathwork](/holotropic-breathwork-weekends/) or [psychedelic therapy](/lectures/psychedelics-in-therapy/), reliably open a layer of the psyche between personal biography and the wider transpersonal field. He called it the **perinatal domain** and structured it around four Basic Perinatal Matrices (BPM I to IV), which correspond to pregnancy, the onset of labour, passage through the birth canal, and delivery.
 
 Perinatal states are not mechanical replays of obstetrical events. Somatic memory from gestation and birth supplies the energetic blueprint, but the experiences unfold inside the psyche's self-healing intelligence. Each matrix carries its own emotional themes, illusions, and existential tests.
 
@@ -82,7 +82,7 @@ Entering the birth canal unleashes turbulent ambivalence. Emotional life swings 
 
 - **Heroic rebellion and refusal of limits:** Prometheus was chained to a rock for stealing fire from the gods, and revolutions have waged relentless violence in the hope of forcing everlasting peace. In the same way, the ego fights ageing, illness, and death with all its might, only to discover that force cannot conquer existential limits.
 - **Instinctual passion and animal nature:** Intense sexual imagery, symbolic serpents, predators, and raw vitality surface, often mixed with greed for more stimulation. Integrating this layer means acknowledging that human beings are embodied animals carrying human consciousness, whose instincts deserve conscious room, not moralistic denial.
-- **Testing the sacred against the shadow:** Third-matrix imagery ruthlessly challenges sanitised religion and polished spirituality. It asks whether genuine holiness can welcome raw sexuality, rage, jealousy, envy, exhaustion, and temporary madness without flinching or judging.
+- **Testing the sacred against [the shadow](/lectures/analytical-psychology-c-g-jung/):** Third-matrix imagery ruthlessly challenges sanitised religion and polished spirituality. It asks whether genuine holiness can welcome raw sexuality, rage, jealousy, envy, exhaustion, and temporary madness without flinching or judging.
 
 Near the end of this passage, identity is stripped bare, like Hieronymus Bosch's stark figures deprived of beauty, strength, and status. The psyche faces an uncompromising question: *When appearances, vitality, and control fall away, who remains?*
 
@@ -109,7 +109,7 @@ Confronting death anxiety is rarely a one-time milestone. Weeks or months after 
 In work with expanded states, clinical strategy also varies by depth and pacing:
 
 - **Psycholytic work** employs lower intensities to surface childhood memories, relational wounds, and transferences (such as projecting parental dynamics onto a therapist), using verbal interpretation to clarify biographical patterns.
-- **High-intensity psychedelic or holotropic work** moves rapidly past biographical analysis into perinatal death-and-rebirth thresholds. Here, the practitioner stops interpreting projections and partners directly with the client's inner healer to support new lived realities.
+- **High-intensity psychedelic or holotropic work** moves rapidly past biographical analysis into perinatal death-and-rebirth thresholds. Here, the practitioner stops interpreting projections and partners directly with the client's [inner healer](/lectures/strategy-of-holotropic-breathwork-sessions/) to support new lived realities.
 
 Deep perinatal surrender demands considerable inner strength and courage from the client. Facilitators therefore rely on three anchor points more than on technique:
 

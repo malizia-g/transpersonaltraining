@@ -16,6 +16,9 @@
                 <article class="detail-prose lecture-article">
                     {{ article.body | markdown | safe }}
                     {% if article.credit %}<p class="lecture-article-credit">{{ creditHtml | safe }}</p>{% endif %}
+                    {% set relatedLinks = topic.url | relatedReading('en', collections.translatedPages, lectureEvents) %}
+                    {% set relatedHeading = 'Related reading' %}
+                    {% include "related-reading.njk" %}
                 </article>
                 {% elif topic.descriptions.length %}
                 <div class="detail-prose">

@@ -19,19 +19,19 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1YjCqfBB5b0850kVEm3YH28CjNLM2GseabEnIBOVi7Co/edit
 ---
-Every psychological concept feels different once you step from theory into live facilitation. [Holding space](/lectures/holding-space/) for expanded states sounds simple on paper: trust the breath, stay present, and avoid interfering. In an active [Holotropic Breathwork](/holotropic-breathwork-weekends/) room or a transpersonal regression session, however, practitioners quickly face grey zones no textbook settles in advance. One breather feels an invisible constriction around the throat, another starts to undress mid-session, and a therapy client insists on leaving while still confused.
+Every psychological concept feels different once you step from theory into live facilitation. [Holding space](/lectures/holding-space/) for expanded states sounds simple on paper: trust the breath, stay present, and avoid interfering. In an active [Holotropic Breathwork](/holotropic-breathwork-weekends/) room or a transpersonal [regression session](/lectures/regression-therapy/), however, practitioners quickly face grey zones no textbook settles in advance. One breather feels an invisible constriction around the throat, another starts to undress mid-session, and a therapy client insists on leaving while still confused.
 
-Clinical supervision prepares practitioners for these moments by pairing structured method with ethical restraint. It covers bodywork protocols, boundary dilemmas, countertransference traps, emotional diagnostics, and state checks. One rule anchors all of it: the practitioner supports the client's inner healer without acting as rescuer or aggressor.
+Clinical supervision prepares practitioners for these moments by pairing structured method with ethical restraint. It covers bodywork protocols, boundary dilemmas, [countertransference](/lectures/love-in-the-context-of-psychotherapy/) traps, emotional diagnostics, and state checks. One rule anchors all of it: the practitioner supports the client's [inner healer](/lectures/strategy-of-holotropic-breathwork-sessions/) without acting as rescuer or aggressor.
 
 ## Bodywork Ethics in Holotropic Breathwork: Following the Inner Healer
 
-When intense somatic tension surfaces during non-ordinary states, untrained helpers often swing between freezing out of fear and intervening forcefully to "fix" a symptom. Ethical bodywork rests on explicit consent, steady check-ins, and strict deference to the breather's pace.
+When intense somatic tension surfaces during [non-ordinary states](/lectures/holotropic-states-of-consciousness/), untrained helpers often swing between freezing out of fear and intervening forcefully to "fix" a symptom. Ethical bodywork rests on explicit consent, steady check-ins, and strict deference to the breather's pace.
 
 ### Introjected Trauma and Working with the Throat
 
-During deep breathwork, participants often encounter psycho-spiritual death (ego death) and perinatal constriction linked to [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/)'s second matrix, where the organism feels trapped or helpless. Psycho-spiritual death is rarely a one-time event; it can recur across sessions as deeper layers loosen.
+During deep breathwork, participants often encounter psycho-spiritual death (ego death) and [perinatal constriction](/lectures/perinatal-matrices-death-and-rebirth/) linked to [Stanislav Grof](/lectures/stanislav-grof-s-map-of-the-psyche/)'s second matrix, where the organism feels trapped or helpless. Psycho-spiritual death is rarely a one-time event; it can recur across sessions as deeper layers loosen.
 
-It often appears in the body as tightness or suffocation in the throat and chest. When early trauma occurs externally, the unconscious absorbs it and begins reproducing the event internally, a dynamic called **introjected trauma**. In that moment, the participant lives two temporal layers at once, playing both victim and aggressor against their own body.
+It often appears in the body as tightness or suffocation in the throat and chest. When [early trauma](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) occurs externally, the unconscious absorbs it and begins reproducing the event internally, a dynamic called **introjected trauma**. In that moment, the participant lives two temporal layers at once, playing both [victim and aggressor](/lectures/psychopathology-transpersonal-view/) against their own body.
 
 Because the breather rarely notices they are creating the constriction themselves, facilitators may offer a limited towel intervention with strict safeguards:
 
@@ -87,7 +87,7 @@ When facilitators act out unresolved issues, sessions can create **facilitator-i
 
 ## Session Pacing, Emotion Mapping, and Structured Therapy
 
-Practitioners frequently guide individual counselling, [hypnotherapy](/lectures/hypnotherapy-and-the-inner-child/), and parts work as well as group breathwork, and here spontaneous states need structured clinical pacing.
+Practitioners frequently guide [individual counselling](/lectures/counseling-skills/), [hypnotherapy](/lectures/hypnotherapy-and-the-inner-child/), and [parts work](/lectures/psychosynthesis/) as well as group breathwork, and here spontaneous states need structured clinical pacing.
 
 ### The Seven-Stage Session Management Arc
 

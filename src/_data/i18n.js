@@ -24,7 +24,7 @@ module.exports = {
       seminars: 'I seminari',
       languages: 'sono in inglese per la parte West e in russo per la parte Est della scuola.',
     },
-    more: 'Altri articoli in italiano',
+    related: 'Letture collegate',
     readInEnglish: 'Leggi questa pagina in inglese',
     closing: {
       kicker: 'Il nostro corso',
@@ -80,7 +80,7 @@ module.exports = {
       seminars: 'Die Seminare',
       languages: 'finden im West-Programm der Schule auf Englisch und im Ost-Programm auf Russisch statt.',
     },
-    more: 'Weitere Artikel auf Deutsch',
+    related: 'Verwandte Artikel',
     readInEnglish: 'Diese Seite auf Englisch lesen',
     closing: {
       kicker: 'Unsere Ausbildung',
@@ -136,7 +136,7 @@ module.exports = {
       seminars: 'Los seminarios',
       languages: 'son en inglés en la parte West de la escuela y en ruso en la parte East.',
     },
-    more: 'Más artículos en español',
+    related: 'Lecturas relacionadas',
     readInEnglish: 'Leer esta página en inglés',
     closing: {
       kicker: 'Nuestra formación',
@@ -191,7 +191,7 @@ module.exports = {
       seminars: 'Les séminaires',
       languages: 'ont lieu en anglais pour la partie West de l’école et en russe pour la partie East.',
     },
-    more: 'Autres articles en français',
+    related: 'À lire aussi',
     readInEnglish: 'Lire cette page en anglais',
     closing: {
       kicker: 'Notre formation',
@@ -246,7 +246,7 @@ module.exports = {
       seminars: 'Seminaria',
       languages: 'odbywają się po angielsku w części West szkoły i po rosyjsku w części East.',
     },
-    more: 'Więcej artykułów po polsku',
+    related: 'Powiązane artykuły',
     readInEnglish: 'Przeczytaj tę stronę po angielsku',
     closing: {
       kicker: 'Nasze szkolenie',
@@ -301,7 +301,7 @@ module.exports = {
       seminars: 'Семинары',
       languages: 'проходят на английском в западной части школы (West) и на русском в восточной (East).',
     },
-    more: 'Другие статьи на русском',
+    related: 'Читайте также',
     readInEnglish: 'Читать эту страницу на английском',
     closing: {
       kicker: 'Наше обучение',

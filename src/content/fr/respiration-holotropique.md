@@ -14,13 +14,15 @@ Un week-end de respiration holotropique est comme un rituel collectif, hors du t
 
 La magie de ces week-ends, c'est la relation qui naît entre les personnes du groupe. Au fil de plusieurs week-ends, elle devient un lien qui ne se rompt pas. On finit par s'aimer comme des amis, comme des frères et sœurs, avec une proximité que beaucoup n'ont pas connue dans leur famille d'origine. On se sent chez soi, y compris dans son propre corps.
 
-— *Fabio Malizia, étudiant de la formation*
+— *[Fabio Malizia](/board-members/#fabio-malizia), étudiant de la formation*
 
 ## Ce qui se passe pendant un week-end
 
-On travaille en binômes. Une personne est allongée sur un matelas et respire, un peu plus profondément et plus vite que d'habitude, sur une musique qui accompagne toute la séance : l'ouverture, la montée, le sommet, puis la phase du cœur et une longue fin paisible. L'autre personne est assise à côté en tant que *sitter* (accompagnant) : elle veille sur la personne qui respire, apporte de l'eau ou un mouchoir, l'accompagne aux toilettes et appelle un facilitateur si nécessaire. Puis les deux échangent leurs rôles. Lors d'un double week-end, chacun respire une fois et accompagne une fois.
+On travaille en binômes. Une personne est allongée sur un matelas et respire, un peu plus profondément et plus vite que d'habitude, sur une musique qui accompagne toute la séance : l'ouverture, la montée, le sommet, puis la phase du cœur et une longue fin paisible. L'autre personne est assise à côté en tant que *[sitter](/lectures/holding-space/)* (accompagnant) : elle veille sur la personne qui respire, apporte de l'eau ou un mouchoir, l'accompagne aux toilettes et appelle un facilitateur si nécessaire. Puis les deux échangent leurs rôles. Lors d'un double week-end, chacun respire une fois et accompagne une fois.
 
 Une séance peut durer trois heures, parfois quatre ou cinq. Ensuite, chacun dessine un mandala, et le groupe se réunit pour partager. Chacun dit ce qu'il veut dire, et personne ne l'interprète.
+
+<p><img src="/assets/images/breathwork-art/artwork-collage.webp" alt="Collage de dessins et de mandalas réalisés après des séances de respiration holotropique" loading="lazy"></p>
 
 Les facilitateurs soutiennent le processus sans décider où il doit aller. L'expérience vient d'abord, la compréhension ensuite. Personne ne connaît mieux son expérience que la personne qui respire. Dans les jours qui suivent le week-end, un échange avec un facilitateur est possible si vous en avez besoin.
 
@@ -121,7 +123,7 @@ Le « breathwork » regroupe de nombreuses méthodes. Certaines, comme la resp
 
 Accompagner d'autres personnes dans des états intenses demande bien plus qu'une technique : des années d'expérience personnelle sur le matelas, une bonne connaissance du traumatisme et de la psychopathologie, une évaluation soigneuse des participants, une éthique claire du travail corporel et une pratique supervisée.
 
-Dans notre formation de quatre ans, la **respiration holotropique** (Holotropic Breathing) est l'une des pratiques centrales. Les étudiants respirent et accompagnent lors des week-ends tout au long du programme, étudient la stratégie des séances, la musique, le travail corporel et l'intégration, et assistent des facilitateurs expérimentés sous supervision. Le dernier niveau mène à un certificat en counselling transpersonnel avancé (psychothérapie, [là où la loi autorise l'usage du terme](/legal-notice/)) et en facilitation du breathwork. C'est ainsi qu'est conçue notre formation respiration holotropique.
+Dans notre formation de quatre ans, la **respiration holotropique** (Holotropic Breathing) est l'une des pratiques centrales. Les étudiants respirent et accompagnent lors des week-ends tout au long du programme, étudient la stratégie des séances, la musique, le travail corporel et l'intégration, et assistent des facilitateurs expérimentés sous supervision. Le dernier niveau mène à un certificat en counselling transpersonnel avancé ([psychothérapie](/lectures/foundations-of-transpersonal-psychotherapy/), [là où la loi autorise l'usage du terme](/legal-notice/)) et en facilitation du breathwork. C'est ainsi qu'est conçue notre formation respiration holotropique.
 
 → [Présentation de la formation](/training-overview/) · [Programme](/curriculum/) · [Stratégie des séances de respiration holotropique](/lectures/strategy-of-holotropic-breathwork-sessions/)
 

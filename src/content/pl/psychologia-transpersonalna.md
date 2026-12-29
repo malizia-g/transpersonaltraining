@@ -137,7 +137,7 @@ Jak każda metoda terapeutyczna, psychoterapia transpersonalna nie jest dla każ
 
 **Kryzys egzystencjalny i kryzys sensu.** Osoby, które zmagają się z pytaniami o cel życia, śmierć, tożsamość czy duchową tęsknotę, często znajdują w pracy transpersonalnej to, czego nie dają im terapie skupione na objawach. Tutaj jest miejsce na takie pytania.
 
-**Kryzysy duchowe i przebudzenie.** Doświadczenia mistyczne, przebudzenie kundalini czy kryzys psychoduchowy mogą przerażać, jeśli są źle rozumiane. Terapeuta przygotowany w psychoterapii duchowej potrafi odróżnić kryzys duchowy od epizodu psychotycznego. Ma to poważne konsekwencje kliniczne, a tradycyjne kształcenie często o tym nie mówi.
+**Kryzysy duchowe i przebudzenie.** Doświadczenia mistyczne, [przebudzenie kundalini](/lectures/kundalini-awakening/) czy kryzys psychoduchowy mogą przerażać, jeśli są źle rozumiane. Terapeuta przygotowany w psychoterapii duchowej potrafi odróżnić kryzys duchowy od epizodu psychotycznego. Ma to poważne konsekwencje kliniczne, a tradycyjne kształcenie często o tym nie mówi.
 
 **Żałoba, strata i życiowe przejścia.** Praca transpersonalna uwzględnia duchowy wymiar żałoby i zmiany. Sięga po rytuał i praktykę kontemplacyjną i godzi się na to, że nie na wszystko jest odpowiedź. Dlatego szczególnie dobrze służy osobom, które przeżywają żałobę, rozwód, przejście na emeryturę czy inną dużą zmianę.
 
@@ -157,7 +157,7 @@ Jak każda metoda terapeutyczna, psychoterapia transpersonalna nie jest dla każ
 
 **Duchowe obejście.** To przeciwwskazanie często się bagatelizuje. „Duchowe obejście” polega na tym, że ktoś używa praktyk duchowych, żeby nie mierzyć się z bolesnymi emocjami, zranieniami w relacjach czy osobistymi trudnościami. Dobrze wyszkolony praktyk transpersonalny rozpozna tę tendencję i łagodnie skieruje uwagę z powrotem ku osobistym sprawom, które wymagają pracy.
 
-**Niewystarczające przygotowanie praktyka.** Metody transpersonalne mogą uruchomić bardzo silne procesy psychiczne. Powinny je oferować tylko osoby, które naprawdę wiedzą, co robią. Dlatego warto wybrać akredytowane szkolenie z psychologii transpersonalnej: daje kompetencje, podstawy etyczne i umiejętność bezpiecznego towarzyszenia nawet wtedy, gdy pojawi się coś bardzo trudnego.
+**Niewystarczające przygotowanie praktyka.** Metody transpersonalne mogą uruchomić bardzo silne procesy psychiczne. Powinny je oferować tylko osoby, które naprawdę wiedzą, co robią. Dlatego warto wybrać akredytowane szkolenie z psychologii transpersonalnej: daje kompetencje, podstawy etyczne i [umiejętność bezpiecznego towarzyszenia](/lectures/holding-space/) nawet wtedy, gdy pojawi się coś bardzo trudnego.
 
 → [Kryzys duchowy i duchowe obejście](/lectures/spiritual-emergency/) · [Psychopatologia z perspektywy transpersonalnej](/lectures/psychopathology-transpersonal-view/)
 

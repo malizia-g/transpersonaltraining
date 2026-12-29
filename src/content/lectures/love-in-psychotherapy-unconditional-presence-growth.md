@@ -39,7 +39,7 @@ Even extreme outward deprivation cannot extinguish that inner space. Roger McGow
 
 ## 2. The Ladder of Love: Psychological Development and Consciousness
 
-French Orthodox priest and transpersonal psychologist Jean-Yves Leloup (*Qui aime quand je t'aime?*, co-authored with psychoanalyst Catherine Bensaid) describes stages of love that mirror the stages of human psychological maturation.
+French Orthodox priest and transpersonal psychologist [Jean-Yves Leloup](https://www.jeanyvesleloup.eu/) (*Qui aime quand je t'aime?*, co-authored with psychoanalyst Catherine Bensaid) describes stages of love that mirror the stages of human psychological maturation.
 
 > "This ladder is like the rainbow. In a rainbow, the different colours are slightly superimposed, yet they cannot be mixed up. How we experience love expresses the stage of development of our consciousness."
 >
@@ -72,7 +72,7 @@ As Leloup summarised the distinction: *"Everything we do without love is a waste
 
 ## 3. Love and Transference Inside the Consulting Room
 
-These developmental layers help explain what happens in the consulting room. Clients naturally project early unmet needs onto a practitioner. One client arrives inside *porneia* transference, demanding immediate rescue or nourishment; another brings *pothos* dependency, terrified of separation; another swings into *pathe*, idealising or resenting the therapist's attention.
+These developmental layers help explain what happens in the consulting room. Clients naturally [project early unmet needs](/lectures/hypnotherapy-and-the-inner-child/) onto a practitioner. One client arrives inside *porneia* transference, demanding immediate rescue or nourishment; another brings *pothos* dependency, terrified of separation; another swings into *pathe*, idealising or resenting the therapist's attention.
 
 A grounded practitioner resists the urge to react defensively or scold the client and asks a simple diagnostic question: **How old is the person sitting in front of me right now?** The adult voice may belong to a frightened three-month-old infant, a four-year-old, or a defensive ten-year-old. Knowing which shows what emotional gap needs steady, bounded care, without the therapist adopting a parental fantasy or crossing ethical limits.
 
@@ -84,11 +84,11 @@ At the same time, **welcoming the client completely does not mean approving of e
 >
 > *— Bernadette Blin*
 
-People trapped in harmful or self-defeating strategies are still protecting old childhood wounds. A therapist who separates unconditional acceptance from personal approval can challenge destructive behaviour clearly without shaming the human being underneath.
+People trapped in harmful or self-defeating strategies are still protecting [old childhood wounds](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/). A therapist who separates unconditional acceptance from personal approval can challenge destructive behaviour clearly without shaming the human being underneath.
 
 ## 4. Unconditional Presence, Boundaries, and Authenticity
 
-In clinical practice, the phrase **unconditional presence** often captures therapeutic love more cleanly than the overloaded word *love*: *"I am with you and for you, whatever you have thought, felt, or done."* In that non-judgemental field, nervous vigilance slowly softens, and hidden shame and shadow material can surface safely.
+In clinical practice, the phrase **[unconditional presence](/lectures/holding-space/)** often captures therapeutic love more cleanly than the overloaded word *love*: *"I am with you and for you, whatever you have thought, felt, or done."* In that non-judgemental field, nervous vigilance slowly softens, and hidden shame and [shadow material](/lectures/analytical-psychology-c-g-jung/) can surface safely.
 
 > "It is not our knowledge, our intelligence, or our expertise that will be the most helpful thing to our clients, but our ability to be honest, true, and to express the finest qualities of love in the relationship with them."
 >

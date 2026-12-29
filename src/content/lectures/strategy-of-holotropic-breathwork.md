@@ -21,9 +21,9 @@ credit: >-
 source: >-
   https://docs.google.com/document/d/1MtennaEKsl68D-qrl7_jiwWRew3-yh41TvZLEkO5KC4/edit
 ---
-Facilitating a [Holotropic Breathwork](/holotropic-breathwork-weekends/) session looks simple from the outside: participants lie on mats, breathe deeply to evocative music, and work in breather-sitter pairs until it is time to draw a mandala and share. Beneath that spare structure lies a rigorous clinical strategy. When sustained breathing lowers ordinary ego defences, biographical memories, perinatal imprints, and transpersonal experiences can surface with sudden intensity. Without clear protocols for screening, pacing, physical safety, and non-interference, a facilitator can easily overwhelm a vulnerable participant or drift into the role of rescuer.
+Facilitating a [Holotropic Breathwork](/holotropic-breathwork-weekends/) session looks simple from the outside: participants lie on mats, breathe deeply to [evocative music](/lectures/music-in-holotropic-breathwork/), and work in breather-sitter pairs until it is time to draw a mandala and share. Beneath that spare structure lies a rigorous clinical strategy. When sustained breathing lowers ordinary ego defences, biographical memories, perinatal imprints, and transpersonal experiences can surface with sudden intensity. Without clear protocols for screening, pacing, physical safety, and non-interference, a facilitator can easily overwhelm a vulnerable participant or drift into the [role of rescuer](/lectures/psychopathology-transpersonal-view/).
 
-Good facilitation holds firm structural and ethical boundaries precisely so that the participant's own healing intelligence can take the lead. Every tactical choice, from pre-session screening and sitter agreements to bodywork pressure and crisis containment, serves that principle.
+Good facilitation holds firm structural and ethical boundaries precisely so that the participant's own healing intelligence can take the lead. Every tactical choice, from pre-session screening and sitter agreements to [bodywork pressure](/lectures/practice-and-supervision/) and crisis containment, serves that principle.
 
 ## The "Homeopathic" Principle: Why Healing Amplifies the Symptom
 
@@ -58,9 +58,9 @@ This non-directive attitude reflects what ancient traditions, including shamanis
 
 ## Screening, Readiness, and Trauma Profiles
 
-Care begins long before anyone steps into a group breathing room. Thorough intake and diagnostic screening check for acute clinical red flags, including suicidal thoughts or plans, self-harm, severe depression, panic attacks, mania, and acute hallucinations, delusions, or disorganised thinking. A transpersonal practitioner also learns to distinguish acute psychiatric crises from spiritual emergencies, where intense upheaval signals a transitional reorganisation of consciousness and not ordinary pathology.
+Care begins long before anyone steps into a group breathing room. Thorough intake and diagnostic screening check for acute clinical red flags, including suicidal thoughts or plans, self-harm, severe depression, panic attacks, mania, and acute hallucinations, delusions, or disorganised thinking. A transpersonal practitioner also learns to distinguish acute psychiatric crises from [spiritual emergencies](/lectures/spiritual-emergency/), where intense upheaval signals a transitional reorganisation of consciousness and not ordinary pathology.
 
-Emotional readiness for group work also has to be assessed. For people carrying severe early trauma or entrenched [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/), entering a large breathwork weekend straight away can feel threatening and counterproductive. Many need months, or even a full year, of individual counselling, diagnostic groundwork, and relational trust-building before group breathwork feels safe.
+Emotional readiness for group work also has to be assessed. For people carrying severe early trauma or entrenched [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/), entering a large breathwork weekend straight away can feel threatening and counterproductive. Many need months, or even a full year, of [individual counselling](/lectures/counseling-skills/), diagnostic groundwork, and relational trust-building before group breathwork feels safe.
 
 Knowing how different trauma patterns behave during breathwork helps facilitators calibrate support:
 
@@ -97,7 +97,7 @@ Reprimanding someone or telling them to lie down only hardens defences. It resto
 
 Severe intrauterine trauma, birth struggle, or childhood violence can cause the psyche to split into opposing parts in order to survive. During deep breathwork, that split-off rage or terror can surface as intense shadow energy, referred to in some traditional trainings as "demonic energy." A breather may show unfamiliar vocalisations, unusual eye or body movements, or sudden impulses to strike out or self-harm.
 
-Though alarming to witness, this is an attempt by the psyche to replay and transform an overwhelming past experience. Drawing on process-oriented therapy's approach to the "spirit of the symptom," facilitation follows three clear steps:
+Though alarming to witness, this is an attempt by the psyche to replay and transform an overwhelming past experience. Drawing on [process-oriented therapy](/lectures/process-oriented-therapy/)'s approach to the "spirit of the symptom," facilitation follows three clear steps:
 
 1. **Call the breather by name.** Speak the person's own name clearly and state yours: *"I am with you. I am on your side. Do not fight against us."* Hearing their name anchors them in the present room, so they recognise the surge as a past memory and not an external entity.
 2. **Welcome and amplify safely.** Encourage expression through hands, voice, or movement without shame, showing steady calm so they sense you are neither frightened nor judgemental.
@@ -113,7 +113,7 @@ Physical safety and touch ethics apply to the entire room. Before breathing begi
 
 ### Respecting the Expanded Field
 
-In non-ordinary states, a breather's awareness expands well beyond the body, often reaching three metres or more. Unnecessary walking, noise, or hovering disturbs that sensitive field. Facilitators routinely observe how a breather whose respiration has slowed down will resume deep breathing the moment someone steps close to check on them. As little movement as possible keeps the room quiet and settled.
+In [non-ordinary states](/lectures/holotropic-states-of-consciousness/), a breather's awareness expands well beyond the body, often reaching three metres or more. Unnecessary walking, noise, or hovering disturbs that sensitive field. Facilitators routinely observe how a breather whose respiration has slowed down will resume deep breathing the moment someone steps close to check on them. As little movement as possible keeps the room quiet and settled.
 
 ### Equal-Force Bodywork: Never Forcing
 

@@ -19,19 +19,19 @@ Les personnes qui commencent une formation classique en psychosynthèse voient s
 >
 > *— Charlotte Kihl*
 
-Son **pragmatisme éclectique** compte tout autant. Les praticiens font appel au dialogue avec l'enfant intérieur, au travail gestaltiste avec les chaises, à la théorie de l'attachement, au [travail sur le souffle](/holotropic-breathwork-weekends/), à la pleine conscience et à l'imagerie guidée. Ils ne suivent pas de script : ils s'adaptent à ce dont la personne en face d'eux a besoin sur le moment. Assagioli gardait sur le bureau de son cabinet une seule rose, symbole de la croissance naturelle. Une de ses notes va dans le même sens : *« De l'éternel, à travers le passé, dans le présent, pour l'avenir. »*
+Son **pragmatisme éclectique** compte tout autant. Les praticiens font appel au [dialogue avec l'enfant intérieur](/lectures/hypnotherapy-and-the-inner-child/), au [travail gestaltiste avec les chaises](/lectures/gestalt-chair-work/), à la théorie de l'attachement, au [travail sur le souffle](/holotropic-breathwork-weekends/), à la pleine conscience et à l'imagerie guidée. Ils ne suivent pas de script : ils s'adaptent à ce dont la personne en face d'eux a besoin sur le moment. Assagioli gardait sur le bureau de son cabinet une seule rose, symbole de la croissance naturelle. Une de ses notes va dans le même sens : *« De l'éternel, à travers le passé, dans le présent, pour l'avenir. »*
 
 ## 2. L'œuf : la carte du territoire conscient et inconscient
 
 Au cœur de la psychosynthèse se trouve **l'œuf d'Assagioli**. On peut l'imaginer comme un mandala vivant. Ses contours sont en pointillés parce qu'ils sont perméables, et l'énergie circule sans cesse d'une zone à l'autre :
 
-- **L'inconscient inférieur (1) :** conditionnements passés, empreintes de la naissance, pulsions primitives, traumatismes refoulés, défenses de survie et **sous-personnalités** clivées. Guérir ici, c'est ramener doucement à la lumière la douleur enfouie.
+- **L'inconscient inférieur (1) :** conditionnements passés, [empreintes de la naissance](/lectures/perinatal-matrices-death-and-rebirth/), pulsions primitives, traumatismes refoulés, défenses de survie et **sous-personnalités** clivées. Guérir ici, c'est ramener doucement à la lumière la douleur enfouie.
 - **L'inconscient moyen (2) :** souvenirs quotidiens, habitudes et savoir-faire auxquels nous ne pensons pas, mais que nous retrouvons facilement. C'est comme une salle d'attente où les pensées mûrissent avant d'entrer dans la conscience.
 - **L'inconscient supérieur ou supraconscient (3) :** le potentiel d'évolution futur, l'intuition, l'inspiration artistique, les élans altruistes, les valeurs, le sens de la vie et les expériences paroxystiques. Celui qui réprime cet étage supérieur par peur d'être « anormal » peut en souffrir autant que d'un chagrin d'enfance refoulé.
 - **Le champ de conscience (4) :** tout ce que nous vivons en ce moment : sensations, images, humeurs, désirs et jugements. La thérapie cherche à élargir ce cercle central par une présence attentive.
 - **Le moi conscient ou « je » (5) :** le point pur, sans contenu, de conscience et de volonté qui se tient calmement au centre du champ. Il observe, choisit et coordonne sans se laisser emporter par les tempêtes intérieures.
 - **Le Soi supérieur ou transpersonnel (6) :** il se trouve au sommet, là où le personnel rejoint l'universel. Le traumatisme ne l'atteint pas ; on le considère comme la source immortelle de sagesse et d'amour, dont le « je » personnel est le reflet au quotidien.
-- **L'inconscient collectif (7) :** il entoure tout l'œuf et contient l'héritage culturel commun de l'humanité, les [archétypes](/lectures/archetypes/), la sagesse collective et l'ombre collective.
+- **L'[inconscient collectif](/lectures/analytical-psychology-c-g-jung/) (7) :** il entoure tout l'œuf et contient l'héritage culturel commun de l'humanité, les [archétypes](/lectures/archetypes/), la sagesse collective et l'ombre collective.
 
 Quand on réfléchit à une séance, il est utile de se demander dans quelle zone de l'œuf elle se déroule. On remarque ainsi si quelqu'un contourne un traumatisme d'enfance en courant après des états élevés. Et l'on n'oublie pas que, derrière un symptôme tenace, il peut aussi y avoir une soif de sens.
 
@@ -50,7 +50,7 @@ Pour que nous nous confondions moins avec ces rôles, Assagioli a conçu sa [mé
 - **Désidentification (*« J'ai..., je ne suis pas... »*) :** affirmer lentement, l'une après l'autre : *« J'ai un corps, mais je ne suis pas mon corps »* (respecter le corps comme instrument d'action, sans mesurer sa propre valeur à la maladie ou à la fatigue) ; *« J'ai des émotions, mais je ne suis pas mes émotions »* (voir la colère ou la tristesse venir et repartir, comme le temps qu'il fait) ; *« J'ai un mental, mais je ne suis pas mon mental »* (voir les pensées comme des outils changeants qui refusent souvent d'obéir).
 - **Auto-identification (*« Je suis un centre de pure conscience de soi et de volonté »*) :** se reposer dans ce qui reste quand tout ce qui passe s'écarte : un témoin intérieur paisible, capable d'observer, d'harmoniser et de choisir librement. Un symbole ou une image personnelle y aide souvent.
 
-Les facilitateurs expérimentés restent ici prudents : chez les clients sujets à la [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) traumatique, dire *« Je ne suis pas mon corps »* à la légère peut déclencher un détachement défensif, si on ne l'associe pas soigneusement à l'ancrage, à une respiration lente et à une perception claire du corps. Bien ancrée, la désidentification n'anesthésie pas. On continue à vivre ce qui se passe, mais avec plus de clarté et de tendresse.
+Les facilitateurs expérimentés restent ici prudents : chez les clients sujets à la [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) traumatique, dire *« Je ne suis pas mon corps »* à la légère peut déclencher un détachement défensif, si on ne l'associe pas soigneusement à l'[ancrage](/lectures/resource-based-systemic-therapy/), à une respiration lente et à une perception claire du corps. Bien ancrée, la désidentification n'anesthésie pas. On continue à vivre ce qui se passe, mais avec plus de clarté et de tendresse.
 
 ## 4. La volonté : de la contrainte au chef d'orchestre
 
@@ -70,13 +70,13 @@ Une volonté mûre équilibre quatre qualités distinctes :
 - **La volonté forte :** détermination, concentration et persévérance face à la résistance.
 - **La bonne volonté :** empathie, amour et alignement coopératif avec le bien-être des autres.
 - **La volonté habile :** savoir quel est le bon moment et le meilleur chemin, pour ne pas gaspiller son énergie.
-- **La volonté transpersonnelle :** passer du *« moi »* au *« nous »*, et mettre son action au service des autres et de la planète, en accord avec l'évolution de l'humanité.
+- **La volonté transpersonnelle :** passer du *« moi »* au *« nous »*, et mettre son action au service des autres et de la planète, en accord avec l'[évolution de l'humanité](/lectures/creative-evolution-2-0/).
 
 Quand un projet se bloque, il est utile de revoir les six étapes de l'acte de volonté : **le but** (la vision), **la délibération** (peser les choix), **la décision**, **l'affirmation** (dire oui et mobiliser l'énergie), **la planification** pas à pas et **l'exécution** concrète. Qui saute la décision reste dans une hésitation permanente ; qui s'agite sans but s'épuise. En imagerie guidée, on rencontre un symbole de sa volonté, par exemple une lame lourde, rouillée ou jamais utilisée, et on sent comment elle veut bouger. On découvre souvent ainsi où l'on a étouffé sa force, ou bien où on l'a exploitée sans repos.
 
 ## 5. Les sous-personnalités : faire des parts intérieures une communauté intérieure
 
-Au quotidien, nous ne sommes pas une personnalité d'un seul tenant. Nous passons, le plus souvent sans le remarquer, par des dizaines de **sous-personnalités** semi-autonomes, formées dans la petite enfance pour obtenir de la sécurité, de l'amour ou une protection. Chacune est comme un musicien qui joue toujours la même partition et ne sait rien du reste de l'orchestre. Parmi les rôles courants : le **Complaisant** (qui craint le rejet chaque fois qu'il dit non), le **Caméléon** (qui se transforme pour plaire à chaque public), le **Contrôleur**, le **Perfectionniste**, la **Victime**, le **Saboteur**, et le trio du **Critique intérieur**, du **Juge** et du **Monsieur Je-sais-tout**.
+Au quotidien, nous ne sommes pas une personnalité d'un seul tenant. Nous passons, le plus souvent sans le remarquer, par des dizaines de **sous-personnalités** semi-autonomes, formées dans la petite enfance pour obtenir de la sécurité, de l'amour ou une protection. Chacune est comme un musicien qui joue toujours la même partition et ne sait rien du reste de l'orchestre. Parmi les rôles courants : le **Complaisant** (qui craint le rejet chaque fois qu'il dit non), le **Caméléon** (qui se transforme pour plaire à chaque public), le **Contrôleur**, le **Perfectionniste**, la **[Victime](/lectures/psychopathology-transpersonal-view/)**, le **Saboteur**, et le trio du **Critique intérieur**, du **Juge** et du **Monsieur Je-sais-tout**.
 
 > « Le but ultime du travail sur les sous-personnalités n'est pas d'éliminer ces personnages, mais de créer une communauté intérieure harmonieuse, où chaque part apporte son don tout en servant un tout plus grand. »
 >

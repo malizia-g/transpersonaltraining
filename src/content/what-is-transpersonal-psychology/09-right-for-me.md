@@ -13,7 +13,7 @@ Like any therapeutic modality, transpersonal psychotherapy and its tools and met
 
 **Existential and meaning-related crisis.** People wrestling with questions of purpose, mortality, identity, or spiritual longing often find that transpersonal work speaks to them in ways symptom-focused therapies do not. Transpersonal therapy provides the framework needed to hold these profound explorations.
 
-**Spiritual emergencies and awakening.** Mystical experiences, kundalini awakenings, or psychospiritual crisis can be frightening if misunderstood. A therapist with spiritual psychotherapy training can distinguish between a spiritual emergency and a psychotic episode; a distinction with serious clinical implications that traditional training often does not cover.
+**Spiritual emergencies and awakening.** Mystical experiences, [kundalini awakenings](/lectures/kundalini-awakening/), or psychospiritual crisis can be frightening if misunderstood. A therapist with spiritual psychotherapy training can distinguish between a spiritual emergency and a psychotic episode; a distinction with serious clinical implications that traditional training often does not cover.
 
 **Grief, loss, and life transitions.** The transpersonal perspective honours the spiritual dimension of grief and change, offering ritual, contemplative practice, and a willingness to sit with the unknown; qualities that make transpersonal therapy especially suited to people navigating mourning, divorce, retirement, or other major life events.
 
@@ -33,7 +33,7 @@ Like any therapeutic modality, transpersonal psychotherapy and its tools and met
 
 **Spiritual bypassing.** This is one of the understated contraindications. "Spiritual bypassing" is the pattern of using spiritual practices to avoid confronting painful emotions, relational wounds, or personal difficulties. A well-trained transpersonal practitioner will recognise this tendency and gently redirect toward the personal material that needs attention.
 
-**Inadequate practitioner training.** Transpersonal tools can open up powerful psychological territory. They should only be offered by people who genuinely know what they are practising. This is exactly why choosing an accredited transpersonal psychology training matters; it ensures competence, ethical grounding, and the capacity to hold space for whatever arises, no matter how difficult it is.
+**Inadequate practitioner training.** Transpersonal tools can open up powerful psychological territory. They should only be offered by people who genuinely know what they are practising. This is exactly why choosing an accredited transpersonal psychology training matters; it ensures competence, ethical grounding, and the capacity to [hold space](/lectures/holding-space/) for whatever arises, no matter how difficult it is.
 
 → [Spiritual emergency, spiritual crisis and spiritual bypassing](/lectures/spiritual-emergency/) · [Psychopathology from a transpersonal point of view](/lectures/psychopathology-transpersonal-view/)
 

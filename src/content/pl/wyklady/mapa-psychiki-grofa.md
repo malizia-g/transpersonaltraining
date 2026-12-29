@@ -11,15 +11,15 @@ Razem ze swoją nieżyjącą już żoną Christiną Grof stworzył [**oddychanie
 
 Stanislav Grof urodził się w lipcu 1931 roku w Czechosłowacji i dorastał w Pradze z młodszym bratem Paulem (później zwykłym psychiatrą), w otwartym intelektualnie, niereligijnym domu. Jego pierwsze marzenie nie miało nic wspólnego z medycyną: zafascynowany Waltem Disneyem, kreskówkami i pobliskim kinem, chciał zostać reżyserem filmów animowanych i przez całą szkołę rysował nauczycieli i wszystko, co mu przyszło do głowy. Ten talent widać później w jego słynnych diagramach perinatalnych.
 
-Dorastał w czasach przemocy. Niemieckie wojska zajęły Pragę, gdy miał siedem lat; potem przyszły brutalne nazistowskie represje, a gdy miał trzynaście lat, wkroczyła Armia Czerwona. W wieku siedemnastu lat aresztowano go za rozdawanie antykomunistycznych ulotek i przez czternaście dni i nocy przesłuchiwano bez snu. Wtedy po raz pierwszy, spontanicznie, znalazł się w holotropowym stanie świadomości.
+Dorastał w czasach przemocy. Niemieckie wojska zajęły Pragę, gdy miał siedem lat; potem przyszły brutalne nazistowskie represje, a gdy miał trzynaście lat, wkroczyła Armia Czerwona. W wieku siedemnastu lat aresztowano go za rozdawanie antykomunistycznych ulotek i przez czternaście dni i nocy przesłuchiwano bez snu. Wtedy po raz pierwszy, spontanicznie, znalazł się w [holotropowym stanie świadomości](/lectures/holotropic-states-of-consciousness/).
 
 Lekturze *Wstępu do psychoanalizy* Freuda, który pochłonął jednym tchem, zawdzięczał wybór medycyny i filozofii na Uniwersytecie Karola w Pradze. Został psychoanalitykiem freudowskim, a brutalne metody psychiatrii lat 50., takie jak elektrowstrząsy i śpiączka insulinowa, budziły w nim sprzeciw. Zarazem siedem lat na kozetce przekonało go, że klasyczna analiza postępuje zbyt wolno, gdy cierpienie jest ostre.
 
 Wszystko się zmieniło, gdy szwajcarski chemik Albert Hofmann z laboratoriów Sandoz przysłał próbki LSD praskim badaczom psychiatrii, którzy chcieli badać „psychozę modelową”. Przez dwa lata Grof w milczeniu siedział przy pacjentach, a potem pod okiem brata przeszedł swoją pierwszą sesję. Widział, jak szpitalne ściany rozpływają się w kosmicznej przestrzeni, a katedra zmienia się w sowę, i zrozumiał coś, czego już nie zapomniał: terapeuta, który zna poszerzone stany tylko z książek, nie poprowadzi przez nie innych. Podczas późniejszej sesji z wysoką dawką 300 mikrogramów przeżył duszącą, nieznośną walkę narodzin. Tak powstał jego model perinatalny.
 
-Zaproszenia do Maryland Psychiatric Research Center i na Uniwersytet Johnsa Hopkinsa sprowadziły go w 1967 roku do Stanów Zjednoczonych z dwiema walizkami praskich notatek badawczych. Został tam po radzieckiej inwazji na Czechosłowację w 1968 roku i prowadził duże badania kliniczne nad [alkoholizmem](https://doi.org/10.1055/s-0028-1094301), uzależnieniami i [lękiem u chorych na raka w stadium terminalnym](https://pubmed.ncbi.nlm.nih.gov/4140164/); te ostatnie opisał wraz z Joan Halifax w *The Human Encounter with Death*. Wkrótce potem światowe zakazy narkotykowe zatrzymały badania psychodeliczne.
+Zaproszenia do Maryland Psychiatric Research Center i na Uniwersytet Johnsa Hopkinsa sprowadziły go w 1967 roku do Stanów Zjednoczonych z dwiema walizkami praskich notatek badawczych. Został tam po radzieckiej inwazji na Czechosłowację w 1968 roku i prowadził duże badania kliniczne nad [alkoholizmem](https://doi.org/10.1055/s-0028-1094301), uzależnieniami i [lękiem u chorych na raka w stadium terminalnym](https://pubmed.ncbi.nlm.nih.gov/4140164/); te ostatnie opisał wraz z Joan Halifax w *The Human Encounter with Death*. Wkrótce potem światowe zakazy narkotykowe zatrzymały [badania psychodeliczne](/lectures/psychedelics-in-therapy/).
 
-Zaproszony przez Michaela Murphy'ego do **Instytutu Esalen** w Big Sur w Kalifornii, Grof spędził tam czternaście lat w otoczeniu Fritza Perlsa, Claudia Naranja, Alana Wattsa, Josepha Campbella, Richarda Tarnasa i Fritjofa Capry. Gdy uczestnicy warsztatów pytali, jak bezpiecznie doświadczać poszerzonych stanów bez substancji kontrolowanych, Stan i Christina Grofowie opracowali w połowie lat 70. **oddychanie holotropowe**. On wniósł kartografię z badań nad LSD, ona praktykę siddha jogi i doświadczenie własnego wychodzenia z kryzysu, związane z założoną przez nią Spiritual Emergency Network. W kolejnych dekadach powstały Międzynarodowe Stowarzyszenie Transpersonalne, Grof Transpersonal Training i przełomowe książki, od *LSD Psychotherapy* po *The Way of the Psychonaut*. W 2018 roku Grof przeszedł ciężki udar i wrócił do zdrowia u boku żony Brigitte Grof. Dziś jego pracę na całym świecie kontynuuje Grof Legacy Training.
+Zaproszony przez Michaela Murphy'ego do **Instytutu Esalen** w Big Sur w Kalifornii, Grof spędził tam czternaście lat w otoczeniu [Fritza Perlsa](/lectures/gestalt-chair-work/), Claudia Naranja, Alana Wattsa, [Josepha Campbella](/lectures/the-hero-s-journey/), Richarda Tarnasa i Fritjofa Capry. Gdy uczestnicy warsztatów pytali, jak bezpiecznie doświadczać poszerzonych stanów bez substancji kontrolowanych, Stan i Christina Grofowie opracowali w połowie lat 70. **oddychanie holotropowe**. On wniósł kartografię z badań nad LSD, ona praktykę siddha jogi i doświadczenie własnego wychodzenia z kryzysu, związane z założoną przez nią [Spiritual Emergency Network](/lectures/spiritual-emergency/). W kolejnych dekadach powstały Międzynarodowe Stowarzyszenie Transpersonalne, Grof Transpersonal Training i przełomowe książki, od *LSD Psychotherapy* po *The Way of the Psychonaut*. W 2018 roku Grof przeszedł ciężki udar i wrócił do zdrowia u boku żony Brigitte Grof. Dziś jego pracę na całym świecie kontynuuje [Grof Legacy Training](https://www.grof-legacy.de/).
 
 ## 2. Dawne mapy świadomości przed współczesną psychologią
 
@@ -35,7 +35,7 @@ Tradycyjne kosmologie zachowały w różnych kulturach drobiazgowe mapy drogi:
 >
 > *— Kati Wortelkamp (cytując Stanislava Grofa)*
 
-Podobny uzdrawiający wpływ mają współczesne doświadczenia z pogranicza śmierci: ludzie, którzy „umierają przed śmiercią”, zwykle tracą paraliżujący lęk przed śmiercią i wracają z głęboką wdzięcznością za zwykłe życie. Zachodnia psychologia głębi poszerzała swoje spojrzenie stopniowo. W XIX wieku Carl Gustav Carus łączył ludzką świadomość z żywą naturą. Zygmunt Freud porównywał psychikę do góry lodowej: rodzimy się jako *tabula rasa*, a pod powierzchnią gromadzą się wyparte lęki i pragnienia z dzieciństwa. W koncepcji C. G. [Junga](/lectures/analytical-psychology-c-g-jung/) do nieświadomości osobistej doszła zbiorowa, w której mieszkają uniwersalne [archetypy](/lectures/archetypes/).
+Podobny uzdrawiający wpływ mają współczesne [doświadczenia z pogranicza śmierci](https://doi.org/10.1016/S0140-6736(01)07100-8): ludzie, którzy „umierają przed śmiercią”, zwykle tracą paraliżujący lęk przed śmiercią i wracają z głęboką wdzięcznością za zwykłe życie. Zachodnia psychologia głębi poszerzała swoje spojrzenie stopniowo. W XIX wieku Carl Gustav Carus łączył ludzką świadomość z żywą naturą. Zygmunt Freud porównywał psychikę do góry lodowej: rodzimy się jako *tabula rasa*, a pod powierzchnią gromadzą się wyparte lęki i pragnienia z dzieciństwa. W koncepcji C. G. [Junga](/lectures/analytical-psychology-c-g-jung/) do nieświadomości osobistej doszła zbiorowa, w której mieszkają uniwersalne [archetypy](/lectures/archetypes/).
 
 ## 3. Trójdzielna kartografia psychiki Grofa
 
@@ -49,7 +49,7 @@ Kartografia dzieli doświadczenie psychiczne człowieka na trzy powiązane obsza
 
 ### Obszar biograficzny
 
-W niezwykłych stanach wspomina się nie tylko głową. Można przeżyć **pełną regresję wiekową**: wraca trauma medyczna z dzieciństwa, duszenie się czy upokorzenie, razem z doznaniami w ciele, postawą i sposobem widzenia świata z tamtego wieku. Czasem napięta twarz dorosłego na chwilę wygładza się jak u niemowlęcia.
+W niezwykłych stanach wspomina się nie tylko głową. Można przeżyć **pełną [regresję wiekową](/lectures/regression-therapy/)**: wraca trauma medyczna z dzieciństwa, duszenie się czy upokorzenie, razem z doznaniami w ciele, postawą i sposobem widzenia świata z tamtego wieku. Czasem napięta twarz dorosłego na chwilę wygładza się jak u niemowlęcia.
 
 ### Obszar perinatalny (podstawowe matryce perinatalne I–IV)
 
@@ -66,7 +66,7 @@ Obszar perinatalny łączy osobistą biografię ze zbiorową pamięcią transper
 
 ### Obszar transpersonalny
 
-Tutaj świadomość wykracza poza własne ciało, przestrzeń i linearny czas. Otwiera się na wzorce przodków, zbiorową traumę historyczną (czasem z kultur zupełnie niezwiązanych z własnym pochodzeniem), dramaty karmiczne, uniwersalne mity i bóstwa. **Świadomość filogenetyczna** polega na przykład na tym, że ktoś czuje w swoim ciele chód i siłę polującego lwa albo pamięć komórkową. Do tego obszaru Grof zalicza także **astrologię archetypową**, którą rozwijał z Richardem Tarnasem. Cykli Neptuna, Saturna, Plutona i Urana nie uważa się w niej za przyczyny fizyczne. Czyta się je jako synchroniczności, w których odbijają się cztery [matryce perinatalne](/lectures/perinatal-matrices-death-and-rebirth/) w obrębie *Anima Mundi*.
+Tutaj świadomość wykracza poza własne ciało, przestrzeń i linearny czas. Otwiera się na wzorce przodków, [zbiorową traumę historyczną](/lectures/collective-and-transgenerational-trauma/) (czasem z kultur zupełnie niezwiązanych z własnym pochodzeniem), dramaty karmiczne, uniwersalne mity i bóstwa. **Świadomość filogenetyczna** polega na przykład na tym, że ktoś czuje w swoim ciele chód i siłę polującego lwa albo pamięć komórkową. Do tego obszaru Grof zalicza także **astrologię archetypową**, którą rozwijał z Richardem Tarnasem. Cykli Neptuna, Saturna, Plutona i Urana nie uważa się w niej za przyczyny fizyczne. Czyta się je jako synchroniczności, w których odbijają się cztery [matryce perinatalne](/lectures/perinatal-matrices-death-and-rebirth/) w obrębie *Anima Mundi*.
 
 ## 4. Systemy COEX: dlaczego jedna nić emocjonalna biegnie przez całe życie
 
@@ -84,14 +84,14 @@ Co ważne, systemy COEX przebiegają pionowo przez wszystkie trzy obszary psychi
 
 Dlatego panika duszenia się podczas pracy z oddechem bywa tak przytłaczająca: zapomniane zdarzenie z dzieciństwa łączy się z uciskiem pępowiny w BPM III i ze zbiorowymi wspomnieniami ludzkości.
 
-Te konstelacje wpływają też na codzienne relacje. Tak działają **interpersonalne systemy COEX**: człowiek nieświadomie widzi w partnerze, szefie czy terapeucie dawnego sprawcę albo zaniedbującego rodzica. Druga strona zaczyna się bronić i bolesne oczekiwanie się spełnia.
+Te konstelacje wpływają też na codzienne relacje. Tak działają **interpersonalne systemy COEX**: człowiek nieświadomie widzi w partnerze, szefie czy terapeucie dawnego [sprawcę](/lectures/psychopathology-transpersonal-view/) albo zaniedbującego rodzica. Druga strona zaczyna się bronić i bolesne oczekiwanie się spełnia.
 
 ## 5. Praktyczne wskazówki do pracy wewnętrznej i facylitacji pracy z oddechem
 
 Znajomość systemów COEX pomaga bezpieczniej pracować klinicznie i towarzyszyć innym w oddychaniu holotropowym:
 
 - **Rozpoznawaj sygnały z ciała:** nagłe mdłości, drżenie, zaciskanie szczęki, powtarzające się ruchy obronne albo gwałtowne odłączenie podczas sesji często oznaczają, że główne wspomnienie COEX jest blisko i może się uwolnić. Potrzeba na to cierpliwości przez kilka sesji, zwłaszcza przy ciężkich zaburzeniach.
-- **Nie odtwarzaj wczesnej traumy w sali:** osoby, która w dzieciństwie była zaniedbywana lub porzucona, nie wolno zostawiać na macie samej. Jeśli ktoś mocno ucierpiał przez rywalizację z rodzeństwem, jego sitter nie powinien zajmować się kilkoma oddychającymi naraz. Sitterzy nie wchodzą też na matę oddychającego, nie nachylają się nad nim i nie próbują go ratować. Dzięki temu nie powtarza się natrętna opieka z dzieciństwa.
+- **Nie odtwarzaj wczesnej traumy w sali:** osoby, która w dzieciństwie była zaniedbywana lub porzucona, nie wolno zostawiać na macie samej. Jeśli ktoś mocno ucierpiał przez rywalizację z rodzeństwem, [jego sitter](/lectures/holding-space/) nie powinien zajmować się kilkoma oddychającymi naraz. Sitterzy nie wchodzą też na matę oddychającego, nie nachylają się nad nim i nie próbują go ratować. Dzięki temu nie powtarza się natrętna opieka z dzieciństwa.
 - **Pozostań uziemiony wobec projekcji:** ponieważ nieświadome napięcie COEX łatwo kieruje się na zewnątrz, oddychający może nagle zobaczyć w terapeucie albo sitterze napastnika lub zaniedbującego rodzica. Uziemiony facylitator nie broni się i nie daje się wciągnąć w dawną rolę. Pozostaje tym, kim jest dzisiaj, i daje spokojne, pewne oparcie. Dzięki temu możliwe staje się nowe, korygujące doświadczenie.
 - **Dokończ i wyraź wyłaniającą się energię:** wydobycie stłumionego głosu przez otwarte gardło pomaga uwolnić zablokowane przerażenie czy gniew. Zanim ktoś wróci do domu, warto spokojnie zapytać, jak się czuje, i upewnić się, że to, co się otworzyło, znalazło wyraz, a on sam znów czuje się stabilnie.
 
@@ -115,7 +115,7 @@ Nie. Pozytywne systemy COEX łączą wspomnienia karmienia, czułego dotyku, bez
 
 ### Dlaczego Stanislav i Christina Grofowie opracowali oddychanie holotropowe?
 
-Gdy na początku lat 70. światowe zakazy zatrzymały legalne badania nad psychoterapią z LSD, uczestnicy warsztatów w Esalen szukali bezpiecznego sposobu na uzdrawiające niezwykłe stany bez użycia substancji. Stan i Christina Grofowie połączyli psychologię głębi z jogicznymi tradycjami oddechowymi i stworzyli oddychanie holotropowe, w którym wykorzystuje się przyspieszony oddech, intensywną muzykę, pracę z ciałem i rysowanie mandali.
+Gdy na początku lat 70. światowe zakazy zatrzymały legalne badania nad psychoterapią z LSD, uczestnicy warsztatów w Esalen szukali bezpiecznego sposobu na uzdrawiające niezwykłe stany bez użycia substancji. Stan i Christina Grofowie połączyli psychologię głębi z jogicznymi tradycjami oddechowymi i stworzyli oddychanie holotropowe, w którym wykorzystuje się przyspieszony oddech, [intensywną muzykę](/lectures/music-in-holotropic-breathwork/), [pracę z ciałem](/lectures/practice-and-supervision/) i [rysowanie mandali](/lectures/strategy-of-holotropic-breathwork-sessions/).
 
 ## Dalsza lektura
 

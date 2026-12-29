@@ -52,11 +52,11 @@ ROST defines trauma through the balance between **problematisation** (what shake
 ROST separates two forms of trauma:
 
 1. **Shock trauma:** Sudden overwhelming events such as a car crash, violence, or war.
-2. **Developmental trauma:** Chronic relational wounds formed between birth and adolescence across sensitive periods of childhood growth.
+2. **[Developmental trauma](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/):** Chronic relational wounds formed between birth and adolescence across sensitive periods of childhood growth.
 
-Adult shock traumas rarely land on neutral ground; they resonate with earlier developmental wounds in a process of **retraumatisation**. The same holds across generations. Survival habits that once saved ancestors, such as hiding success or refusing to stand out after political persecution, can persist as unspoken family patterns long after the external danger has passed.
+Adult shock traumas rarely land on neutral ground; they resonate with earlier developmental wounds in a process of **retraumatisation**. The same holds [across generations](/lectures/collective-and-transgenerational-trauma/). Survival habits that once saved ancestors, such as hiding success or refusing to stand out after political persecution, can persist as unspoken family patterns long after the external danger has passed.
 
-Drawing on Peter Levine's somatic work, trauma can also be seen as an **unfinished gestalt**. When a wild animal is tranquilised mid-flight and wakes up, its legs automatically twitch and run in the air to finish the escape impulse the body never got to complete. Humans carry unfinished defensive movements in the same way. Working safely in the movement channel (pushing gently against resistance with the knees or expanding the arms outward from the chest against supportive hands, where the therapist always lets the client win the push) restores felt strength and closes the interrupted loop.
+Drawing on [Peter Levine's somatic work](https://doi.org/10.3389/fpsyg.2015.00093), trauma can also be seen as an **[unfinished gestalt](/lectures/gestalt-chair-work/)**. When a wild animal is tranquilised mid-flight and wakes up, its legs automatically twitch and run in the air to finish the escape impulse the body never got to complete. Humans carry unfinished defensive movements in the same way. Working safely in the movement channel (pushing gently against resistance with the knees or expanding the arms outward from the chest against supportive hands, where the therapist always lets the client win the push) restores felt strength and closes the interrupted loop.
 
 ### Titration and Running from Trauma
 
@@ -67,9 +67,9 @@ Staying trapped inside traumatic pain only deepens helplessness. Two ROST interv
 
 ## 3. Channels, Regression, and Real Integration
 
-Not every client starts with easy access to body sensations. Many answer *"normal"* or *"okay"* when asked how they feel: they compare themselves to an abstract mental rule and do not sense anything concrete. Using Arnold Mindell's six perceptual channels (proprioceptive, auditory, visual, movement, relationship, and world), ROST leans on whichever channel is already open. For most people, the **movement channel** is far less censored than emotion or talk.
+Not every client starts with easy access to body sensations. Many answer *"normal"* or *"okay"* when asked how they feel: they compare themselves to an abstract mental rule and do not sense anything concrete. Using Arnold Mindell's [six perceptual channels](/lectures/process-oriented-therapy/) (proprioceptive, auditory, visual, movement, relationship, and world), ROST leans on whichever channel is already open. For most people, the **movement channel** is far less censored than emotion or talk.
 
-The same idea explains why intensive breathwork works when ordinary conversation stalls. Under Ribot's rule of regression, controlled hyperventilation temporarily quiets newer cortical control structures in the neocortex and returns the brain to an earlier, childlike mode of processing. Breathwork creates an artificial "period of sensitivity" in which rigid adult defences soften. As the saying goes, without childish perception, real learning cannot happen.
+The same idea explains why intensive breathwork works when ordinary conversation stalls. Under Ribot's rule of regression, [controlled hyperventilation](/lectures/holotropic-states-of-consciousness/) temporarily quiets newer cortical control structures in the neocortex and returns the brain to an earlier, childlike mode of processing. Breathwork creates an artificial "period of sensitivity" in which rigid adult defences soften. As the saying goes, without childish perception, real learning cannot happen.
 
 Altered states and dramatic insights are only half the work. ROST draws a sharp line between **understanding** and **living through** an experience in the body:
 
@@ -79,7 +79,7 @@ Insight alone fades in minutes or hours because only one part of the psyche unde
 
 ## 4. Inner Figures, Trust, and the Therapeutic Bridge
 
-Inside every person lives a whole "multi-subject field" of distinct inner figures and subpersonalities: internalised parents and grandparents (supportive or critical), younger child parts frozen at the age of a painful decision, and protective adult roles. Communication between these inner parts is often broken, so a person can sincerely agree to change at a conscious level while another hidden part silently vetoes the move.
+Inside every person lives a whole "multi-subject field" of distinct inner figures and [subpersonalities](/lectures/psychosynthesis/): internalised parents and grandparents (supportive or critical), younger child parts frozen at the age of a painful decision, and protective adult roles. Communication between these inner parts is often broken, so a person can sincerely agree to change at a conscious level while another hidden part silently vetoes the move.
 
 ROST approaches inner conflict in four steps: notice and feel the separate figures, introduce them to one another, cultivate mutual acceptance, and build **mutual cooperation** so they stop pulling in opposite directions.
 
@@ -105,7 +105,7 @@ The work remains strictly empirical: **the question is not to understand, but to
 
 ### What does "resource" mean in Resource-Oriented Systemic Therapy?
 
-In ROST a resource is an opportunity, which is a broader idea than physical stamina or energy to spend. Anything that expands a person's options, whether bodily relaxation, breath, an inner supportive figure, or a steady therapeutic relationship, counts as a resource that turns overwhelming stress into growth.
+In ROST a resource is an opportunity, which is a broader idea than physical stamina or energy to spend. Anything that expands a person's options, whether bodily relaxation, breath, an inner supportive figure, or a steady [therapeutic relationship](/lectures/counseling-skills/), counts as a resource that turns overwhelming stress into growth.
 
 ### How does ROST tell ordinary stress apart from trauma?
 

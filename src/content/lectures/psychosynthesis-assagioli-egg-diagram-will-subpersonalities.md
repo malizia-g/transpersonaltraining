@@ -37,19 +37,19 @@ Trainees entering a traditional psychosynthesis programme often see a single sen
 >
 > *— Charlotte Kihl*
 
-Psychosynthesis is also known for its **eclectic practicality**. Practitioners work comfortably with inner-child dialogue, Gestalt chair work, attachment theory, [breathwork](/holotropic-breathwork-weekends/), mindfulness, and guided imagery. They follow no fixed script and adapt moment by moment to whatever serves the person sitting opposite them. Assagioli kept a single rose on his clinic desk as an emblem of unfolding organic growth, captured in his note: *"From the eternal, out of the past, in the present, for the future."*
+Psychosynthesis is also known for its **eclectic practicality**. Practitioners work comfortably with [inner-child dialogue](/lectures/hypnotherapy-and-the-inner-child/), [Gestalt chair work](/lectures/gestalt-chair-work/), attachment theory, [breathwork](/holotropic-breathwork-weekends/), mindfulness, and guided imagery. They follow no fixed script and adapt moment by moment to whatever serves the person sitting opposite them. Assagioli kept a single rose on his clinic desk as an emblem of unfolding organic growth, captured in his note: *"From the eternal, out of the past, in the present, for the future."*
 
 ## 2. The Egg Diagram: Mapping Conscious and Unconscious Territory
 
 At the heart of Psychosynthesis is Assagioli's **Egg Diagram**. Assagioli saw it as a living mandala, framed by dotted, permeable lines across which energies constantly circulate:
 
-1. **The Lower Unconscious (1):** Past conditioning, birth imprints, primitive urges, repressed traumas, survival defences, and split-off **subpersonalities**. Healing here means bringing buried pain gently into daylight.
+1. **The Lower Unconscious (1):** Past conditioning, [birth imprints](/lectures/perinatal-matrices-death-and-rebirth/), primitive urges, repressed traumas, survival defences, and split-off **subpersonalities**. Healing here means bringing buried pain gently into daylight.
 2. **The Middle Unconscious (2):** Everyday memories, habits, and skills sitting just outside immediate focus, acting like a waiting room where thoughts incubate before entering awareness.
 3. **The Higher Unconscious or Superconscious (3):** Future evolutionary potential, intuition, artistic inspiration, altruistic impulses, values, life purpose, and peak experiences. Suppressing this upper storey out of fear of abnormality can cause as much inner distress as repressing childhood grief.
 4. **The Field of Consciousness (4):** Everything experienced right now, including sensations, images, passing moods, desires, and judgements. Therapy aims to widen this central circle through mindful presence.
 5. **The Conscious Self or "I" (5):** The pure, contentless point of awareness and will at the centre of the field. It observes, chooses, and coordinates without being swallowed by passing storms.
 6. **The Higher or Transpersonal Self (6):** At the apex, where personal meets universal, untouched by trauma. It is the immortal source of wisdom and love, and the personal "I" is its reflection in daily personality.
-7. **The Collective Unconscious (7):** Surrounding the entire egg, holding humanity's shared cultural heritage, [archetypes](/lectures/archetypes/), collective wisdom, and collective shadow.
+7. **The [Collective Unconscious](/lectures/analytical-psychology-c-g-jung/) (7):** Surrounding the entire egg, holding humanity's shared cultural heritage, [archetypes](/lectures/archetypes/), collective wisdom, and collective shadow.
 
 Tracking where a session moves inside the egg keeps therapy balanced. It prevents people from bypassing childhood trauma in pursuit of superconscious highs, and it is a reminder that unresolved symptom stories also carry a soul's longing for wider meaning.
 
@@ -68,7 +68,7 @@ To loosen this fusion with passing roles, Assagioli designed his classic morning
 1. **Disidentification (*"I have..., I am not..."*):** Slowly affirming in turn: *"I have a body, but I am not my body"* (honouring the body as an instrument of action without equating worth with sickness or fatigue); *"I have emotions, but I am not my emotions"* (watching anger or sorrow rise and pass like weather); and *"I have a mind, but I am not my mind"* (recognising thoughts as shifting tools that often refuse to obey).
 2. **Self-Identification (*"I am a centre of pure self-consciousness and of will"*):** Resting in what remains after every passing content steps aside: an unshakeable witness capable of observing, harmonising, and choosing freely, often anchored through a personal inner symbol or image.
 
-Experienced facilitators keep one clinical safeguard in mind. For clients prone to trauma [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/), saying *"I am not my body"* casually can trigger defensive detachment unless it is paired carefully with somatic grounding, slow breathing, and clear bodily presence. Properly grounded, disidentification is the exact opposite of numbness; it opens loving, spacious clarity inside lived experience.
+Experienced facilitators keep one clinical safeguard in mind. For clients prone to trauma [dissociation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/), saying *"I am not my body"* casually can trigger defensive detachment unless it is paired carefully with [somatic grounding](/lectures/resource-based-systemic-therapy/), slow breathing, and clear bodily presence. Properly grounded, disidentification is the exact opposite of numbness; it opens loving, spacious clarity inside lived experience.
 
 ## 4. The Will: From Coercion to the Orchestra Conductor
 
@@ -88,13 +88,13 @@ Mature willing balances four qualities:
 - **Strong Will:** Determination, focus, and persistence through resistance.
 - **Good Will:** Empathy, love, and cooperative alignment with others' wellbeing.
 - **Skillful Will:** Strategic timing and wisdom that direct energy cleanly without exhaustion or waste.
-- **Transpersonal Will:** Moving beyond *"me"* toward *"we"*, dedicating action to service and planetary renewal alongside universal currents of human evolution.
+- **Transpersonal Will:** Moving beyond *"me"* toward *"we"*, dedicating action to service and planetary renewal alongside universal currents of [human evolution](/lectures/creative-evolution-2-0/).
 
 When practical plans stall, Psychosynthesis traces six stages of willing: **purpose** (vision), **deliberation** (weighing choices), **decision**, **affirmation** (saying yes and mobilising energy), **planning** step by step, and **physical execution**. Skipping decision breeds chronic indecision; busy action without purpose burns energy out. Guided imagery can help here. A client explores their relationship to a symbol of the will, such as holding a heavy, rusty, or unused blade and sensing how it wants to move, and often discovers where power has been suppressed or overworked without rest.
 
 ## 5. Subpersonalities: Transforming Inner Parts Into an Inner Community
 
-We are not one seamless personality. Daily life moves mechanically through dozens of semi-autonomous **subpersonalities** formed in early childhood to secure safety, love, or protection. Each behaves like an isolated musician playing a fixed score, unaware of the rest of the orchestra. Common roles include the **People Pleaser** (fearing rejection whenever saying no), the **Chameleon** (morphing to fit every audience), the **Controller**, the **Perfectionist**, the **Victim**, the **Saboteur**, and the trio of the **Inner Critic**, **Judge**, and **Know-It-All**.
+We are not one seamless personality. Daily life moves mechanically through dozens of semi-autonomous **subpersonalities** formed in early childhood to secure safety, love, or protection. Each behaves like an isolated musician playing a fixed score, unaware of the rest of the orchestra. Common roles include the **People Pleaser** (fearing rejection whenever saying no), the **Chameleon** (morphing to fit every audience), the **Controller**, the **Perfectionist**, the **[Victim](/lectures/psychopathology-transpersonal-view/)**, the **Saboteur**, and the trio of the **Inner Critic**, **Judge**, and **Know-It-All**.
 
 > "The ultimate goal of subpersonality work is not to eliminate these characters, but to create a harmonious inner community where each part contributes its gift while serving the greater whole."
 >

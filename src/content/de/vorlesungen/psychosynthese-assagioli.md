@@ -19,19 +19,19 @@ Wer eine klassische Ausbildung in Psychosynthese beginnt, sieht oft einen einzig
 >
 > *— Charlotte Kihl*
 
-Ebenso wichtig ist ihre **eklektische Praxisnähe**. Praktizierende nutzen den Dialog mit dem inneren Kind, die Stuhlarbeit aus der Gestalttherapie, die Bindungstheorie, [Atemarbeit](/holotropic-breathwork-weekends/), Achtsamkeit und geführte Imagination. Sie folgen keinem festen Ablauf, sondern richten sich danach, was ihr Gegenüber gerade braucht. Auf dem Schreibtisch in Assagiolis Praxis stand eine einzelne Rose als Sinnbild des natürlichen Wachstums. Dazu passt seine Notiz: *„Aus dem Ewigen, durch die Vergangenheit, in der Gegenwart, für die Zukunft.“*
+Ebenso wichtig ist ihre **eklektische Praxisnähe**. Praktizierende nutzen den [Dialog mit dem inneren Kind](/lectures/hypnotherapy-and-the-inner-child/), die [Stuhlarbeit aus der Gestalttherapie](/lectures/gestalt-chair-work/), die Bindungstheorie, [Atemarbeit](/holotropic-breathwork-weekends/), Achtsamkeit und geführte Imagination. Sie folgen keinem festen Ablauf, sondern richten sich danach, was ihr Gegenüber gerade braucht. Auf dem Schreibtisch in Assagiolis Praxis stand eine einzelne Rose als Sinnbild des natürlichen Wachstums. Dazu passt seine Notiz: *„Aus dem Ewigen, durch die Vergangenheit, in der Gegenwart, für die Zukunft.“*
 
 ## 2. Das Ei-Diagramm: eine Landkarte des bewussten und unbewussten Raums
 
 Im Zentrum der Psychosynthese steht Assagiolis **Ei-Diagramm**. Man kann es sich als lebendiges Mandala vorstellen. Die Linien sind gestrichelt, weil sie durchlässig sind und die Energien ständig zwischen den Bereichen fließen:
 
-- **Das untere Unbewusste (1):** frühere Prägungen, Geburtsprägungen, ursprüngliche Triebe, verdrängte Traumata, Überlebensabwehr und abgespaltene **Teilpersönlichkeiten**. Heilung bedeutet hier, verborgenen Schmerz behutsam ans Tageslicht zu holen.
+- **Das untere Unbewusste (1):** frühere Prägungen, [Geburtsprägungen](/lectures/perinatal-matrices-death-and-rebirth/), ursprüngliche Triebe, verdrängte Traumata, Überlebensabwehr und abgespaltene **Teilpersönlichkeiten**. Heilung bedeutet hier, verborgenen Schmerz behutsam ans Tageslicht zu holen.
 - **Das mittlere Unbewusste (2):** Alltagserinnerungen, Gewohnheiten und Fähigkeiten, die uns gerade nicht bewusst, aber leicht zugänglich sind. Es ist wie ein Wartezimmer, in dem Gedanken reifen, bevor sie ins Bewusstsein treten.
 - **Das höhere Unbewusste oder Überbewusste (3):** künftiges Entwicklungspotenzial, Intuition, künstlerische Inspiration, altruistische Impulse, Werte, Lebenssinn und Gipfelerfahrungen. Wer dieses obere Stockwerk aus Angst vor dem „Unnormalen“ unterdrückt, kann darunter ebenso leiden wie unter verdrängter Trauer aus der Kindheit.
 - **Das Bewusstseinsfeld (4):** alles, was wir in diesem Moment erleben: Empfindungen, Bilder, Stimmungen, Wünsche und Urteile. Therapie will diesen mittleren Kreis durch achtsame Präsenz erweitern.
 - **Das bewusste Selbst oder „Ich“ (5):** der reine, inhaltlose Punkt von Bewusstheit und Wille, der still in der Mitte des Feldes steht. Es beobachtet, wählt und koordiniert, ohne sich von inneren Stürmen mitreißen zu lassen.
 - **Das höhere oder transpersonale Selbst (6):** an der Spitze, wo Persönliches auf Universelles trifft. Es bleibt vom Trauma unberührt und gilt als unsterbliche Quelle von Weisheit und Liebe; das persönliche „Ich“ ist sein Spiegelbild im Alltag.
-- **Das kollektive Unbewusste (7):** umgibt das ganze Ei und enthält das gemeinsame kulturelle Erbe der Menschheit, [Archetypen](/lectures/archetypes/), kollektive Weisheit und den kollektiven Schatten.
+- **Das [kollektive Unbewusste](/lectures/analytical-psychology-c-g-jung/) (7):** umgibt das ganze Ei und enthält das gemeinsame kulturelle Erbe der Menschheit, [Archetypen](/lectures/archetypes/), kollektive Weisheit und den kollektiven Schatten.
 
 In der Reflexion hilft die Frage, in welchem Bereich des Eis sich eine Sitzung bewegt. So fällt auf, wenn jemand ein Kindheitstrauma umgeht, um Höhenflügen nachzujagen. Und es bleibt im Blick, dass auch hinter hartnäckigen Symptomen die Sehnsucht nach einem größeren Sinn stehen kann.
 
@@ -50,7 +50,7 @@ Damit wir uns weniger mit solchen Rollen verwechseln, entwickelte Assagioli sein
 - **Disidentifikation (*„Ich habe..., ich bin nicht...“*):** langsam nacheinander sprechen: *„Ich habe einen Körper, aber ich bin nicht mein Körper“* (den Körper als Werkzeug des Handelns achten, ohne den eigenen Wert an Krankheit oder Müdigkeit zu messen); *„Ich habe Gefühle, aber ich bin nicht meine Gefühle“* (Wut oder Trauer kommen und gehen sehen wie das Wetter); *„Ich habe einen Verstand, aber ich bin nicht mein Verstand“* (Gedanken als wechselnde Werkzeuge erkennen, die oft nicht gehorchen).
 - **Selbstidentifikation (*„Ich bin ein Zentrum reinen Selbstbewusstseins und des Willens“*):** in dem ruhen, was bleibt, wenn alles Vorübergehende zur Seite tritt: ein ruhiger innerer Zeuge, der beobachten, ausgleichen und frei wählen kann. Oft hilft dabei ein persönliches inneres Symbol oder Bild.
 
-Erfahrene Begleitende sind hier vorsichtig: Bei Klientinnen und Klienten, die zu traumatischer [Dissoziation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) neigen, kann ein beiläufiges *„Ich bin nicht mein Körper“* eine abwehrende Abspaltung auslösen, wenn es nicht sorgfältig mit Erdung, langsamem Atem und klarer Körperwahrnehmung verbunden wird. Gut geerdet macht Disidentifikation nicht taub. Man erlebt alles weiter mit, aber klarer und liebevoller.
+Erfahrene Begleitende sind hier vorsichtig: Bei Klientinnen und Klienten, die zu traumatischer [Dissoziation](/lectures/the-alchemy-of-trauma-forging-transpersonal-gold-from-life-s-deepest-wounds/) neigen, kann ein beiläufiges *„Ich bin nicht mein Körper“* eine abwehrende Abspaltung auslösen, wenn es nicht sorgfältig mit [Erdung](/lectures/resource-based-systemic-therapy/), langsamem Atem und klarer Körperwahrnehmung verbunden wird. Gut geerdet macht Disidentifikation nicht taub. Man erlebt alles weiter mit, aber klarer und liebevoller.
 
 ## 4. Der Wille: vom Zwang zum Dirigenten des Orchesters
 
@@ -70,13 +70,13 @@ Ein reifer Wille hält vier unterschiedliche Qualitäten im Gleichgewicht:
 - **Starker Wille:** Entschlossenheit, Fokus und Ausdauer gegen Widerstand.
 - **Guter Wille:** Empathie, Liebe und kooperative Ausrichtung am Wohl anderer.
 - **Geschickter Wille:** das Gespür für den richtigen Zeitpunkt und den klügsten Weg, um die eigene Energie nicht zu verschwenden.
-- **Transpersonaler Wille:** über das *„Ich“* hinaus zum *„Wir“* gehen und das eigene Handeln in den Dienst anderer und der Erde stellen, im Einklang mit der Entwicklung der Menschheit.
+- **Transpersonaler Wille:** über das *„Ich“* hinaus zum *„Wir“* gehen und das eigene Handeln in den Dienst anderer und der Erde stellen, im Einklang mit der [Entwicklung der Menschheit](/lectures/creative-evolution-2-0/).
 
 Wenn ein Vorhaben stockt, hilft ein Blick auf die sechs Phasen des Willensakts: **Ziel** (Vision), **Abwägung** (Möglichkeiten prüfen), **Entscheidung**, **Bejahung** („Ja“ sagen und Energie mobilisieren), **Planung** Schritt für Schritt und körperliche **Ausführung**. Wer die Entscheidung überspringt, bleibt chronisch unentschlossen; wer ohne Ziel geschäftig ist, brennt aus. In geführten Imaginationen begegnet man einem Symbol des eigenen Willens, etwa einer schweren, rostigen oder ungenutzten Klinge, und spürt, wie sie sich bewegen will. Oft zeigt sich dabei, wo Kraft unterdrückt oder ohne Pause überbeansprucht wurde.
 
 ## 5. Teilpersönlichkeiten: innere Anteile in eine innere Gemeinschaft verwandeln
 
-Im Alltag sind wir keine Persönlichkeit aus einem Guss. Wir wechseln meist unbemerkt zwischen Dutzenden halbautonomer **Teilpersönlichkeiten** (Subpersönlichkeiten), die in der frühen Kindheit entstanden sind, um Sicherheit, Liebe oder Schutz zu bekommen. Jede ist wie ein Musiker, der immer dieselbe Partitur spielt und vom übrigen Orchester nichts weiß. Häufige Rollen sind der **Gefällige** (fürchtet Ablehnung bei jedem Nein), das **Chamäleon** (passt sich jedem Publikum an), der **Kontrolleur**, der **Perfektionist**, das **Opfer**, der **Saboteur** sowie das Trio aus **innerem Kritiker**, **Richter** und **Besserwisser**.
+Im Alltag sind wir keine Persönlichkeit aus einem Guss. Wir wechseln meist unbemerkt zwischen Dutzenden halbautonomer **Teilpersönlichkeiten** (Subpersönlichkeiten), die in der frühen Kindheit entstanden sind, um Sicherheit, Liebe oder Schutz zu bekommen. Jede ist wie ein Musiker, der immer dieselbe Partitur spielt und vom übrigen Orchester nichts weiß. Häufige Rollen sind der **Gefällige** (fürchtet Ablehnung bei jedem Nein), das **Chamäleon** (passt sich jedem Publikum an), der **Kontrolleur**, der **Perfektionist**, das **[Opfer](/lectures/psychopathology-transpersonal-view/)**, der **Saboteur** sowie das Trio aus **innerem Kritiker**, **Richter** und **Besserwisser**.
 
 > „Letztlich geht es in der Arbeit mit Teilpersönlichkeiten nicht darum, diese Figuren zu beseitigen, sondern darum, eine harmonische innere Gemeinschaft zu schaffen, in der jeder Anteil seine Gabe einbringt und zugleich dem größeren Ganzen dient.“
 >

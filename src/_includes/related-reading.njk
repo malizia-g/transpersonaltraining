@@ -1,0 +1,12 @@
+{# Closing links of an article. Set before including: `relatedLinks` (from the
+   relatedReading filter), `relatedHeading`, and `lang` on translated pages. #}
+{% if relatedLinks.length %}
+<nav class="related-reading" aria-label="{{ relatedHeading }}">
+    <h2>{{ relatedHeading }}</h2>
+    <ul>
+        {%- for r in relatedLinks %}
+        <li><a href="{{ r.url | url }}"{% if lang and r.lang != lang %} hreflang="en" lang="en"{% endif %}>{{ r.name }}</a></li>
+        {%- endfor %}
+    </ul>
+</nav>
+{% endif %}
