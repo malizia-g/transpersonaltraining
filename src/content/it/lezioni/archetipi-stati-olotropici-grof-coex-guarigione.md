@@ -5,6 +5,8 @@ credit: "Basato sulla lezione di Kati Wortelkamp (modulo 4: 29/10/2024), EastWes
 
 Nella vita quotidiana le paure ricorrenti e i temi emotivi più intensi sembrano spesso una faccenda strettamente personale, legata a eventi dell'infanzia o allo stress del momento. Eppure in migliaia di sessioni in stati non ordinari e olotropici sono emersi drammi mitologici, cosmici e somatici sorprendentemente coerenti in persone di provenienze del tutto diverse. Gli **archetipi**, formulati per la prima volta nella psicologia del profondo da [Carl Gustav Jung](/lectures/analytical-psychology-c-g-jung/) come schemi organizzatori universali dell'inconscio collettivo, si presentano qui come forze vive, in cui la psiche umana entra e che attraversa vivendole. Di filosofico e astratto, insomma, resta poco.
 
+Stanislav Grof, che sviluppò la respirazione olotropica insieme alla moglie Christina, ritrovò di continuo questi stessi schemi nel suo lavoro clinico, come spiega Kati Wortelkamp:
+
 > «Ha visto in migliaia di sessioni con l'LSD o con la respirazione olotropica che compaiono sempre gli stessi schemi. La nostra psiche li mette in scena.»
 >
 > *Kati Wortelkamp*
