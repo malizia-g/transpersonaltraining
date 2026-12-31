@@ -13,6 +13,9 @@
         <div class="max-w-6xl mx-auto grid lg:grid-cols-[1fr_minmax(0,320px)] gap-10 lg:gap-14 items-start">
             <div class="min-w-0">
                 {% if article %}
+                {% if reviewers.length %}
+                <p class="mb-8 text-sm text-[color:var(--c-body-dim)]">Reviewed by {% for p in reviewers %}<a href="{{ p.url | url }}" class="text-[color:var(--c-link)] hover:text-[color:var(--c-link-hover)] underline underline-offset-2">{{ p.name }}</a>{% if loop.revindex > 2 %}, {% elif loop.revindex == 2 %} and {% endif %}{% endfor %}</p>
+                {% endif %}
                 <article class="detail-prose lecture-article">
                     {{ article.body | markdown | safe }}
                     {% if article.credit %}<p class="lecture-article-credit">{{ creditHtml | safe }}</p>{% endif %}

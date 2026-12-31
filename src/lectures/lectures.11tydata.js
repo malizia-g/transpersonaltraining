@@ -9,6 +9,7 @@ const SITE = 'https://transpersonal-training.com';
 const articleImages = require('../_data/articleImages');
 
 const teachersData = require('../_data/teachers.js');
+const articleReviewers = require('../_data/articleReviewers');
 
 // The article credit ("Based on lectures by Dr. Tina Lindhard (Module 5…)")
 // names the teachers whose lectures the text comes from: they are its real
@@ -31,6 +32,17 @@ function creditPeople(credit) {
     if (m) found.push({ text: m[0], index: m.index, name: t.name, url: `/teachers/${t.id}/` });
   }
   return found.sort((a, b) => a.index - b.index);
+}
+
+// Reviewers of an article as { name, url }, from src/_data/articleReviewers.js.
+// An unknown id stops the build rather than dropping a name silently.
+function reviewersOf(topic) {
+  return (articleReviewers[topic.slug] || []).map((id) => {
+    if (id === 'fabio') return { name: 'Fabio Malizia', url: '/board-members/#fabio-malizia' };
+    const t = teachersData().all.find((x) => x.id === id);
+    if (!t) throw new Error(`articleReviewers.js: no teacher "${id}" (${topic.slug})`);
+    return { name: t.name, url: `/teachers/${t.id}/` };
+  });
 }
 
 function escapeHtml(s) {
@@ -78,6 +90,7 @@ module.exports = {
   breadcrumbParent: { name: 'Articles from our lectures', url: '/articles-from-lectures/' },
   eleventyComputed: {
     article: (data) => articleFor(data.topic),
+    reviewers: (data) => (articleFor(data.topic) ? reviewersOf(data.topic) : []),
     noSitemap: (data) => NOINDEX_TOPICS.has(data.topic.slug) && !articleFor(data.topic),
     // Credit line as HTML, with each teacher's name linked to their page.
     creditHtml: (data) => {
@@ -143,6 +156,7 @@ module.exports = {
       const graph = [course, {
         '@context': 'https://schema.org',
         '@type': 'Article',
+        '@id': `${url}#article`,
         headline: a.title,
         description: a.description,
         url,
@@ -158,6 +172,20 @@ module.exports = {
       }];
       // No session of its own: an article, not a course.
       if (!t.sessions.length) graph.shift();
+      // reviewedBy is a WebPage property in schema.org, not an Article one.
+      const reviewers = reviewersOf(t);
+      if (reviewers.length) {
+        graph.push({
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          '@id': url,
+          url,
+          name: a.title,
+          inLanguage: 'en',
+          mainEntity: { '@id': `${url}#article` },
+          reviewedBy: reviewers.map((p) => ({ '@type': 'Person', name: p.name, url: SITE + p.url })),
+        });
+      }
       if (a.faq.length) {
         graph.push({
           '@context': 'https://schema.org',
